@@ -89,16 +89,11 @@ In `src/_data/registi.json`, in cima all'elenco (l'ordine è quello della pagina
 1. In `src/_data/site.json` imposta l'indirizzo definitivo:
    - con un dominio tuo: `"url": "https://www.tuodominio.it/"` e `"percorso": "/"`;
    - senza dominio: `"url": "https://NOMEUTENTE.github.io/NOMEREPOSITORY/"` e `"percorso": "/NOMEREPOSITORY/"`.
-2. Lancia `genera-sito.bat`.
-3. Su github.com crea un repository pubblico (es. `lantro`) e carica **il contenuto** di `_site/` (non la cartella stessa),
-   compreso il file nascosto `.nojekyll`.
-4. Nel repository: *Settings → Pages → Build and deployment → Deploy from a branch*, ramo `main`, cartella `/ (root)`.
-   Dopo un paio di minuti il sito è online all'indirizzo indicato.
-
-Il caricamento dal sito di GitHub accetta al massimo 100 file per volta: le immagini vanno caricate a gruppi
-(o con l'app gratuita GitHub Desktop, che carica tutto in un colpo). Per gli aggiornamenti successivi basta
-ricaricare i file cambiati: di solito la pagina nuova in `movies/`, le sue immagini, e le pagine elenco
-(`index.html`, `recensioni.html`, `archivio.html`, `gallery.html`, `registi.html`, `assets/js/catalog.js`, `feed.xml`, `sitemap.xml`).
+2. Nel repository, vai su *Settings → Pages → Build and deployment* e seleziona **GitHub Actions**.
+3. Esegui il build locale con `genera-sito.bat` se vuoi controllare il risultato, poi fai commit e push sul ramo `main`.
+   Il workflow `.github/workflows/deploy.yml` compila Eleventy e pubblica `_site/` automaticamente.
+4. Controlla *Actions* nel repository: al termine del workflow, il sito sarà disponibile all'indirizzo configurato.
+   Anche i push successivi su `main` pubblicheranno automaticamente gli aggiornamenti.
 
 ## Note
 
