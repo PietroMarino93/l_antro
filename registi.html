@@ -1,0 +1,1805 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+
+<title>Registi — L&#x27;Antro</title>
+<meta name="description" content="I registi dei film recensiti su L&#x27;Antro.">
+<link rel="canonical" href="https://www.lantro.example/registi.html">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="L'Antro">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Registi — L&#x27;Antro">
+<meta property="og:description" content="I registi dei film recensiti su L&#x27;Antro.">
+<meta property="og:image" content="https://www.lantro.example/img/presence_sfondo.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="32x32" href="img/logo/logo-32.png">
+<link rel="apple-touch-icon" href="img/logo/logo-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="L&#x27;Antro — Recensioni" href="feed.xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap">
+
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Salta al contenuto</a>
+
+<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-camera" viewBox="0 0 32 24">
+    <rect x="0" y="2" width="21" height="20" rx="3" fill="currentColor"/>
+    <path d="M23 10l9-6v16l-9-6z" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-close" viewBox="0 0 24 24">
+    <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24">
+    <path d="M4 20l1-4.5L15.5 5A2.1 2.1 0 0 1 18.5 8L8 18.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24">
+    <path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24">
+    <path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24">
+    <path d="M9 4H4v5M15 4h5v5M15 20h5v-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header is-solid" id="header">
+  <div class="container site-header__inner">
+
+    <a class="logo" href="index.html" aria-label="L'Antro — home">
+      <img class="logo__icon" src="img/logo/logo-64.png" width="32" height="32" alt="">
+      <span class="logo__text"><strong>L'</strong>Antro</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigazione principale">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="index.html#home">Home</a></li>
+        <li><a class="nav__link" href="recensioni.html">Recensioni</a></li>
+        <li><a class="nav__link" href="archivio.html">Archivio</a></li>
+        <li><a class="nav__link is-active" href="registi.html" aria-current="page">Registi</a></li>
+        <li><a class="nav__link" href="gallery.html">Gallery</a></li>
+        <li><a class="nav__link" href="autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <button class="icon-btn" id="searchToggle" type="button"
+              aria-label="Apri la ricerca" aria-expanded="false" aria-controls="searchPanel">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"></use></svg>
+      </button>
+      <button class="burger" id="burger" type="button"
+              aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Pannello di ricerca -->
+  <div class="search-panel" id="searchPanel" hidden>
+    <div class="container search-panel__inner">
+      <form class="search-form" role="search" id="searchForm" method="get" action="recensioni.html">
+        <svg class="search-form__icon" width="20" height="20" aria-hidden="true"><use href="#i-search"></use></svg>
+        <label class="visually-hidden" for="searchInput">Cerca una recensione</label>
+        <input class="search-form__input" id="searchInput" name="q" type="search"
+               placeholder="Cerca un film, un regista, un genere…" autocomplete="off">
+        <button class="icon-btn search-form__close" id="searchClose" type="button" aria-label="Chiudi la ricerca">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </form>
+      <p class="search-panel__hint" id="searchStatus" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="section" id="registi" aria-labelledby="registi-title">
+    <div class="container">
+
+      <div class="section__head">
+        <div>
+          <nav class="crumbs" aria-label="Percorso">
+            <a href="index.html">Home</a> <span aria-hidden="true">/</span>
+            <span aria-current="page">Registi</span>
+          </nav>
+          <h1 class="section__title" id="registi-title">Registi</h1>
+          <p class="section__sub">Tutti i 59 registi dei film di cui abbiamo scritto.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="recensioni.html">
+          Vai alle recensioni
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <div class="grid grid--dirs">
+
+        <article class="dir" data-tags="zach cregger regista regia horror barbarian resident evil weapons">
+          <img class="dir__photo" src="img/registi/zach-cregger.jpg"
+               alt="Ritratto di Zach Cregger" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Horror</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Zach%20Cregger">Zach Cregger</a></h3>
+            <p class="dir__bio">
+              Americano, viene dalla commedia del gruppo The Whitest Kids U' Know. Con <em>Barbarian</em> e <em>Weapons</em> diventa uno dei nomi più attesi dell'horror americano.
+            </p>
+            <p class="dir__link">
+              <a href="movies/resident-evil.html">
+                Resident Evil
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+              <a href="movies/weapons.html">
+                Weapons
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+              <a href="movies/barbarian.html">
+                Barbarian
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="kane parsons regista regia horror fantascienza backrooms">
+          <img class="dir__photo" src="img/registi/kane-parsons.jpg"
+               alt="Ritratto di Kane Parsons" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Horror, Fantascienza</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Kane%20Parsons">Kane Parsons</a></h3>
+            <p class="dir__bio">
+              Statunitense, si fa conoscere giovanissimo su YouTube con la serie <em>Backrooms</em> (2022), pubblicata sul suo canale Kane Pixels. Con l'adattamento cinematografico <em>Backrooms</em> (2026) esordisce nel lungometraggio e diventa, a vent'anni, il regista più giovane ad arrivare primo al botteghino.
+            </p>
+            <p class="dir__link">
+              <a href="movies/backrooms.html">
+                Backrooms
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="damian mccarthy regista regia horror thriller hokum oddity">
+          <img class="dir__photo" src="img/registi/damian-mccarthy.jpg"
+               alt="Ritratto di Damian McCarthy" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Horror, Thriller</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Damian%20McCarthy">Damian McCarthy</a></h3>
+            <p class="dir__bio">
+              Irlandese della contea di Cork, dopo una serie di cortometraggi esordisce nel lungometraggio con <em>Caveat</em> (2020). Con <em>Oddity</em> (2024) vince il premio del pubblico Midnighter al SXSW, e nel 2026 dirige Adam Scott in <em>Hokum</em>.
+            </p>
+            <p class="dir__link">
+              <a href="movies/hokum.html">
+                Hokum
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+              <a href="movies/oddity.html">
+                Oddity
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="sam raimi regista regia horror commedia send help">
+          <img class="dir__photo" src="img/registi/sam-raimi.jpg"
+               alt="Ritratto di Sam Raimi" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Horror, Commedia</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Sam%20Raimi">Sam Raimi</a></h3>
+            <p class="dir__bio">
+              Nato nel Michigan, esordisce con <em>La casa</em> (1981), girato con l'amico Bruce Campbell, e ne fa una trilogia con <em>La casa 2</em> (1987) e <em>L'armata delle tenebre</em> (1992). Dopo la trilogia di <em>Spider-Man</em> (2002-2007) torna all'horror con <em>Drag Me to Hell</em> (2009) e, diciassette anni dopo, con <em>Send Help</em> (2026).
+            </p>
+            <p class="dir__link">
+              <a href="movies/send-help.html">
+                Send Help
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="nia dacosta regista regia horror drammatico candyman 28 years later: the bone temple">
+          <img class="dir__photo" src="img/registi/nia-dacosta.jpg"
+               alt="Ritratto di Nia DaCosta" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Horror, Drammatico</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Nia%20DaCosta">Nia DaCosta</a></h3>
+            <p class="dir__bio">
+              Americana, esordisce con <em>Little Woods</em>; dopo <em>Candyman</em> dirige <em>The Marvels</em> e <em>28 Years Later: The Bone Temple</em>.
+            </p>
+            <p class="dir__link">
+              <a href="movies/28-years-later-the-bone-temple.html">
+                28 Years Later: The Bone Temple
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+              <a href="movies/candyman.html">
+                Candyman
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="oz perkins regista regia horror fiaba gretel e hansel keeper longlegs">
+          <img class="dir__photo" src="img/registi/oz-perkins.jpg"
+               alt="Ritratto di Oz Perkins" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Horror, Fiaba</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Oz%20Perkins">Oz Perkins</a></h3>
+            <p class="dir__bio">
+              Americano, figlio di Anthony Perkins, attore prima che regista. Dirige <em>February</em>, <em>Gretel e Hansel</em> e in seguito <em>Longlegs</em>.
+            </p>
+            <p class="dir__link">
+              <a href="movies/keeper.html">
+                Keeper
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+              <a href="movies/longlegs.html">
+                Longlegs
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+              <a href="movies/gretel-e-hansel.html">
+                Gretel e Hansel
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="curry barker regista regia horror thriller obsession">
+          <img class="dir__photo" src="img/registi/curry-barker.jpg"
+               alt="Ritratto di Curry Barker" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Horror, Thriller</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Curry%20Barker">Curry Barker</a></h3>
+            <p class="dir__bio">
+              Statunitense, si fa conoscere su YouTube con il duo comico That's a Bad Idea e con il cortometraggio horror <em>The Chair</em> (2023). Dopo <em>Milk & Serial</em> (2024), distribuito gratuitamente in rete, arriva in sala con <em>Obsession</em>.
+            </p>
+            <p class="dir__link">
+              <a href="movies/obsession.html">
+                Obsession
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="guillermo del toro regista regia horror fantastico drammatico frankenstein">
+          <img class="dir__photo" src="img/registi/guillermo-del-toro.jpg"
+               alt="Ritratto di Guillermo del Toro" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Horror, Fantastico, Drammatico</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Guillermo%20del%20Toro">Guillermo del Toro</a></h3>
+            <p class="dir__bio">
+              Messicano, esordisce con <em>Cronos</em> (1993) e si impone con <em>La spina del diavolo</em> (2001) e <em>Il labirinto del fauno</em> (2006). Con <em>La forma dell'acqua</em> (2017) vince l'Oscar per il miglior film e la miglior regia, e nel 2022 firma il suo <em>Pinocchio</em> in stop-motion.
+            </p>
+            <p class="dir__link">
+              <a href="movies/frankenstein.html">
+                Frankenstein
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="danny boyle regista regia horror fantascienza drammatico 28 years later">
+          <img class="dir__photo" src="img/registi/danny-boyle.jpg"
+               alt="Ritratto di Danny Boyle" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Horror, Fantascienza, Drammatico</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Danny%20Boyle">Danny Boyle</a></h3>
+            <p class="dir__bio">
+              Britannico, esordisce con <em>Piccoli omicidi tra amici</em> (1994) e si impone con <em>Trainspotting</em> (1996). Firma <em>28 giorni dopo</em> (2002) e vince l'Oscar per la regia con <em>The Millionaire</em> (2008).
+            </p>
+            <p class="dir__link">
+              <a href="movies/28-years-later.html">
+                28 Years Later
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="danny e michael philippou regista regia horror talk to me bring her back">
+          <img class="dir__photo" src="img/registi/danny-e-michael-philippou.jpg"
+               alt="Ritratto di Danny e Michael Philippou" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Horror</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Danny%20e%20Michael%20Philippou">Danny e Michael Philippou</a></h3>
+            <p class="dir__bio">
+              Gemelli australiani di Adelaide, nati come youtuber con il canale RackaRacka. Dopo <em>Talk to Me</em> firmano <em>Bring Her Back</em>.
+            </p>
+            <p class="dir__link">
+              <a href="movies/bring-her-back.html">
+                Bring Her Back
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+              <a href="movies/talk-to-me.html">
+                Talk to Me
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="sean byrne regista regia horror thriller dangerous animals">
+          <img class="dir__photo" src="img/registi/sean-byrne.jpg"
+               alt="Ritratto di Sean Byrne" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Horror, Thriller</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Sean%20Byrne">Sean Byrne</a></h3>
+            <p class="dir__bio">
+              Australiano, esordisce con <em>The Loved Ones</em> (2009) e firma poi <em>The Devil's Candy</em> (2015). Torna dietro la macchina da presa dieci anni più tardi con <em>Dangerous Animals</em>, presentato alla Quinzaine des cinéastes di Cannes.
+            </p>
+            <p class="dir__link">
+              <a href="movies/dangerous-animals.html">
+                Dangerous Animals
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="ryan coogler regista regia horror drammatico sinners">
+          <img class="dir__photo" src="img/registi/ryan-coogler.jpg"
+               alt="Ritratto di Ryan Coogler" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Horror, Drammatico</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Ryan%20Coogler">Ryan Coogler</a></h3>
+            <p class="dir__bio">
+              Nato a Oakland, esordisce con <em>Fruitvale Station</em> (2013) e passa al grande cinema di studio con <em>Creed</em> (2015) e <em>Black Panther</em> (2018). Dopo <em>Black Panther: Wakanda Forever</em> (2022) torna a un soggetto originale con <em>Sinners</em> (2025).
+            </p>
+            <p class="dir__link">
+              <a href="movies/sinners.html">
+                Sinners
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="michael shanks regista regia horror commedia together">
+          <img class="dir__photo" src="img/registi/michael-shanks.jpg"
+               alt="Ritratto di Michael Shanks" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Horror, Commedia</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Michael%20Shanks">Michael Shanks</a></h3>
+            <p class="dir__bio">
+              Australiano, si fa conoscere su YouTube con il canale TimTimFed e lavora tra cortometraggi e televisione, con un solido background negli effetti visivi. Esordisce nel lungometraggio con <em>Together</em> (2025), presentato al Sundance.
+            </p>
+            <p class="dir__link">
+              <a href="movies/together.html">
+                Together
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="emilie blichfeldt regista regia horror fantastico the ugly stepsister">
+          <img class="dir__photo" src="img/registi/emilie-blichfeldt.jpg"
+               alt="Ritratto di Emilie Blichfeldt" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Horror, Fantastico</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Emilie%20Blichfeldt">Emilie Blichfeldt</a></h3>
+            <p class="dir__bio">
+              Norvegese, si diploma alla Scuola di cinema norvegese, dove nasce il progetto del suo primo lungometraggio. Esordisce con <em>The Ugly Stepsister</em> (2025), presentato al Sundance e premiato come miglior film a Sitges.
+            </p>
+            <p class="dir__link">
+              <a href="movies/the-ugly-stepsister.html">
+                The Ugly Stepsister
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="leigh whannell regista regia horror thriller the invisible man wolf man">
+          <img class="dir__photo" src="img/registi/leigh-whannell.jpg"
+               alt="Ritratto di Leigh Whannell" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Horror, Thriller</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Leigh%20Whannell">Leigh Whannell</a></h3>
+            <p class="dir__bio">
+              Australiano, sceneggiatore di <em>Saw</em> con James Wan e co-creatore di <em>Insidious</em>. Da regista firma <em>Upgrade</em> e <em>The Invisible Man</em>.
+            </p>
+            <p class="dir__link">
+              <a href="movies/wolf-man.html">
+                Wolf Man
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+              <a href="movies/the-invisible-man.html">
+                The Invisible Man
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="robert eggers regista regia folk horror periodo the lighthouse the vvitch nosferatu">
+          <img class="dir__photo" src="img/registi/robert-eggers.jpg"
+               alt="Ritratto di Robert Eggers" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Folk horror, Periodo</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Robert%20Eggers">Robert Eggers</a></h3>
+            <p class="dir__bio">
+              Viene dalla scenografia teatrale e si vede in ogni chiodo inquadrato. Ricostruisce il passato dagli archivi e ci gira dentro l'orrore, con la fotografia di Jarin Blaschke e le musiche di Mark Korven.
+            </p>
+            <p class="dir__link">
+              <a href="movies/nosferatu.html">
+                Nosferatu
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+              <a href="movies/the-lighthouse.html">
+                The Lighthouse
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+              <a href="movies/the-vvitch.html">
+                The VVitch
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="fede álvarez regista regia horror thriller fantascienza alien: romulus">
+          <img class="dir__photo" src="img/registi/fede-alvarez.jpg"
+               alt="Ritratto di Fede Álvarez" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Horror, Thriller, Fantascienza</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Fede%20%C3%81lvarez">Fede Álvarez</a></h3>
+            <p class="dir__bio">
+              Uruguaiano, si fa notare con il cortometraggio <em>¡Ataque de pánico!</em> (2009) ed esordisce nel lungometraggio con il remake <em>La casa</em> (2013). Firma poi il thriller <em>L'uomo nel buio</em> (2016) e <em>Millennium – Quello che non uccide</em> (2018).
+            </p>
+            <p class="dir__link">
+              <a href="movies/alien-romulus.html">
+                Alien: Romulus
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="ti west regista regia horror slasher pearl x maxxxine">
+          <img class="dir__photo" src="img/registi/ti-west.jpg"
+               alt="Ritratto di Ti West" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Horror, Slasher</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Ti%20West">Ti West</a></h3>
+            <p class="dir__bio">
+              Americano, autore di <em>The House of the Devil</em> e <em>The Innkeepers</em>. Con <em>X</em>, <em>Pearl</em> e <em>MaXXXine</em> costruisce una trilogia sul cinema e sul desiderio di essere guardati.
+            </p>
+            <p class="dir__link">
+              <a href="movies/maxxxine.html">
+                MaXXXine
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+              <a href="movies/pearl.html">
+                Pearl
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+              <a href="movies/x.html">
+                X
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="coralie fargeat regista regia thriller body horror revenge the substance">
+          <img class="dir__photo" src="img/registi/coralie-fargeat.jpg"
+               alt="Ritratto di Coralie Fargeat" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Thriller, Body horror</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Coralie%20Fargeat">Coralie Fargeat</a></h3>
+            <p class="dir__bio">
+              Francese. <em>Revenge</em> è il suo esordio nel lungometraggio; con <em>The Substance</em> vince il premio per la sceneggiatura a Cannes.
+            </p>
+            <p class="dir__link">
+              <a href="movies/the-substance.html">
+                The Substance
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+              <a href="movies/revenge.html">
+                Revenge
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="steven soderbergh regista regia thriller sperimentale presence">
+          <img class="dir__photo" src="img/registi/steven-soderbergh.jpg"
+               alt="Ritratto di Steven Soderbergh" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Thriller, Sperimentale</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Steven%20Soderbergh">Steven Soderbergh</a></h3>
+            <p class="dir__bio">
+              Americano, Palma d'oro con <em>Sesso, bugie e videotape</em> e Oscar per <em>Traffic</em>. Spesso fotografa e monta da sé i suoi film, come in <em>Presence</em>.
+            </p>
+            <p class="dir__link">
+              <a href="movies/presence.html">
+                Presence
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="jt mollner regista regia thriller horror strange darling">
+          <img class="dir__photo" src="img/registi/jt-mollner.jpg"
+               alt="Ritratto di JT Mollner" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Thriller, Horror</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=JT%20Mollner">JT Mollner</a></h3>
+            <p class="dir__bio">
+              Americano, esordisce con il western <em>Outlaws and Angels</em>. <em>Strange Darling</em>, girato in 35mm e diviso in capitoli, è il suo secondo film.
+            </p>
+            <p class="dir__link">
+              <a href="movies/strange-darling.html">
+                Strange Darling
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="demián rugna regista regia horror when evil lurks">
+          <img class="dir__photo" src="img/registi/demian-rugna.jpg"
+               alt="Ritratto di Demián Rugna" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Horror</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Demi%C3%A1n%20Rugna">Demián Rugna</a></h3>
+            <p class="dir__bio">
+              Argentino, autore di <em>Terrified</em> (<em>Aterrados</em>). <em>When Evil Lurks</em> lo impone come una delle voci più feroci dell'horror latinoamericano.
+            </p>
+            <p class="dir__link">
+              <a href="movies/when-evil-lurks.html">
+                When Evil Lurks
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="rob savage regista regia horror the boogeyman">
+          <img class="dir__photo" src="img/registi/rob-savage.jpg"
+               alt="Ritratto di Rob Savage" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Horror</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Rob%20Savage">Rob Savage</a></h3>
+            <p class="dir__bio">
+              Britannico, si fa notare con <em>Host</em>, girato interamente su Zoom durante il lockdown; poi <em>Dashcam</em> e <em>The Boogeyman</em>.
+            </p>
+            <p class="dir__link">
+              <a href="movies/the-boogeyman.html">
+                The Boogeyman
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="cameron e colin cairnes regista regia horror late night with the devil">
+          <img class="dir__photo" src="img/registi/cameron-e-colin-cairnes.jpg"
+               alt="Ritratto di Cameron e Colin Cairnes" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Horror</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Cameron%20e%20Colin%20Cairnes">Cameron e Colin Cairnes</a></h3>
+            <p class="dir__bio">
+              Fratelli australiani, autori di <em>100 Bloody Acres</em> e <em>Scare Campaign</em>; <em>Late Night with the Devil</em> è il loro film più celebre.
+            </p>
+            <p class="dir__link">
+              <a href="movies/late-night-with-the-devil.html">
+                Late Night with the Devil
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="brandon cronenberg regista regia body horror fantascienza infinity pool">
+          <img class="dir__photo" src="img/registi/brandon-cronenberg.jpg"
+               alt="Ritratto di Brandon Cronenberg" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Body horror, Fantascienza</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Brandon%20Cronenberg">Brandon Cronenberg</a></h3>
+            <p class="dir__bio">
+              Canadese, figlio di David. Dopo <em>Antiviral</em> e <em>Possessor</em>, con <em>Infinity Pool</em> continua a interrogare l'identità attraverso il corpo.
+            </p>
+            <p class="dir__link">
+              <a href="movies/infinity-pool.html">
+                Infinity Pool
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="parker finn regista regia horror smile">
+          <img class="dir__photo" src="img/registi/parker-finn.jpg"
+               alt="Ritratto di Parker Finn" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Horror</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Parker%20Finn">Parker Finn</a></h3>
+            <p class="dir__bio">
+              Americano, trasforma il suo cortometraggio <em>Laura Hasn't Slept</em> nel lungometraggio <em>Smile</em>, a cui segue <em>Smile 2</em>.
+            </p>
+            <p class="dir__link">
+              <a href="movies/smile.html">
+                Smile
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="mark mylod regista regia commedia nera thriller the menu">
+          <img class="dir__photo" src="img/registi/mark-mylod.jpg"
+               alt="Ritratto di Mark Mylod" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Commedia nera, Thriller</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Mark%20Mylod">Mark Mylod</a></h3>
+            <p class="dir__bio">
+              Britannico, regista di molti episodi di <em>Succession</em> e <em>Il Trono di Spade</em>. <em>The Menu</em> porta al cinema la sua satira dei ricchi.
+            </p>
+            <p class="dir__link">
+              <a href="movies/the-menu.html">
+                The Menu
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="luca guadagnino regista regia drammatico horror bones and all suspiria">
+          <img class="dir__photo" src="img/registi/luca-guadagnino.jpg"
+               alt="Ritratto di Luca Guadagnino" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Drammatico, Horror</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Luca%20Guadagnino">Luca Guadagnino</a></h3>
+            <p class="dir__bio">
+              Palermitano, autore di <em>Io sono l'amore</em>, <em>A Bigger Splash</em> e <em>Chiamami col tuo nome</em>. Con <em>Suspiria</em> rilegge il classico di Dario Argento.
+            </p>
+            <p class="dir__link">
+              <a href="movies/bones-and-all.html">
+                Bones and All
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+              <a href="movies/suspiria.html">
+                Suspiria
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="david cronenberg regista regia body horror fantascienza crimes of the future">
+          <img class="dir__photo" src="img/registi/david-cronenberg.jpg"
+               alt="Ritratto di David Cronenberg" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Body horror, Fantascienza</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=David%20Cronenberg">David Cronenberg</a></h3>
+            <p class="dir__bio">
+              Canadese, padre del body horror: <em>Videodrome</em>, <em>La mosca</em>, <em>Crash</em>, <em>eXistenZ</em>. Con <em>Crimes of the Future</em> torna al corpo come territorio politico.
+            </p>
+            <p class="dir__link">
+              <a href="movies/crimes-of-the-future.html">
+                Crimes of the Future
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="alex garland regista regia fantascienza men annihilation">
+          <img class="dir__photo" src="img/registi/alex-garland.jpg"
+               alt="Ritratto di Alex Garland" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Fantascienza</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Alex%20Garland">Alex Garland</a></h3>
+            <p class="dir__bio">
+              Britannico, romanziere e sceneggiatore per Danny Boyle (<em>28 giorni dopo</em>, <em>Sunshine</em>). Esordisce alla regia con <em>Ex Machina</em>.
+            </p>
+            <p class="dir__link">
+              <a href="movies/men.html">
+                Men
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+              <a href="movies/annihilation.html">
+                Annihilation
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="christian tafdrup regista regia drammatico horror speak no evil">
+          <img class="dir__photo" src="img/registi/christian-tafdrup.jpg"
+               alt="Ritratto di Christian Tafdrup" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Drammatico, Horror</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Christian%20Tafdrup">Christian Tafdrup</a></h3>
+            <p class="dir__bio">
+              Danese, attore prima che regista; dopo <em>Parents</em> e <em>A Horrible Woman</em> firma con <em>Speak No Evil</em> uno degli horror europei più crudeli del decennio.
+            </p>
+            <p class="dir__link">
+              <a href="movies/speak-no-evil.html">
+                Speak No Evil
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="chloe okuno regista regia thriller horror watcher">
+          <img class="dir__photo" src="img/registi/chloe-okuno.jpg"
+               alt="Ritratto di Chloe Okuno" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Thriller, Horror</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Chloe%20Okuno">Chloe Okuno</a></h3>
+            <p class="dir__bio">
+              Americana, firma un episodio di <em>V/H/S/94</em>. <em>Watcher</em> è il suo esordio nel lungometraggio.
+            </p>
+            <p class="dir__link">
+              <a href="movies/watcher.html">
+                Watcher
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="mimi cave regista regia thriller horror fresh">
+          <img class="dir__photo" src="img/registi/mimi-cave.jpg"
+               alt="Ritratto di Mimi Cave" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Thriller, Horror</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Mimi%20Cave">Mimi Cave</a></h3>
+            <p class="dir__bio">
+              Americana, viene dai videoclip e dal cortometraggio. <em>Fresh</em> è il suo primo lungometraggio, seguito da <em>Holland</em>.
+            </p>
+            <p class="dir__link">
+              <a href="movies/fresh.html">
+                Fresh
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="emma de swaef, marc james roels, niki lindroth von bahr, paloma baeza regista regia animazione the house">
+          <img class="dir__photo" src="img/registi/emma-de-swaef.jpg"
+               alt="Ritratto di Emma de Swaef, Marc James Roels, Niki Lindroth von Bahr, Paloma Baeza" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Animazione</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Emma%20de%20Swaef%2C%20Marc%20James%20Roels%2C%20Niki%20Lindroth%20von%20Bahr%2C%20Paloma%20Baeza">Emma de Swaef, Marc James Roels, Niki Lindroth von Bahr, Paloma Baeza</a></h3>
+            <p class="dir__bio">
+              Quattro autori dell'animazione in stop-motion europea, ognuno firma un capitolo di <em>The House</em>: la coppia belga de Swaef e Roels, la svedese Lindroth von Bahr e la britannica Baeza.
+            </p>
+            <p class="dir__link">
+              <a href="movies/the-house.html">
+                The House
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="matt bettinelli-olpin, tyler gillett regista regia horror slasher scream">
+          <img class="dir__photo" src="img/registi/matt-bettinelli-olpin-tyler-gillett.jpg"
+               alt="Ritratto di Matt Bettinelli-Olpin, Tyler Gillett" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Horror, Slasher</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Matt%20Bettinelli-Olpin%2C%20Tyler%20Gillett">Matt Bettinelli-Olpin, Tyler Gillett</a></h3>
+            <p class="dir__bio">
+              Americani, metà del collettivo Radio Silence: <em>Ready or Not</em>, i due nuovi <em>Scream</em> e <em>Abigail</em>. Horror veloce, sanguinoso e consapevole delle proprie regole.
+            </p>
+            <p class="dir__link">
+              <a href="movies/scream.html">
+                Scream
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="edgar wright regista regia commedia horror last night in soho">
+          <img class="dir__photo" src="img/registi/edgar-wright.jpg"
+               alt="Ritratto di Edgar Wright" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Commedia, Horror</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Edgar%20Wright">Edgar Wright</a></h3>
+            <p class="dir__bio">
+              Britannico, autore della Trilogia del Cornetto (<em>L'alba dei morti dementi</em>, <em>Hot Fuzz</em>, <em>La fine del mondo</em>), di <em>Scott Pilgrim</em> e <em>Baby Driver</em>. Un cinema di montaggio e di musica.
+            </p>
+            <p class="dir__link">
+              <a href="movies/last-night-in-soho.html">
+                Last Night in Soho
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="phil tippett regista regia animazione effetti speciali mad god">
+          <img class="dir__photo" src="img/registi/phil-tippett.jpg"
+               alt="Ritratto di Phil Tippett" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Animazione, Effetti speciali</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Phil%20Tippett">Phil Tippett</a></h3>
+            <p class="dir__bio">
+              Americano, maestro degli effetti speciali in passo uno: le creature di <em>Star Wars</em>, <em>RoboCop</em> e <em>Jurassic Park</em>. <em>Mad God</em> è il progetto personale di una vita.
+            </p>
+            <p class="dir__link">
+              <a href="movies/mad-god.html">
+                Mad God
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="julia ducournau regista regia body horror drammatico titane raw">
+          <img class="dir__photo" src="img/registi/julia-ducournau.jpg"
+               alt="Ritratto di Julia Ducournau" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Body horror, Drammatico</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Julia%20Ducournau">Julia Ducournau</a></h3>
+            <p class="dir__bio">
+              Francese, formata alla Fémis. <em>Raw</em> è il suo primo lungometraggio; con <em>Titane</em> vince la Palma d'oro a Cannes nel 2021.
+            </p>
+            <p class="dir__link">
+              <a href="movies/titane.html">
+                Titane
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+              <a href="movies/raw.html">
+                Raw
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="rob jabbaz regista regia horror splatter the sadness">
+          <img class="dir__photo" src="img/registi/rob-jabbaz.jpg"
+               alt="Ritratto di Rob Jabbaz" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Horror, Splatter</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Rob%20Jabbaz">Rob Jabbaz</a></h3>
+            <p class="dir__bio">
+              Canadese trapiantato a Taiwan, viene dall'animazione. <em>The Sadness</em> è il suo primo lungometraggio.
+            </p>
+            <p class="dir__link">
+              <a href="movies/the-sadness.html">
+                The Sadness
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="aneesh chaganty regista regia thriller run">
+          <img class="dir__photo" src="img/registi/aneesh-chaganty.jpg"
+               alt="Ritratto di Aneesh Chaganty" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Thriller</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Aneesh%20Chaganty">Aneesh Chaganty</a></h3>
+            <p class="dir__bio">
+              Americano, esordisce con <em>Searching</em>, thriller raccontato interamente attraverso gli schermi. <em>Run</em> è il suo secondo film.
+            </p>
+            <p class="dir__link">
+              <a href="movies/run.html">
+                Run
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="richard stanley regista regia fantascienza horror color out of space">
+          <img class="dir__photo" src="img/registi/richard-stanley.jpg"
+               alt="Ritratto di Richard Stanley" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Fantascienza, Horror</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Richard%20Stanley">Richard Stanley</a></h3>
+            <p class="dir__bio">
+              Sudafricano, autore di culto di <em>Hardware</em> e <em>Dust Devil</em>. Torna al lungometraggio di finzione dopo oltre vent'anni con <em>Color Out of Space</em>.
+            </p>
+            <p class="dir__link">
+              <a href="movies/color-out-of-space.html">
+                Color Out of Space
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="joe begos regista regia horror indipendente bliss">
+          <img class="dir__photo" src="img/registi/joe-begos.jpg"
+               alt="Ritratto di Joe Begos" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Horror indipendente</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Joe%20Begos">Joe Begos</a></h3>
+            <p class="dir__bio">
+              Americano, regista dell'horror indipendente a basso budget: <em>Almost Human</em>, <em>The Mind's Eye</em>, <em>Bliss</em> e <em>VFW</em>.
+            </p>
+            <p class="dir__link">
+              <a href="movies/bliss.html">
+                Bliss
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="andré øvredal regista regia horror fantasy scary stories to tell in the dark">
+          <img class="dir__photo" src="img/registi/andre-ovredal.jpg"
+               alt="Ritratto di André Øvredal" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Horror, Fantasy</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Andr%C3%A9%20%C3%98vredal">André Øvredal</a></h3>
+            <p class="dir__bio">
+              Norvegese, si fa conoscere con <em>Troll Hunter</em>, poi <em>Autopsy</em> e <em>Scary Stories to Tell in the Dark</em>, prodotto da Guillermo del Toro.
+            </p>
+            <p class="dir__link">
+              <a href="movies/scary-stories-to-tell-in-the-dark.html">
+                Scary Stories to Tell in the Dark
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="ari aster regista regia horror drammatico midsommar hereditary">
+          <img class="dir__photo" src="img/registi/ari-aster.jpg"
+               alt="Ritratto di Ari Aster" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Horror, Drammatico</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Ari%20Aster">Ari Aster</a></h3>
+            <p class="dir__bio">
+              Americano, si fa notare con cortometraggi disturbanti. Con <em>Hereditary</em> e <em>Midsommar</em> firma due degli horror più discussi del decennio, entrambi sul lutto.
+            </p>
+            <p class="dir__link">
+              <a href="movies/midsommar.html">
+                Midsommar
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+              <a href="movies/hereditary.html">
+                Hereditary
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="jordan peele regista regia horror satira sociale us get out">
+          <img class="dir__photo" src="img/registi/jordan-peele.jpg"
+               alt="Ritratto di Jordan Peele" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Horror, Satira sociale</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Jordan%20Peele">Jordan Peele</a></h3>
+            <p class="dir__bio">
+              Americano, viene dalla comicità del duo Key &amp; Peele. Esordisce alla regia con <em>Get Out</em>, Oscar per la sceneggiatura originale, poi <em>Us</em> e <em>Nope</em>.
+            </p>
+            <p class="dir__link">
+              <a href="movies/us.html">
+                Us
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+              <a href="movies/get-out.html">
+                Get Out
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="gaspar noé regista regia drammatico sperimentale climax">
+          <img class="dir__photo" src="img/registi/gaspar-noe.jpg"
+               alt="Ritratto di Gaspar Noé" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Drammatico, Sperimentale</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Gaspar%20No%C3%A9">Gaspar Noé</a></h3>
+            <p class="dir__bio">
+              Nato a Buenos Aires, francese d'adozione, autore di <em>Seul contre tous</em>, <em>Irréversible</em>, <em>Enter the Void</em> e <em>Love</em>.
+            </p>
+            <p class="dir__link">
+              <a href="movies/climax.html">
+                Climax
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="john krasinski regista regia horror fantascienza a quiet place">
+          <img class="dir__photo" src="img/registi/john-krasinski.jpg"
+               alt="Ritratto di John Krasinski" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Horror, Fantascienza</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=John%20Krasinski">John Krasinski</a></h3>
+            <p class="dir__bio">
+              Attore americano, noto per la serie <em>The Office</em>. In <em>A Quiet Place</em> dirige sé stesso accanto a Emily Blunt.
+            </p>
+            <p class="dir__link">
+              <a href="movies/a-quiet-place.html">
+                A Quiet Place
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="shin&#x27;ichirō ueda regista regia commedia horror one cut of the dead">
+          <img class="dir__photo" src="img/registi/shinichiro-ueda.jpg"
+               alt="Ritratto di Shin&#x27;ichirō Ueda" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Commedia, Horror</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Shin%27ichir%C5%8D%20Ueda">Shin&#x27;ichirō Ueda</a></h3>
+            <p class="dir__bio">
+              Giapponese, viene dal cortometraggio e dal cinema indipendente. <em>One Cut of the Dead</em>, girato con un budget minimo, diventa un fenomeno al botteghino in patria.
+            </p>
+            <p class="dir__link">
+              <a href="movies/one-cut-of-the-dead.html">
+                One Cut of the Dead
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="andy muschietti regista regia horror it">
+          <img class="dir__photo" src="img/registi/andy-muschietti.jpg"
+               alt="Ritratto di Andy Muschietti" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Horror</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Andy%20Muschietti">Andy Muschietti</a></h3>
+            <p class="dir__bio">
+              Argentino, esordisce con <em>La madre</em>, prodotto da Guillermo del Toro. Porta sullo schermo i due capitoli di <em>It</em> tratti da Stephen King.
+            </p>
+            <p class="dir__link">
+              <a href="movies/it.html">
+                It
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="ridley scott regista regia fantascienza epico alien: covenant">
+          <img class="dir__photo" src="img/registi/ridley-scott.jpg"
+               alt="Ritratto di Ridley Scott" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Fantascienza, Epico</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Ridley%20Scott">Ridley Scott</a></h3>
+            <p class="dir__bio">
+              Britannico, regista di <em>Alien</em>, <em>Blade Runner</em>, <em>Thelma &amp; Louise</em> e <em>Il gladiatore</em>. Con <em>Prometheus</em> e <em>Alien: Covenant</em> torna alla saga che aveva inaugurato.
+            </p>
+            <p class="dir__link">
+              <a href="movies/alien-covenant.html">
+                Alien: Covenant
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="trey edward shults regista regia drammatico horror it comes at night">
+          <img class="dir__photo" src="img/registi/trey-edward-shults.jpg"
+               alt="Ritratto di Trey Edward Shults" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Drammatico, Horror</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Trey%20Edward%20Shults">Trey Edward Shults</a></h3>
+            <p class="dir__bio">
+              Americano, esordisce con <em>Krisha</em>, poi <em>It Comes at Night</em> e <em>Waves</em>: famiglie chiuse in sé stesse, raccontate con uno sguardo inquieto.
+            </p>
+            <p class="dir__link">
+              <a href="movies/it-comes-at-night.html">
+                It Comes at Night
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="gore verbinski regista regia horror avventura a cure for wellness">
+          <img class="dir__photo" src="img/registi/gore-verbinski.jpg"
+               alt="Ritratto di Gore Verbinski" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Horror, Avventura</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Gore%20Verbinski">Gore Verbinski</a></h3>
+            <p class="dir__bio">
+              Americano, regista di <em>The Ring</em>, della trilogia dei <em>Pirati dei Caraibi</em> e di <em>Rango</em>, premio Oscar per l'animazione.
+            </p>
+            <p class="dir__link">
+              <a href="movies/a-cure-for-wellness.html">
+                A Cure for Wellness
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="nicolas winding refn regista regia thriller neo-noir the neon demon">
+          <img class="dir__photo" src="img/registi/nicolas-winding-refn.jpg"
+               alt="Ritratto di Nicolas Winding Refn" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Thriller, Neo-noir</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Nicolas%20Winding%20Refn">Nicolas Winding Refn</a></h3>
+            <p class="dir__bio">
+              Danese, autore della trilogia <em>Pusher</em>, di <em>Bronson</em> e di <em>Drive</em>, premiato per la regia a Cannes. Un cinema di superfici, neon e silenzi.
+            </p>
+            <p class="dir__link">
+              <a href="movies/the-neon-demon.html">
+                The Neon Demon
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="yeon sang-ho regista regia horror animazione train to busan">
+          <img class="dir__photo" src="img/registi/yeon-sang-ho.jpg"
+               alt="Ritratto di Yeon Sang-ho" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Horror, Animazione</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Yeon%20Sang-ho">Yeon Sang-ho</a></h3>
+            <p class="dir__bio">
+              Sudcoreano, viene dall'animazione (<em>The King of Pigs</em>, <em>Seoul Station</em>). <em>Train to Busan</em> è il suo primo film dal vero.
+            </p>
+            <p class="dir__link">
+              <a href="movies/train-to-busan.html">
+                Train to Busan
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="dan trachtenberg regista regia thriller fantascienza 10 cloverfield lane">
+          <img class="dir__photo" src="img/registi/dan-trachtenberg.jpg"
+               alt="Ritratto di Dan Trachtenberg" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Thriller, Fantascienza</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Dan%20Trachtenberg">Dan Trachtenberg</a></h3>
+            <p class="dir__bio">
+              Americano, viene dalla pubblicità e dai cortometraggi. Esordisce nel lungometraggio con <em>10 Cloverfield Lane</em>, poi rilancia la saga di Predator con <em>Prey</em>.
+            </p>
+            <p class="dir__link">
+              <a href="movies/10-cloverfield-lane.html">
+                10 Cloverfield Lane
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="s. craig zahler regista regia western horror bone tomahawk">
+          <img class="dir__photo" src="img/registi/s-craig-zahler.jpg"
+               alt="Ritratto di S. Craig Zahler" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Western, Horror</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=S.%20Craig%20Zahler">S. Craig Zahler</a></h3>
+            <p class="dir__bio">
+              Americano, romanziere, sceneggiatore e musicista. Dopo <em>Bone Tomahawk</em> dirige <em>Brawl in Cell Block 99</em> e <em>Dragged Across Concrete</em>.
+            </p>
+            <p class="dir__link">
+              <a href="movies/bone-tomahawk.html">
+                Bone Tomahawk
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="m. night shyamalan regista regia horror thriller the visit">
+          <img class="dir__photo" src="img/registi/m-night-shyamalan.jpg"
+               alt="Ritratto di M. Night Shyamalan" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Horror, Thriller</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=M.%20Night%20Shyamalan">M. Night Shyamalan</a></h3>
+            <p class="dir__bio">
+              Nato in India e cresciuto a Philadelphia, esplode con <em>Il sesto senso</em>, poi <em>Unbreakable</em> e <em>Signs</em>. Con <em>The Visit</em> torna a un horror piccolo e a basso budget.
+            </p>
+            <p class="dir__link">
+              <a href="movies/the-visit.html">
+                The Visit
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="jeremy saulnier regista regia thriller horror green room">
+          <img class="dir__photo" src="img/registi/jeremy-saulnier.jpg"
+               alt="Ritratto di Jeremy Saulnier" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Thriller, Horror</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Jeremy%20Saulnier">Jeremy Saulnier</a></h3>
+            <p class="dir__bio">
+              Americano, direttore della fotografia prima che regista. Dopo <em>Blue Ruin</em> firma <em>Green Room</em> e <em>Hold the Dark</em>: violenza secca, improvvisa, senza coreografie.
+            </p>
+            <p class="dir__link">
+              <a href="movies/green-room.html">
+                Green Room
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="david robert mitchell regista regia horror mystery it follows">
+          <img class="dir__photo" src="img/registi/david-robert-mitchell.jpg"
+               alt="Ritratto di David Robert Mitchell" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Horror, Mystery</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=David%20Robert%20Mitchell">David Robert Mitchell</a></h3>
+            <p class="dir__bio">
+              Michigan, pochi film e nessuna fretta. Gira l'adolescenza come un territorio già finito e usa il fondo dell'inquadratura meglio di chiunque altro nel genere.
+            </p>
+            <p class="dir__link">
+              <a href="movies/it-follows.html">
+                It Follows
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="dir" data-tags="jennifer kent regista regia horror drammatico the babadook">
+          <img class="dir__photo" src="img/registi/jennifer-kent.jpg"
+               alt="Ritratto di Jennifer Kent" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">Horror, Drammatico</p>
+            <h3 class="dir__name"><a class="dir__all" href="recensioni.html?regista=Jennifer%20Kent">Jennifer Kent</a></h3>
+            <p class="dir__bio">
+              Australiana, ex attrice, ha imparato il mestiere osservando il set di <em>Dogville</em>. Fa film scomodi sul dolore delle donne e non ha mai chiesto scusa per nessuno di essi.
+            </p>
+            <p class="dir__link">
+              <a href="movies/the-babadook.html">
+                The Babadook
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+            </p>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="no-results" id="noDirs" hidden>Nessun regista corrisponde alla tua ricerca.</p>
+
+      <p class="credit">Ritratti da Wikimedia Commons — Curry Barker: <a href="https://commons.wikimedia.org/wiki/Curry_Barker_at_the_2025_Toronto_International_Film_Festival.jpg">Kevin Payravi</a>, CC BY-SA 4.0; Damian McCarthy: <a href="https://commons.wikimedia.org/wiki/Damian_McCarthy_2013.jpg">DONOSTIA KULTURA</a>, CC BY-SA 2.0; Danny Boyle: <a href="https://commons.wikimedia.org/wiki/Danny_Boyle_2019_%28cropped%29.jpg">Montclair Film</a>, CC BY 2.0; Emilie Blichfeldt: <a href="https://commons.wikimedia.org/wiki/Emilie_Blichfeldt_Deutschlandpremiere_The_Ugly_Stepsister_Berlinale_20250217a.jpg">IgorCalzone1</a>, CC0; Fede Álvarez: <a href="https://commons.wikimedia.org/wiki/Fede_Alvarez_by_Gage_Skidmore.jpg">Gage Skidmore</a>, CC BY-SA 3.0; Guillermo del Toro: <a href="https://commons.wikimedia.org/wiki/Guillermo_del_Toro_2023_%28cropped%29.jpg">Boungawa</a>, CC BY-SA 4.0; Kane Parsons: <a href="https://commons.wikimedia.org/wiki/Kane_Parsons_%28cropped%29.jpg">Lachlan and Austin Macfarlane</a>, CC BY 4.0; Michael Shanks: <a href="https://commons.wikimedia.org/wiki/Michael_Shanks_at_the_2025_Sundance_Film_Festival_03_%28cropped%29.jpg">Adam Chitayat</a>, CC BY-SA 4.0; Ryan Coogler: <a href="https://commons.wikimedia.org/wiki/Ryan_Coogler_by_Gage_Skidmore_%28cropped%29.jpg">Gage Skidmore</a>, CC BY-SA 3.0.</p>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+
+    <div class="site-footer__brand">
+      <a class="logo" href="index.html" aria-label="L'Antro — home">
+        <img class="logo__icon" src="img/logo/logo-64.png" width="32" height="32" alt="">
+        <span class="logo__text"><strong>L'</strong>Antro</span>
+      </a>
+      <p class="site-footer__about">
+        Recensioni di cinema scritte, senza fretta.
+        Un posto buio dove si parla di film per esteso.
+      </p>
+    </div>
+
+    <nav aria-labelledby="f-nav-1">
+      <h2 class="site-footer__title" id="f-nav-1">Esplora</h2>
+      <ul class="site-footer__list">
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="recensioni.html">Recensioni</a></li>
+        <li><a href="archivio.html">Archivio</a></li>
+        <li><a href="registi.html">Registi</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <nav aria-labelledby="f-nav-2">
+      <h2 class="site-footer__title" id="f-nav-2">Ultime recensioni</h2>
+      <ul class="site-footer__list site-footer__list--latest" id="footerLatest">
+        <li><a href="movies/resident-evil.html">Resident Evil <span>2026</span></a></li>
+        <li><a href="movies/backrooms.html">Backrooms <span>2026</span></a></li>
+        <li><a href="movies/hokum.html">Hokum <span>2026</span></a></li>
+        <li><a href="movies/send-help.html">Send Help <span>2026</span></a></li>
+      </ul>
+    </nav>
+
+    <div>
+      <h2 class="site-footer__title">Resta aggiornato</h2>
+      <p class="site-footer__about">Una nuova recensione al mese, nell'ultima settimana del mese.</p>
+      <a class="btn btn--ghost btn--sm" href="feed.xml">
+        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="2.2" fill="currentColor"/><path d="M3 10.5a10.5 10.5 0 0 1 10.5 10.5M3 3.5A17.5 17.5 0 0 1 20.5 21" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        Feed RSS
+      </a>
+    </div>
+
+  </div>
+  <div class="container site-footer__bottom">
+    <p>© <span id="year">2026</span> L'Antro. Testi di Paolo M., tutti i diritti riservati.</p>
+    <p class="site-footer__legal">Locandine e fotogrammi appartengono ai rispettivi aventi diritto e sono riprodotti a scopo di critica e discussione.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Torna in cima" hidden>
+  <svg width="20" height="20" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Registi",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "Person",
+        "name": "Steven Soderbergh",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "Person",
+        "name": "JT Mollner",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "Person",
+        "name": "Demián Rugna",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+        "@type": "Person",
+        "name": "Rob Savage",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "item": {
+        "@type": "Person",
+        "name": "Cameron e Colin Cairnes",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "item": {
+        "@type": "Person",
+        "name": "Brandon Cronenberg",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "item": {
+        "@type": "Person",
+        "name": "Danny e Michael Philippou",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "item": {
+        "@type": "Person",
+        "name": "Parker Finn",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "item": {
+        "@type": "Person",
+        "name": "Mark Mylod",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "item": {
+        "@type": "Person",
+        "name": "Ti West",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "item": {
+        "@type": "Person",
+        "name": "Luca Guadagnino",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "item": {
+        "@type": "Person",
+        "name": "Zach Cregger",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "item": {
+        "@type": "Person",
+        "name": "David Cronenberg",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "item": {
+        "@type": "Person",
+        "name": "Alex Garland",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "item": {
+        "@type": "Person",
+        "name": "Christian Tafdrup",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "item": {
+        "@type": "Person",
+        "name": "Chloe Okuno",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "item": {
+        "@type": "Person",
+        "name": "Mimi Cave",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "item": {
+        "@type": "Person",
+        "name": "Emma de Swaef, Marc James Roels, Niki Lindroth von Bahr, Paloma Baeza",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "item": {
+        "@type": "Person",
+        "name": "Matt Bettinelli-Olpin, Tyler Gillett",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "item": {
+        "@type": "Person",
+        "name": "Edgar Wright",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 21,
+      "item": {
+        "@type": "Person",
+        "name": "Nia DaCosta",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 22,
+      "item": {
+        "@type": "Person",
+        "name": "Phil Tippett",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 23,
+      "item": {
+        "@type": "Person",
+        "name": "Julia Ducournau",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 24,
+      "item": {
+        "@type": "Person",
+        "name": "Rob Jabbaz",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 25,
+      "item": {
+        "@type": "Person",
+        "name": "Aneesh Chaganty",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 26,
+      "item": {
+        "@type": "Person",
+        "name": "Leigh Whannell",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 27,
+      "item": {
+        "@type": "Person",
+        "name": "Oz Perkins",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 28,
+      "item": {
+        "@type": "Person",
+        "name": "Richard Stanley",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 29,
+      "item": {
+        "@type": "Person",
+        "name": "Joe Begos",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 30,
+      "item": {
+        "@type": "Person",
+        "name": "André Øvredal",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 31,
+      "item": {
+        "@type": "Person",
+        "name": "Ari Aster",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 32,
+      "item": {
+        "@type": "Person",
+        "name": "Robert Eggers",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 33,
+      "item": {
+        "@type": "Person",
+        "name": "Jordan Peele",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 34,
+      "item": {
+        "@type": "Person",
+        "name": "Gaspar Noé",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 35,
+      "item": {
+        "@type": "Person",
+        "name": "John Krasinski",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 36,
+      "item": {
+        "@type": "Person",
+        "name": "Shin'ichirō Ueda",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 37,
+      "item": {
+        "@type": "Person",
+        "name": "Coralie Fargeat",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 38,
+      "item": {
+        "@type": "Person",
+        "name": "Andy Muschietti",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 39,
+      "item": {
+        "@type": "Person",
+        "name": "Ridley Scott",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 40,
+      "item": {
+        "@type": "Person",
+        "name": "Trey Edward Shults",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 41,
+      "item": {
+        "@type": "Person",
+        "name": "Gore Verbinski",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 42,
+      "item": {
+        "@type": "Person",
+        "name": "Nicolas Winding Refn",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 43,
+      "item": {
+        "@type": "Person",
+        "name": "Yeon Sang-ho",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 44,
+      "item": {
+        "@type": "Person",
+        "name": "Dan Trachtenberg",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 45,
+      "item": {
+        "@type": "Person",
+        "name": "S. Craig Zahler",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 46,
+      "item": {
+        "@type": "Person",
+        "name": "M. Night Shyamalan",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 47,
+      "item": {
+        "@type": "Person",
+        "name": "Jeremy Saulnier",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 48,
+      "item": {
+        "@type": "Person",
+        "name": "David Robert Mitchell",
+        "jobTitle": "Regista"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 49,
+      "item": {
+        "@type": "Person",
+        "name": "Jennifer Kent",
+        "jobTitle": "Regista"
+      }
+    }
+  ]
+}
+</script>
+
+<script src="assets/js/catalog.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

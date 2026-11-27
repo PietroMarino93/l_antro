@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+
+<title>The Babadook — L&#x27;Antro</title>
+<meta name="description" content="Recensione di The Babadook (2014) di Jennifer Kent: Una madre vedova, un figlio difficile e un libro illustrato che non dovrebbe esistere. Jennifer Kent esordisce con un horror psicologico sul lutto, piccolo nei…">
+<link rel="canonical" href="https://www.lantro.example/movies/the-babadook.html">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="L'Antro">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="The Babadook — L&#x27;Antro">
+<meta property="og:description" content="Recensione di The Babadook (2014) di Jennifer Kent: Una madre vedova, un figlio difficile e un libro illustrato che non dovrebbe esistere. Jennifer Kent esordisce con un horror psicologico sul lutto, piccolo nei…">
+<meta property="og:image" content="https://www.lantro.example/img/the_babadook_sfondo.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="32x32" href="../img/logo/logo-32.png">
+<link rel="apple-touch-icon" href="../img/logo/logo-180.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="L&#x27;Antro — Recensioni" href="../feed.xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap">
+
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Salta al contenuto</a>
+
+<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-camera" viewBox="0 0 32 24">
+    <rect x="0" y="2" width="21" height="20" rx="3" fill="currentColor"/>
+    <path d="M23 10l9-6v16l-9-6z" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-close" viewBox="0 0 24 24">
+    <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24">
+    <path d="M4 20l1-4.5L15.5 5A2.1 2.1 0 0 1 18.5 8L8 18.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24">
+    <path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24">
+    <path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24">
+    <path d="M9 4H4v5M15 4h5v5M15 20h5v-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header is-solid" id="header">
+  <div class="container site-header__inner">
+
+    <a class="logo" href="../index.html" aria-label="L'Antro — home">
+      <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+      <span class="logo__text"><strong>L'</strong>Antro</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigazione principale">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="../index.html#home">Home</a></li>
+        <li><a class="nav__link is-active" href="../recensioni.html" aria-current="page">Recensioni</a></li>
+        <li><a class="nav__link" href="../archivio.html">Archivio</a></li>
+        <li><a class="nav__link" href="../registi.html">Registi</a></li>
+        <li><a class="nav__link" href="../gallery.html">Gallery</a></li>
+        <li><a class="nav__link" href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <button class="icon-btn" id="searchToggle" type="button"
+              aria-label="Apri la ricerca" aria-expanded="false" aria-controls="searchPanel">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"></use></svg>
+      </button>
+      <button class="burger" id="burger" type="button"
+              aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Pannello di ricerca -->
+  <div class="search-panel" id="searchPanel" hidden>
+    <div class="container search-panel__inner">
+      <form class="search-form" role="search" id="searchForm" method="get" action="../recensioni.html">
+        <svg class="search-form__icon" width="20" height="20" aria-hidden="true"><use href="#i-search"></use></svg>
+        <label class="visually-hidden" for="searchInput">Cerca una recensione</label>
+        <input class="search-form__input" id="searchInput" name="q" type="search"
+               placeholder="Cerca un film, un regista, un genere…" autocomplete="off">
+        <button class="icon-btn search-form__close" id="searchClose" type="button" aria-label="Chiudi la ricerca">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </form>
+      <p class="search-panel__hint" id="searchStatus" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</header>
+
+<div class="read-progress" id="readProgress" aria-hidden="true"><span></span></div>
+
+<main id="main">
+<article class="article">
+
+  <!-- ---------- Testata ---------- -->
+  <header class="article__head">
+    <div class="container article__head-inner">
+      <nav class="crumbs" aria-label="Percorso">
+        <a href="../index.html">Home</a> <span aria-hidden="true">/</span>
+        <a href="../recensioni.html">Recensioni</a> <span aria-hidden="true">/</span>
+        <span aria-current="page">The Babadook</span>
+      </nav>
+
+      <p class="badge badge--static">Psicologico</p>
+
+      <h1 class="article__title">The Babadook</h1>
+
+      <p class="article__standfirst">
+        Una madre vedova, un figlio difficile e un libro illustrato che non dovrebbe esistere. Jennifer Kent esordisce con un horror psicologico sul lutto, piccolo nei mezzi e feroce nella sostanza.
+      </p>
+
+      <p class="article__meta">
+        <span class="meta-item">
+          <svg class="ico-red" width="18" height="18" aria-hidden="true"><use href="#i-pen"></use></svg>
+          di <strong>Paolo M.</strong>
+        </span>
+        <span class="dot" aria-hidden="true"></span>
+        <time datetime="2020-06-27">27 giugno 2020</time>
+        <span class="dot" aria-hidden="true"></span>
+        <span class="meta-item">5 min di lettura</span>
+      </p>
+      <div class="share" role="group" aria-label="Condividi la recensione">
+        <span class="share__label">Condividi</span>
+        <a class="share__btn" data-share="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="share__btn" data-share="x" href="#" target="_blank" rel="noopener">X</a>
+        <a class="share__btn" data-share="facebook" href="#" target="_blank" rel="noopener">Facebook</a>
+        <button class="share__btn" data-share="copy" type="button">Copia link</button>
+      </div>
+    </div>
+  </header>
+
+  <figure class="article__hero" style="background-image:url('../img/the_babadook_sfondo.webp')">
+    <img src="../img/the_babadook_sfondo.webp"
+         alt="The Babadook (Jennifer Kent, 2014)" width="1000" height="563" fetchpriority="high" decoding="async">
+  </figure>
+
+  <!-- ---------- Corpo ---------- -->
+  <div class="container article__layout">
+
+    <div class="article__body">
+
+      <p>
+        C&#x27;è un momento, in ogni casa con un bambino piccolo, in cui la favola della buonanotte diventa un dovere: si sceglie un libro dallo scaffale, lo si apre sul cuscino, si legge a voce alta sperando che il sonno arrivi prima della fine. In The Babadook quel rito si inceppa alla prima pagina, perché il libro che il piccolo Samuel porge alla madre non lo ha comprato nessuno e nessuno sa da dove venga. È l&#x27;idea su cui l&#x27;australiana Jennifer Kent costruisce il suo esordio nel lungometraggio, uscito nel 2014 e sviluppato a partire da un suo cortometraggio precedente, Monster: un horror da camera, quasi tutto chiuso tra le pareti di una villetta di periferia, che usa le regole del cinema del terrore come grimaldello per arrivare altrove.
+      </p>
+
+      <p>
+        La premessa è semplice. Amelia (Essie Davis) è una madre vedova: il marito Oskar è morto in un incidente stradale, e da allora lei cresce da sola Samuel (Noah Wiseman), che ora ha quasi sette anni. Il bambino è iperattivo, insonne, ossessionato da un mostro immaginario contro cui costruisce armi artigianali. Amelia lavora in una casa di riposo, dorme pochissimo, ha una sorella, Claire, che la frequenta sempre meno volentieri, e una vicina anziana, la signora Roach, che è forse l&#x27;unica persona a guardarla senza giudicarla.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/the_babadook_01.webp"
+             alt="La lettura della buonanotte con il libro rosso di Mister Babadook" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Amelia (Essie Davis) legge a Samuel (Noah Wiseman) Mister Babadook, un libro che nessuno dei due riconosce.</figcaption>
+      </figure>
+
+      <p>
+        Una sera Samuel sceglie dallo scaffale un volume che nessuno dei due riconosce, un libro pop-up dalla copertina rossa intitolato Mister Babadook. Le rime sono da filastrocca, le illustrazioni in bianco e nero mostrano una figura allampanata con cilindro, cappotto e dita lunghissime, e il ritornello promette che una volta entrato in casa il Babadook non se ne andrà più. Amelia chiude il libro a metà, troppo tardi: da quel momento Samuel è convinto che la creatura sia reale, e il suo comportamento precipita. A scuola viene allontanato per aver portato un&#x27;arma fatta in casa, alla festa della cuginetta Ruby la spinge giù dalla casa sull&#x27;albero, e le crisi notturne diventano quotidiane.
+      </p>
+
+      <figure class="article__figure article__figure--wide">
+        <img src="../img/the_babadook_02.webp"
+             alt="Samuel, in cilindro e mantello, sul cavallo a dondolo della sua stanza" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Cilindro e mantello trasformano i giochi di Samuel in un&#x27;eco inquietante della creatura del libro.</figcaption>
+      </figure>
+
+      <p>
+        Kent costruisce la casa come un organismo che si ammala insieme ai suoi abitanti. Le pareti sono di un blu-grigio livido, gli interni bui anche di giorno, e il montaggio comincia a saltare i passaggi intermedi, ad accorciare le notti e a confonderle con i giorni, così che noi spettatori finiamo per condividere l&#x27;insonnia di Amelia. Lei taglia il libro a pezzi e lo butta; qualche giorno dopo lo ritrova sulla soglia di casa, ricomposto, con pagine nuove che non c&#x27;erano. Le illustrazioni aggiunte mostrano una donna che uccide il cane di famiglia, poi il figlio, poi se stessa. Amelia brucia il volume nel cortile. La creatura, nel frattempo, comincia a manifestarsi: una sagoma dietro una porta, un rumore di passi, una voce al telefono che ripete il proprio nome.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/the_babadook_03.webp"
+             alt="Una pagina di Mister Babadook, con la porta socchiusa e l&#x27;occhio che spia" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Le illustrazioni pop-up in bianco e nero affidano l&#x27;orrore a ciò che si nasconde dietro la porta.</figcaption>
+      </figure>
+
+      <p>
+        Intanto la vita sociale di Amelia si sfalda. La sorella Claire si allontana, al lavoro un collega le mostra una gentilezza che lei non riesce più a ricevere, i servizi sociali bussano alla porta. In una delle sequenze più riuscite, Amelia va al commissariato per denunciare le molestie e, mentre parla con gli agenti, vede appesi alla parete dietro di loro il cappotto e il cappello del Babadook. Le notti si riempiono di televisione accesa, di vecchi film muti e di immagini che la cinepresa lascia sospese tra visione e allucinazione. Il lavoro sul sonoro, fatto di scricchiolii, sussurri e del gracchiare cupo con cui la creatura annuncia se stessa, è ciò che tiene insieme questa discesa.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/the_babadook_04.webp"
+             alt="Amelia distesa sul letto, ripresa dall&#x27;alto con le braccia aperte" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Ripresa dall&#x27;alto sul letto, Amelia sembra sospesa nel buio: l&#x27;insonnia confonde ormai le notti con i giorni.</figcaption>
+      </figure>
+
+      <details class="spoiler">
+        <summary class="spoiler__summary">
+          <span class="spoiler__icon" aria-hidden="true">!</span>
+          <span class="spoiler__text">
+            <strong>La seconda parte contiene spoiler</strong>
+            <small>Da qui in avanti si rivela il finale. Tocca per continuare a leggere.</small>
+          </span>
+        </summary>
+        <div class="spoiler__body">
+
+      <p>
+        Il terzo atto rovescia le posizioni. Il Babadook non si limita più ad assediare la casa: entra in Amelia, che diventa a sua volta la minaccia. La madre spezza il collo al cane, insegue Samuel per le stanze, prova a strangolarlo; il bambino, con le trappole e le armi improvvisate che fino a quel momento ci erano sembrate il segno del suo disturbo, riesce a immobilizzarla in cantina. Lì, mentre Samuel le accarezza il viso, Amelia rigetta un fiotto di liquido nero e torna in sé. La creatura però non è sparita: quando riappare, Amelia la affronta urlando che quella è casa sua e che non può entrarci senza permesso. Il Babadook si ritira, uggiolando, e si rintana nella cantina. È lì, in quella stanza dove Amelia ha ammassato le cose del marito morto, che resterà.
+      </p>
+
+      <figure class="article__figure article__figure--wide">
+        <img src="../img/the_babadook_05.webp"
+             alt="Il volto di Amelia sporco di sangue, alla fine della notte più lunga" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Il volto ferito di Amelia, tra lacrime e sangue, misura il prezzo della lunga notte nella casa.</figcaption>
+      </figure>
+
+      <p>
+        L&#x27;epilogo è una mattina di sole. Si festeggia finalmente il compleanno di Samuel, in giardino, e Amelia raccoglie i lombrichi in una ciotola. Poi scende in cantina, posa il cibo sul pavimento e aspetta che qualcosa, nell&#x27;ombra, venga a prenderlo. Torna su, il figlio le chiede com&#x27;è andata, lei risponde che oggi la creatura era tranquilla.
+      </p>
+
+      <p>
+        In quasi tutto il cinema dell&#x27;orrore la salvezza coincide con l&#x27;espulsione: il male è un corpo estraneo da combattere, scacciare e annientare perché l&#x27;ordine iniziale torni al suo posto, è la grammatica dell&#x27;esorcismo classico. Jennifer Kent sceglie la via opposta, più onesta e più adulta: il Babadook non viene da fuori, è il lutto, la depressione, la rabbia repressa, ed è parte integrante di Amelia, sicché pretendere di cancellarlo significherebbe negare un pezzo della sua storia. Di qui il coraggio del film, che mostra ciò che il cinema mainstream tende quasi sempre a edulcorare, cioè il risentimento, la stanchezza feroce e persino il rifiuto silenzioso che una madre può provare per un figlio diventato il promemoria vivente di una perdita insopportabile; e di qui la precisione chirurgica con cui Kent maneggia pesi e misure del genere, facendo della casa uno spazio claustrofobico e livido in cui il vero orrore non sono gli artigli del mostro ma la fatica disumana di essere genitori quando il dolore non è stato elaborato. The Babadook non offre l&#x27;illusione che i fantasmi si sconfiggano una volta per tutte, ricorda piuttosto che per non farsi divorare dai propri demoni bisogna scendere in cantina, guardarli in faccia e nutrirli con la cura, il tempo e la pazienza della quotidianità.
+      </p>
+        </div>
+      </details>
+
+      <p class="article__signature">— P. M.</p>
+    </div>
+
+    <!-- ---------- Colonna laterale ---------- -->
+    <aside class="article__aside">
+
+      <figure class="aside-poster">
+        <img src="../img/the_babadook_poster.webp" alt="Locandina di The Babadook" width="440" height="660" decoding="async">
+        <figcaption>Locandina ufficiale</figcaption>
+      </figure>
+
+      <div class="article__aside-sticky">
+      <div class="filmcard">
+        <h2 class="filmcard__title">La scheda</h2>
+        <dl class="filmcard__list">
+          <dt>Titolo</dt><dd>The Babadook</dd>
+          <dt>Regia</dt><dd>Jennifer Kent</dd>
+          <dt>Sceneggiatura</dt><dd>Jennifer Kent</dd>
+          <dt>Anno</dt><dd>2014</dd>
+          <dt>Durata</dt><dd><time datetime="PT94M">94 min</time></dd>
+          <dt>Genere</dt><dd>Horror, Drammatico</dd>
+          <dt>Paese</dt><dd>Australia</dd>
+          <dt>Cast</dt><dd>Essie Davis, Noah Wiseman, Daniel Henshall, Hayley McElhinney, Barbara West, Ben Winspear</dd>
+          <dt>Musiche</dt><dd>Jed Kurzel</dd>
+          <dt>Fotografia</dt><dd>Radek Ładczuk</dd>
+          <dt>Uscita</dt><dd><time datetime="2014-05-22">22 maggio 2014</time> (Australia)</dd>
+        </dl>
+      </div>
+
+      <div class="authorcard">
+        <img class="authorcard__avatar" src="../img/autori/paolo-m.webp" alt="" width="58" height="58" loading="lazy" decoding="async">
+        <div>
+          <p class="authorcard__name">Paolo M.</p>
+          <p class="authorcard__bio">
+            Fondatore e unico autore de L'Antro. Appassionato di cinema horror, scrive per capire come funziona la paura e cosa racconta di noi.
+            <a href="../autori.html">Chi siamo</a>
+          </p>
+        </div>
+      </div>
+      </div>
+
+    </aside>
+  </div>
+
+  <!-- ---------- Precedente / successiva ---------- -->
+  <nav class="container postnav" aria-label="Recensioni vicine">
+    <span class="postnav__link postnav__link--empty" aria-hidden="true"></span>
+    <a class="postnav__link postnav__link--next" href="it-follows.html">
+      <img src="../img/it_follows_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>Recensione successiva →</small><strong>It Follows</strong></span>
+    </a>
+  </nav>
+
+  <!-- ---------- Correlate ---------- -->
+  <section class="section" aria-labelledby="related-title">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="related-title">Continua a leggere</h2>
+          <p class="section__sub">Tre recensioni dall'archivio, a partire da quelle dello stesso regista.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="../recensioni.html">
+          Tutte le recensioni
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <div class="grid" id="relatedGrid">
+
+        <article class="card">
+          <a class="card__media" href="candyman.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Soprannaturale</span>
+            <img src="../img/candyman_sfondo.webp" alt="Candyman" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2023-04-24">24 aprile 2023</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="candyman.html">Candyman</a></h3>
+          <p class="card__meta"><span>regia di Nia DaCosta</span><span class="dot" aria-hidden="true"></span><span>2021</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+        <article class="card">
+          <a class="card__media" href="midsommar.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Folk horror</span>
+            <img src="../img/midsommar_sfondo.webp" alt="Midsommar" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2022-06-27">27 giugno 2022</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="midsommar.html">Midsommar</a></h3>
+          <p class="card__meta"><span>regia di Ari Aster</span><span class="dot" aria-hidden="true"></span><span>2019</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+        <article class="card">
+          <a class="card__media" href="the-menu.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Satira sociale</span>
+            <img src="../img/the_menu_sfondo.webp" alt="The Menu" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2024-05-30">30 maggio 2024</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="the-menu.html">The Menu</a></h3>
+          <p class="card__meta"><span>regia di Mark Mylod</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</article>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+
+    <div class="site-footer__brand">
+      <a class="logo" href="../index.html" aria-label="L'Antro — home">
+        <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+        <span class="logo__text"><strong>L'</strong>Antro</span>
+      </a>
+      <p class="site-footer__about">
+        Recensioni di cinema scritte, senza fretta.
+        Un posto buio dove si parla di film per esteso.
+      </p>
+    </div>
+
+    <nav aria-labelledby="f-nav-1">
+      <h2 class="site-footer__title" id="f-nav-1">Esplora</h2>
+      <ul class="site-footer__list">
+        <li><a href="../index.html#home">Home</a></li>
+        <li><a href="../recensioni.html">Recensioni</a></li>
+        <li><a href="../archivio.html">Archivio</a></li>
+        <li><a href="../registi.html">Registi</a></li>
+        <li><a href="../gallery.html">Gallery</a></li>
+        <li><a href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <nav aria-labelledby="f-nav-2">
+      <h2 class="site-footer__title" id="f-nav-2">Ultime recensioni</h2>
+      <ul class="site-footer__list site-footer__list--latest" id="footerLatest">
+        <li><a href="../movies/resident-evil.html">Resident Evil <span>2026</span></a></li>
+        <li><a href="../movies/backrooms.html">Backrooms <span>2026</span></a></li>
+        <li><a href="../movies/hokum.html">Hokum <span>2026</span></a></li>
+        <li><a href="../movies/send-help.html">Send Help <span>2026</span></a></li>
+      </ul>
+    </nav>
+
+    <div>
+      <h2 class="site-footer__title">Resta aggiornato</h2>
+      <p class="site-footer__about">Una nuova recensione al mese, nell'ultima settimana del mese.</p>
+      <a class="btn btn--ghost btn--sm" href="../feed.xml">
+        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="2.2" fill="currentColor"/><path d="M3 10.5a10.5 10.5 0 0 1 10.5 10.5M3 3.5A17.5 17.5 0 0 1 20.5 21" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        Feed RSS
+      </a>
+    </div>
+
+  </div>
+  <div class="container site-footer__bottom">
+    <p>© <span id="year">2026</span> L'Antro. Testi di Paolo M., tutti i diritti riservati.</p>
+    <p class="site-footer__legal">Locandine e fotogrammi appartengono ai rispettivi aventi diritto e sono riprodotti a scopo di critica e discussione.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Torna in cima" hidden>
+  <svg width="20" height="20" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "The Babadook",
+  "description": "Recensione di The Babadook (2014) di Jennifer Kent: Una madre vedova, un figlio difficile e un libro illustrato che non dovrebbe esistere. Jennifer Kent esordisce con un horror psicologico sul lutto, piccolo nei…",
+  "inLanguage": "it-IT",
+  "datePublished": "2020-06-27",
+  "dateModified": "2020-06-27",
+  "image": "https://www.lantro.example/img/the_babadook_sfondo.webp",
+  "author": {
+    "@type": "Person",
+    "name": "Paolo M."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "L'Antro"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.lantro.example/movies/the-babadook.html"
+  },
+  "isPartOf": {
+    "@type": "Blog",
+    "@id": "https://www.lantro.example/#blog"
+  },
+  "about": {
+    "@type": "Movie",
+    "name": "The Babadook",
+    "dateCreated": "2014",
+    "duration": "PT94M",
+    "genre": [
+      "Horror",
+      "Drammatico"
+    ],
+    "director": {
+      "@type": "Person",
+      "name": "Jennifer Kent"
+    },
+    "actor": [
+      {
+        "@type": "Person",
+        "name": "Essie Davis"
+      },
+      {
+        "@type": "Person",
+        "name": "Noah Wiseman"
+      },
+      {
+        "@type": "Person",
+        "name": "Daniel Henshall"
+      },
+      {
+        "@type": "Person",
+        "name": "Hayley McElhinney"
+      }
+    ]
+  }
+}
+</script>
+
+<script src="../assets/js/catalog.js" defer></script>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

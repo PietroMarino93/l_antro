@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+
+<title>Run — L&#x27;Antro</title>
+<meta name="description" content="Recensione di Run (2020) di Aneesh Chaganty: Diciassette anni, una sedia a rotelle, molti farmaci e una madre premurosissima: poi Chloe trova nella spesa un flacone che non torna. Aneesh Chaganty firma un…">
+<link rel="canonical" href="https://www.lantro.example/movies/run.html">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="L'Antro">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Run — L&#x27;Antro">
+<meta property="og:description" content="Recensione di Run (2020) di Aneesh Chaganty: Diciassette anni, una sedia a rotelle, molti farmaci e una madre premurosissima: poi Chloe trova nella spesa un flacone che non torna. Aneesh Chaganty firma un…">
+<meta property="og:image" content="https://www.lantro.example/img/run_sfondo.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="32x32" href="../img/logo/logo-32.png">
+<link rel="apple-touch-icon" href="../img/logo/logo-180.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="L&#x27;Antro — Recensioni" href="../feed.xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap">
+
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Salta al contenuto</a>
+
+<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-camera" viewBox="0 0 32 24">
+    <rect x="0" y="2" width="21" height="20" rx="3" fill="currentColor"/>
+    <path d="M23 10l9-6v16l-9-6z" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-close" viewBox="0 0 24 24">
+    <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24">
+    <path d="M4 20l1-4.5L15.5 5A2.1 2.1 0 0 1 18.5 8L8 18.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24">
+    <path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24">
+    <path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24">
+    <path d="M9 4H4v5M15 4h5v5M15 20h5v-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header is-solid" id="header">
+  <div class="container site-header__inner">
+
+    <a class="logo" href="../index.html" aria-label="L'Antro — home">
+      <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+      <span class="logo__text"><strong>L'</strong>Antro</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigazione principale">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="../index.html#home">Home</a></li>
+        <li><a class="nav__link is-active" href="../recensioni.html" aria-current="page">Recensioni</a></li>
+        <li><a class="nav__link" href="../archivio.html">Archivio</a></li>
+        <li><a class="nav__link" href="../registi.html">Registi</a></li>
+        <li><a class="nav__link" href="../gallery.html">Gallery</a></li>
+        <li><a class="nav__link" href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <button class="icon-btn" id="searchToggle" type="button"
+              aria-label="Apri la ricerca" aria-expanded="false" aria-controls="searchPanel">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"></use></svg>
+      </button>
+      <button class="burger" id="burger" type="button"
+              aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Pannello di ricerca -->
+  <div class="search-panel" id="searchPanel" hidden>
+    <div class="container search-panel__inner">
+      <form class="search-form" role="search" id="searchForm" method="get" action="../recensioni.html">
+        <svg class="search-form__icon" width="20" height="20" aria-hidden="true"><use href="#i-search"></use></svg>
+        <label class="visually-hidden" for="searchInput">Cerca una recensione</label>
+        <input class="search-form__input" id="searchInput" name="q" type="search"
+               placeholder="Cerca un film, un regista, un genere…" autocomplete="off">
+        <button class="icon-btn search-form__close" id="searchClose" type="button" aria-label="Chiudi la ricerca">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </form>
+      <p class="search-panel__hint" id="searchStatus" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</header>
+
+<div class="read-progress" id="readProgress" aria-hidden="true"><span></span></div>
+
+<main id="main">
+<article class="article">
+
+  <!-- ---------- Testata ---------- -->
+  <header class="article__head">
+    <div class="container article__head-inner">
+      <nav class="crumbs" aria-label="Percorso">
+        <a href="../index.html">Home</a> <span aria-hidden="true">/</span>
+        <a href="../recensioni.html">Recensioni</a> <span aria-hidden="true">/</span>
+        <span aria-current="page">Run</span>
+      </nav>
+
+      <p class="badge badge--static">Psicologico</p>
+
+      <h1 class="article__title">Run</h1>
+
+      <p class="article__standfirst">
+        Diciassette anni, una sedia a rotelle, molti farmaci e una madre premurosissima: poi Chloe trova nella spesa un flacone che non torna. Aneesh Chaganty firma un thriller da camera hitchcockiano, asciutto e preciso, con un colpo di scena però intuibile.
+      </p>
+
+      <p class="article__meta">
+        <span class="meta-item">
+          <svg class="ico-red" width="18" height="18" aria-hidden="true"><use href="#i-pen"></use></svg>
+          di <strong>Paolo M.</strong>
+        </span>
+        <span class="dot" aria-hidden="true"></span>
+        <time datetime="2022-12-27">27 dicembre 2022</time>
+        <span class="dot" aria-hidden="true"></span>
+        <span class="meta-item">5 min di lettura</span>
+      </p>
+      <div class="share" role="group" aria-label="Condividi la recensione">
+        <span class="share__label">Condividi</span>
+        <a class="share__btn" data-share="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="share__btn" data-share="x" href="#" target="_blank" rel="noopener">X</a>
+        <a class="share__btn" data-share="facebook" href="#" target="_blank" rel="noopener">Facebook</a>
+        <button class="share__btn" data-share="copy" type="button">Copia link</button>
+      </div>
+    </div>
+  </header>
+
+  <figure class="article__hero" style="background-image:url('../img/run_sfondo.webp')">
+    <img src="../img/run_sfondo.webp"
+         alt="Run (Aneesh Chaganty, 2020)" width="1000" height="563" fetchpriority="high" decoding="async">
+  </figure>
+
+  <!-- ---------- Corpo ---------- -->
+  <div class="container article__layout">
+
+    <div class="article__body">
+
+      <p>
+        In una piccola farmacia di provincia, tra gli scaffali di sciroppi per la tosse e i diplomi incorniciati alla parete, una madre si inginocchia davanti alla figlia in sedia a rotelle e le accarezza il viso. Da fuori sembrerebbe un gesto di tenerezza. Chi ha visto Run (2020) sa che è uno dei momenti più spaventosi del film. Il secondo lungometraggio di Aneesh Chaganty, che due anni prima aveva firmato con Searching un thriller interamente raccontato attraverso gli schermi di computer e smartphone, abbandona il partito preso formale dell&#x27;esordio e torna a un dispositivo antichissimo: una casa isolata, due personaggi, una porta chiusa. Scritto da Chaganty con Sev Ohanian, destinato alla sala e poi dirottato sullo streaming dalla pandemia, il film è un thriller da camera che deve molto a Hitchcock e qualcosa a Misery di Rob Reiner.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/run_01.webp"
+             alt="Diane e Chloe in farmacia" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>In una farmacia di provincia, Diane (Sarah Paulson) si inginocchia davanti alla figlia Chloe (Kiera Allen) con una carezza.</figcaption>
+      </figure>
+
+      <p>
+        Il prologo è in una sala parto: una neonata prematura, in un&#x27;incubatrice, e una madre a cui i medici elencano le complicazioni che potrebbe avere. Diciassette anni dopo, quella bambina è Chloe Sherman (Kiera Allen, attrice che usa la sedia a rotelle anche nella vita, al suo esordio sul grande schermo). Soffre di aritmia, asma, diabete e di una paralisi alle gambe; segue ogni giorno una lunga lista di farmaci; studia a casa e aspetta con ansia la risposta dell&#x27;università di Washington. La madre, Diane (Sarah Paulson), la accudisce con una dedizione totale, la lezione mattutina, la pastiglia giusta all&#x27;ora giusta, il controllo della glicemia. La casa è un piccolo mondo autosufficiente nel mezzo della campagna, e Chloe, intelligente e piena di risorse, sogna soltanto di uscirne per andare al college.
+      </p>
+
+      <figure class="article__figure article__figure--wide">
+        <img src="../img/run_02.webp"
+             alt="Chloe osserva da vicino una capsula verde" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Chloe osserva da vicino una capsula verde: un dettaglio minimo che basta a incrinare la fiducia nella madre.</figcaption>
+      </figure>
+
+      <p>
+        Il dubbio nasce da un dettaglio. Rovistando nella borsa della spesa, Chloe trova un flacone intestato a Diane, non a lei; eppure le capsule verdi che la madre le fa prendere da qualche giorno arrivano proprio da lì. Prova a cercare il nome del farmaco su internet, ma la connessione di casa non funziona (e Diane, scopriremo, ha le sue ragioni perché non funzioni). Chloe non si arrende: con un&#x27;astuzia degna di un thriller d&#x27;altri tempi riesce a telefonare a un estraneo e a farsi leggere al telefono le informazioni sul medicinale, che risulta essere un farmaco per il cuore, in pillole rosse. Le sue sono verdi. Qualcosa non torna.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/run_03.webp"
+             alt="Diane stringe a sé Chloe nella cameretta tappezzata di poster dell&#x27;università" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>L&#x27;abbraccio di Diane, tra i poster dell&#x27;università di Washington, stringe Chloe con una dedizione che somiglia al possesso.</figcaption>
+      </figure>
+
+      <p>
+        L&#x27;occasione per saperne di più arriva con un&#x27;uscita al cinema. A metà della proiezione Chloe si allontana con una scusa, attraversa la strada sulla sua sedia e raggiunge la farmacia di fronte. Il farmacista le spiega che la capsula verde è un miorilassante destinato ai cani, che negli esseri umani può provocare la paralisi delle gambe. Diane, intanto, si è accorta della fuga. Arriva in farmacia, si inginocchia davanti alla figlia, le parla con dolcezza, e la seda con un&#x27;iniezione. Chloe si risveglia nella sua stanza, chiusa a chiave dall&#x27;esterno.
+      </p>
+
+      <p>
+        Da questo momento Run diventa un film di prigionia e di evasione, e il corpo di Chloe diventa il vero terreno della suspense. Chaganty costruisce sequenze di straordinaria precisione: la fuga dalla finestra e lo strisciare sul tetto della casa, la discesa delle scale, la corsa disperata verso la strada, l&#x27;incontro con un postino (Pat Healy) che prova ad aiutarla e paga caro il suo intervento. Ogni ostacolo, una porta, un gradino, un telefono fuori portata, assume un peso enorme, e la messa in scena non dimentica mai che per la protagonista anche il gesto più banale è un&#x27;impresa.
+      </p>
+
+      <details class="spoiler">
+        <summary class="spoiler__summary">
+          <span class="spoiler__icon" aria-hidden="true">!</span>
+          <span class="spoiler__text">
+            <strong>La seconda parte contiene spoiler</strong>
+            <small>Da qui in avanti si rivela il finale. Tocca per continuare a leggere.</small>
+          </span>
+        </summary>
+        <div class="spoiler__body">
+
+      <p>
+        Ripresa da Diane, Chloe finisce rinchiusa nello scantinato. È lì sotto che trova la verità: fotografie, documenti, ritagli di giornale. La neonata prematura del prologo, la figlia di Diane, non è sopravvissuta; quel giorno stesso, dallo stesso ospedale, è sparita un&#x27;altra bambina. Chloe non è figlia di Diane, e le sue malattie, almeno in parte, sono state provocate da lei, anno dopo anno, pillola dopo pillola, per tenerla per sempre con sé. È il quadro di una sindrome di Münchhausen per procura portata alle estreme conseguenze.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/run_04.webp"
+             alt="Chloe seduta sul pavimento dello scantinato, illuminata da un taglio di luce dall&#x27;alto" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Il taglio di luce dall&#x27;alto isola Chloe sul pavimento dello scantinato, il punto più basso della casa.</figcaption>
+      </figure>
+
+      <p>
+        Per sottrarsi alla madre, Chloe compie un gesto disperato: ingerisce una sostanza tossica, così da costringere Diane a portarla in ospedale. Diane la porta davvero, ma poi prova a sottrarla di nascosto, spingendo la sedia a rotelle lungo i corridoi bianchi. La raggiunge la sicurezza, sulle scale volano colpi, e Diane precipita giù per la tromba delle scale.
+      </p>
+
+      <figure class="article__figure article__figure--wide">
+        <img src="../img/run_05.webp"
+             alt="Diane spinge Chloe, stremata, lungo un corridoio d&#x27;ospedale" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Diane spinge la sedia di Chloe lungo un corridoio d&#x27;ospedale, il volto impassibile sopra quello stremato della figlia.</figcaption>
+      </figure>
+
+      <p>
+        Alcuni anni dopo, Chloe va a trovare Diane nel reparto medico del carcere. È lei, adesso, a stare in piedi, aiutandosi con un sostegno, e Diane a non potersi più muovere da una sedia a rotelle. Chloe le racconta della sua vita, poi apre la bocca e mostra le capsule che per tutto quel tempo ha nascosto sotto la lingua invece di ingoiarle. Gliele avvicina alle labbra. &quot;Ti voglio bene, mamma.&quot;
+      </p>
+
+      <p>
+        Run è la dimostrazione che si può fare un ottimo thriller con pochissimo, a patto di conoscere a memoria la grammatica del genere. Chaganty abbandona i virtuosismi di Searching ma conserva la stessa ossessione per i dettagli che fanno avanzare la tensione (un&#x27;etichetta, una capsula, una connessione che non c&#x27;è), e costruisce una suspense di stampo dichiaratamente hitchcockiano, dove lo spettatore sa sempre un passo più di quanto vorrebbe. È, in fondo, un film sulla genitorialità come forma di controllo, e da questo punto di vista dialoga in modo evidente con i casi di cronaca di Münchhausen per procura che negli stessi anni avevano conquistato l&#x27;immaginario televisivo, e con una lunga tradizione di madri soffocanti del cinema americano, da Psycho a Carrie. Il merito più grande, per chi scrive, è aver dato alla disabilità un ruolo attivo: Chloe non è una vittima da salvare, ma un&#x27;eroina ingegnosa e testarda, e la scelta di affidarla a Kiera Allen dà al film un&#x27;autenticità fisica che nessun trucco avrebbe potuto garantire, mentre Sarah Paulson, specialista di madri e infermiere dal sorriso inquietante, regala a Diane una fragilità che la rende ancora più temibile. Detto questo, i limiti ci sono. Il colpo di scena è intuibile ben prima che il film lo dichiari, alcuni passaggi della seconda metà si affidano a coincidenze e a comodità di sceneggiatura, e il finale in carcere, efficacissimo come chiusa a effetto, rischia di semplificare in una vendetta speculare un rapporto che il film aveva saputo raccontare come ambiguo, fatto di amore e di dominio insieme. Resta un meccanismo di precisione, asciutto, che non spreca un minuto e che fa del genere esattamente ciò che promette. Torniamo a bomba, a quella carezza in farmacia: il film intero sta lì, nella distanza fra quello che il gesto sembra e quello che è. Non è poco.
+      </p>
+        </div>
+      </details>
+
+      <p class="article__signature">— P. M.</p>
+    </div>
+
+    <!-- ---------- Colonna laterale ---------- -->
+    <aside class="article__aside">
+
+      <figure class="aside-poster">
+        <img src="../img/run_poster.webp" alt="Locandina di Run" width="440" height="660" decoding="async">
+        <figcaption>Locandina ufficiale</figcaption>
+      </figure>
+
+      <div class="article__aside-sticky">
+      <div class="filmcard">
+        <h2 class="filmcard__title">La scheda</h2>
+        <dl class="filmcard__list">
+          <dt>Titolo</dt><dd>Run</dd>
+          <dt>Regia</dt><dd>Aneesh Chaganty</dd>
+          <dt>Sceneggiatura</dt><dd>Aneesh Chaganty, Sev Ohanian</dd>
+          <dt>Anno</dt><dd>2020</dd>
+          <dt>Durata</dt><dd><time datetime="PT90M">90 min</time></dd>
+          <dt>Genere</dt><dd>Thriller, Horror</dd>
+          <dt>Paese</dt><dd>Stati Uniti</dd>
+          <dt>Cast</dt><dd>Sarah Paulson, Kiera Allen, Pat Healy, Sara Sohn</dd>
+          <dt>Musiche</dt><dd>Torin Borrowman</dd>
+          <dt>Fotografia</dt><dd>Hillary Spera</dd>
+          <dt>Uscita</dt><dd><time datetime="2020-11-20">20 novembre 2020</time> (USA, Hulu)</dd>
+        </dl>
+      </div>
+
+      <div class="authorcard">
+        <img class="authorcard__avatar" src="../img/autori/paolo-m.webp" alt="" width="58" height="58" loading="lazy" decoding="async">
+        <div>
+          <p class="authorcard__name">Paolo M.</p>
+          <p class="authorcard__bio">
+            Fondatore e unico autore de L'Antro. Appassionato di cinema horror, scrive per capire come funziona la paura e cosa racconta di noi.
+            <a href="../autori.html">Chi siamo</a>
+          </p>
+        </div>
+      </div>
+      </div>
+
+    </aside>
+  </div>
+
+  <!-- ---------- Precedente / successiva ---------- -->
+  <nav class="container postnav" aria-label="Recensioni vicine">
+    <a class="postnav__link postnav__link--prev" href="the-invisible-man.html">
+      <img src="../img/the_invisible_man_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>← Recensione precedente</small><strong>The Invisible Man</strong></span>
+    </a>
+    <a class="postnav__link postnav__link--next" href="the-sadness.html">
+      <img src="../img/the_sadness_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>Recensione successiva →</small><strong>The Sadness</strong></span>
+    </a>
+  </nav>
+
+  <!-- ---------- Correlate ---------- -->
+  <section class="section" aria-labelledby="related-title">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="related-title">Continua a leggere</h2>
+          <p class="section__sub">Tre recensioni dall'archivio, a partire da quelle dello stesso regista.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="../recensioni.html">
+          Tutte le recensioni
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <div class="grid" id="relatedGrid">
+
+        <article class="card">
+          <a class="card__media" href="color-out-of-space.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Fantascienza horror</span>
+            <img src="../img/color_out_of_space_sfondo.webp" alt="Color Out of Space" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2022-09-28">28 settembre 2022</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="color-out-of-space.html">Color Out of Space</a></h3>
+          <p class="card__meta"><span>regia di Richard Stanley</span><span class="dot" aria-hidden="true"></span><span>2019</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+        <article class="card">
+          <a class="card__media" href="the-invisible-man.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Psicologico</span>
+            <img src="../img/the_invisible_man_sfondo.webp" alt="The Invisible Man" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2022-11-24">24 novembre 2022</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="the-invisible-man.html">The Invisible Man</a></h3>
+          <p class="card__meta"><span>regia di Leigh Whannell</span><span class="dot" aria-hidden="true"></span><span>2020</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+        <article class="card">
+          <a class="card__media" href="late-night-with-the-devil.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Possessione e occulto</span>
+            <img src="../img/late_night_with_the_devil_sfondo.webp" alt="Late Night with the Devil" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2024-09-29">29 settembre 2024</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="late-night-with-the-devil.html">Late Night with the Devil</a></h3>
+          <p class="card__meta"><span>regia di Cameron e Colin Cairnes</span><span class="dot" aria-hidden="true"></span><span>2023</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</article>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+
+    <div class="site-footer__brand">
+      <a class="logo" href="../index.html" aria-label="L'Antro — home">
+        <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+        <span class="logo__text"><strong>L'</strong>Antro</span>
+      </a>
+      <p class="site-footer__about">
+        Recensioni di cinema scritte, senza fretta.
+        Un posto buio dove si parla di film per esteso.
+      </p>
+    </div>
+
+    <nav aria-labelledby="f-nav-1">
+      <h2 class="site-footer__title" id="f-nav-1">Esplora</h2>
+      <ul class="site-footer__list">
+        <li><a href="../index.html#home">Home</a></li>
+        <li><a href="../recensioni.html">Recensioni</a></li>
+        <li><a href="../archivio.html">Archivio</a></li>
+        <li><a href="../registi.html">Registi</a></li>
+        <li><a href="../gallery.html">Gallery</a></li>
+        <li><a href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <nav aria-labelledby="f-nav-2">
+      <h2 class="site-footer__title" id="f-nav-2">Ultime recensioni</h2>
+      <ul class="site-footer__list site-footer__list--latest" id="footerLatest">
+        <li><a href="../movies/resident-evil.html">Resident Evil <span>2026</span></a></li>
+        <li><a href="../movies/backrooms.html">Backrooms <span>2026</span></a></li>
+        <li><a href="../movies/hokum.html">Hokum <span>2026</span></a></li>
+        <li><a href="../movies/send-help.html">Send Help <span>2026</span></a></li>
+      </ul>
+    </nav>
+
+    <div>
+      <h2 class="site-footer__title">Resta aggiornato</h2>
+      <p class="site-footer__about">Una nuova recensione al mese, nell'ultima settimana del mese.</p>
+      <a class="btn btn--ghost btn--sm" href="../feed.xml">
+        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="2.2" fill="currentColor"/><path d="M3 10.5a10.5 10.5 0 0 1 10.5 10.5M3 3.5A17.5 17.5 0 0 1 20.5 21" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        Feed RSS
+      </a>
+    </div>
+
+  </div>
+  <div class="container site-footer__bottom">
+    <p>© <span id="year">2026</span> L'Antro. Testi di Paolo M., tutti i diritti riservati.</p>
+    <p class="site-footer__legal">Locandine e fotogrammi appartengono ai rispettivi aventi diritto e sono riprodotti a scopo di critica e discussione.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Torna in cima" hidden>
+  <svg width="20" height="20" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Run",
+  "description": "Recensione di Run (2020) di Aneesh Chaganty: Diciassette anni, una sedia a rotelle, molti farmaci e una madre premurosissima: poi Chloe trova nella spesa un flacone che non torna. Aneesh Chaganty firma un…",
+  "inLanguage": "it-IT",
+  "datePublished": "2022-12-27",
+  "dateModified": "2022-12-27",
+  "image": "https://www.lantro.example/img/run_sfondo.webp",
+  "author": {
+    "@type": "Person",
+    "name": "Paolo M."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "L'Antro"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.lantro.example/movies/run.html"
+  },
+  "isPartOf": {
+    "@type": "Blog",
+    "@id": "https://www.lantro.example/#blog"
+  },
+  "about": {
+    "@type": "Movie",
+    "name": "Run",
+    "dateCreated": "2020",
+    "duration": "PT90M",
+    "genre": [
+      "Thriller",
+      "Horror"
+    ],
+    "director": {
+      "@type": "Person",
+      "name": "Aneesh Chaganty"
+    },
+    "actor": [
+      {
+        "@type": "Person",
+        "name": "Sarah Paulson"
+      },
+      {
+        "@type": "Person",
+        "name": "Kiera Allen"
+      },
+      {
+        "@type": "Person",
+        "name": "Pat Healy"
+      }
+    ]
+  }
+}
+</script>
+
+<script src="../assets/js/catalog.js" defer></script>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

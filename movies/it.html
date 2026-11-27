@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+
+<title>It — L&#x27;Antro</title>
+<meta name="description" content="Recensione di It (2017) di Andy Muschietti: Derry, Maine, estate 1989: i bambini spariscono e sette ragazzini emarginati sono perseguitati da un clown che assume la forma delle loro paure. Andy…">
+<link rel="canonical" href="https://www.lantro.example/movies/it.html">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="L'Antro">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="It — L&#x27;Antro">
+<meta property="og:description" content="Recensione di It (2017) di Andy Muschietti: Derry, Maine, estate 1989: i bambini spariscono e sette ragazzini emarginati sono perseguitati da un clown che assume la forma delle loro paure. Andy…">
+<meta property="og:image" content="https://www.lantro.example/img/it_sfondo.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="32x32" href="../img/logo/logo-32.png">
+<link rel="apple-touch-icon" href="../img/logo/logo-180.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="L&#x27;Antro — Recensioni" href="../feed.xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap">
+
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Salta al contenuto</a>
+
+<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-camera" viewBox="0 0 32 24">
+    <rect x="0" y="2" width="21" height="20" rx="3" fill="currentColor"/>
+    <path d="M23 10l9-6v16l-9-6z" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-close" viewBox="0 0 24 24">
+    <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24">
+    <path d="M4 20l1-4.5L15.5 5A2.1 2.1 0 0 1 18.5 8L8 18.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24">
+    <path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24">
+    <path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24">
+    <path d="M9 4H4v5M15 4h5v5M15 20h5v-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header is-solid" id="header">
+  <div class="container site-header__inner">
+
+    <a class="logo" href="../index.html" aria-label="L'Antro — home">
+      <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+      <span class="logo__text"><strong>L'</strong>Antro</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigazione principale">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="../index.html#home">Home</a></li>
+        <li><a class="nav__link is-active" href="../recensioni.html" aria-current="page">Recensioni</a></li>
+        <li><a class="nav__link" href="../archivio.html">Archivio</a></li>
+        <li><a class="nav__link" href="../registi.html">Registi</a></li>
+        <li><a class="nav__link" href="../gallery.html">Gallery</a></li>
+        <li><a class="nav__link" href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <button class="icon-btn" id="searchToggle" type="button"
+              aria-label="Apri la ricerca" aria-expanded="false" aria-controls="searchPanel">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"></use></svg>
+      </button>
+      <button class="burger" id="burger" type="button"
+              aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Pannello di ricerca -->
+  <div class="search-panel" id="searchPanel" hidden>
+    <div class="container search-panel__inner">
+      <form class="search-form" role="search" id="searchForm" method="get" action="../recensioni.html">
+        <svg class="search-form__icon" width="20" height="20" aria-hidden="true"><use href="#i-search"></use></svg>
+        <label class="visually-hidden" for="searchInput">Cerca una recensione</label>
+        <input class="search-form__input" id="searchInput" name="q" type="search"
+               placeholder="Cerca un film, un regista, un genere…" autocomplete="off">
+        <button class="icon-btn search-form__close" id="searchClose" type="button" aria-label="Chiudi la ricerca">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </form>
+      <p class="search-panel__hint" id="searchStatus" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</header>
+
+<div class="read-progress" id="readProgress" aria-hidden="true"><span></span></div>
+
+<main id="main">
+<article class="article">
+
+  <!-- ---------- Testata ---------- -->
+  <header class="article__head">
+    <div class="container article__head-inner">
+      <nav class="crumbs" aria-label="Percorso">
+        <a href="../index.html">Home</a> <span aria-hidden="true">/</span>
+        <a href="../recensioni.html">Recensioni</a> <span aria-hidden="true">/</span>
+        <span aria-current="page">It</span>
+      </nav>
+
+      <p class="badge badge--static">Soprannaturale</p>
+
+      <h1 class="article__title">It</h1>
+
+      <p class="article__standfirst">
+        Derry, Maine, estate 1989: i bambini spariscono e sette ragazzini emarginati sono perseguitati da un clown che assume la forma delle loro paure. Andy Muschietti adatta Stephen King con un horror di formazione riuscito, anche se gli spaventi si ripetono.
+      </p>
+
+      <p class="article__meta">
+        <span class="meta-item">
+          <svg class="ico-red" width="18" height="18" aria-hidden="true"><use href="#i-pen"></use></svg>
+          di <strong>Paolo M.</strong>
+        </span>
+        <span class="dot" aria-hidden="true"></span>
+        <time datetime="2021-08-29">29 agosto 2021</time>
+        <span class="dot" aria-hidden="true"></span>
+        <span class="meta-item">6 min di lettura</span>
+      </p>
+      <div class="share" role="group" aria-label="Condividi la recensione">
+        <span class="share__label">Condividi</span>
+        <a class="share__btn" data-share="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="share__btn" data-share="x" href="#" target="_blank" rel="noopener">X</a>
+        <a class="share__btn" data-share="facebook" href="#" target="_blank" rel="noopener">Facebook</a>
+        <button class="share__btn" data-share="copy" type="button">Copia link</button>
+      </div>
+    </div>
+  </header>
+
+  <figure class="article__hero" style="background-image:url('../img/it_sfondo.webp')">
+    <img src="../img/it_sfondo.webp"
+         alt="It (Andy Muschietti, 2017)" width="1000" height="563" fetchpriority="high" decoding="async">
+  </figure>
+
+  <!-- ---------- Corpo ---------- -->
+  <div class="container article__layout">
+
+    <div class="article__body">
+
+      <p>
+        Pioggia battente su Derry, Maine. Un bambino con la cerata gialla insegue la barchetta di carta che il fratello maggiore gli ha costruito; la barchetta finisce in un tombino, e dal buio spuntano due occhi, un sorriso, un palloncino. È l&#x27;ottobre del 1988 e il bambino si chiama Georgie Denbrough (Jackson Robert Scott): pochi istanti dopo il clown gli avrà strappato un braccio e lo avrà trascinato giù. Con questa scena si apre It - Capitolo 1 (2017) di Andy Muschietti, nuova trasposizione del romanzo di Stephen King del 1986, già adattato nel 1990 in una miniserie televisiva rimasta celebre soprattutto per il Pennywise di Tim Curry. Doveva dirigerlo Cary Fukunaga, che firma ancora la sceneggiatura con Chase Palmer e Gary Dauberman; il romanzo è stato diviso in due film e al primo è toccata l&#x27;infanzia dei protagonisti, spostata dalla fine degli anni Cinquanta all&#x27;estate del 1989, in pieno clima Stranger Things. Il risultato: uno degli horror più redditizi di sempre.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/it_01.webp"
+             alt="Georgie si sporge verso il tombino sotto la pioggia" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Georgie Denbrough (Jackson Robert Scott) si sporge verso il tombino sotto la pioggia, la cerata gialla già diventata un&#x27;icona.</figcaption>
+      </figure>
+
+      <p>
+        Estate 1989. Bill Denbrough (Jaeden Martell, allora accreditato come Jaeden Lieberher), balbuziente, non si rassegna alla scomparsa del fratello, mentre suo padre gli chiede semplicemente di smettere di cercarlo. Intorno a lui una piccola banda di esclusi: il chiacchierone Richie Tozier (Finn Wolfhard), l&#x27;ipocondriaco Eddie Kaspbrak (Jack Dylan Grazer), il compassato Stanley Uris (Wyatt Oleff), schiacciato dal padre sotto il peso dell&#x27;imminente bar mitzvah. L&#x27;ultimo giorno di scuola è anche l&#x27;inizio della stagione di caccia di Henry Bowers (Nicholas Hamilton) e dei suoi scagnozzi. E poi c&#x27;è Beverly Marsh (Sophia Lillis), la ragazza su cui tutta la scuola mormora, sempre a sproposito.
+      </p>
+
+      <figure class="article__figure article__figure--wide">
+        <img src="../img/it_02.webp"
+             alt="Beverly per le strade di Derry, sotto il sole dell&#x27;estate" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Beverly Marsh (Sophia Lillis) attraversa Derry, ragazza su cui tutta la scuola mormora sempre a sproposito.</figcaption>
+      </figure>
+
+      <p>
+        Beverly è sola in un modo diverso dagli altri. Le compagne la sorprendono chiusa in un bagno della scuola e le rovesciano addosso un secchio di immondizia; a casa la aspetta un padre (Stephen Bogaert) che la controlla e abusa di lei, con quella domanda ripetuta: &quot;sei ancora la mia bambina?&quot;; perfino il farmacista a cui chiede un pacco di assorbenti si comporta in modo ambiguo. La madre di Eddie, intanto, lo tiene prigioniero di malattie immaginarie e di medicine che sono soltanto placebo, e il padre di Henry è un poliziotto che umilia il figlio.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/it_03.webp"
+             alt="Beverly chiusa in un bagno della scuola, tra le scritte che coprono la parete" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Chiusa in un bagno della scuola tra le scritte, Beverly vive una solitudine diversa da quella degli altri.</figcaption>
+      </figure>
+
+      <p>
+        L&#x27;ultimo arrivato in città è Ben Hanscom (Jeremy Ray Taylor), timido e sovrappeso, che in biblioteca scopre che a Derry i bambini spariscono con una frequenza fuori da ogni statistica. Henry e la sua banda lo bloccano vicino a un ponte e Henry comincia a incidergli il proprio nome sulla pancia con un coltello. Lungo la strada passa un&#x27;auto con dentro una coppia di anziani: guardano, vedono benissimo quello che sta succedendo, e tirano dritto. Ben si divincola e rotola giù per la scarpata, fino ai Barrens, la boscaglia dove confluiscono gli scarichi della città.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/it_04.webp"
+             alt="I ragazzi risalgono il torrente dei Barrens, inquadrati dal buio di un condotto" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Dal buio di un condotto, la macchina da presa osserva i ragazzi nei Barrens come farebbe chi li aspetta.</figcaption>
+      </figure>
+
+      <p>
+        Nei Barrens c&#x27;è anche Bill, che ha trascinato gli amici a cercare tracce di Georgie. All&#x27;imbocco del grande condotto fognario i ragazzi trovano una scarpa da bambina, ultimo indizio di una delle tante sparizioni, e poco dopo trovano Ben, sanguinante. Per medicarlo serve una farmacia, e in farmacia c&#x27;è Beverly: il gruppo comincia ad allargarsi. Si aggiungerà presto Mike Hanlon (Chosen Jacobs), il ragazzo afroamericano che i Perdenti salvano da Henry a colpi di sassate.
+      </p>
+
+      <figure class="article__figure article__figure--wide">
+        <img src="../img/it_05.webp"
+             alt="I ragazzi davanti all&#x27;imbocco delle fogne, biciclette a terra e torcia in mano" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>All&#x27;imbocco del grande condotto fognario, biciclette a terra e torcia in mano, i ragazzi cercano tracce di Georgie.</figcaption>
+      </figure>
+
+      <p>
+        Mettendo insieme le loro storie, i ragazzi scoprono di aver visto tutti la stessa cosa, ciascuno nella forma della propria paura: il lebbroso di Eddie, la donna del quadro di Stan, le mani in fiamme dietro la porta di Mike, il bambino senza testa che insegue Ben in biblioteca. A Beverly, che si è appena tagliata i capelli davanti allo specchio, lo scarico del lavandino restituisce un fiotto di sangue che inonda il bagno. Suo padre entra nella stanza e non vede niente. Il giorno dopo i Perdenti, armati di stracci e secchi, ripuliscono tutto insieme.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/it_06.webp"
+             alt="Pennywise sbuca da un condotto" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Pennywise (Bill Skarsgård) si affaccia da un condotto della rete fognaria, i cui tubi convergono tutti sotto Neibolt Street.</figcaption>
+      </figure>
+
+      <p>
+        Le ricerche di Ben e una mappa della rete fognaria portano a una conclusione: tutti i condotti convergono sotto una casa abbandonata di Neibolt Street, la stessa in cui Eddie ha incontrato il lebbroso. I Perdenti vi entrano decisi a farla finita. Dentro, la casa li separa e li confonde: Eddie si rompe un braccio, e solo l&#x27;intervento di Beverly, che gli pianta una sbarra di ferro nella testa, permette al gruppo di scappare.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/it_07.webp"
+             alt="Nella casa di Neibolt Street, tra ragnatele e mobili sfondati" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Ragnatele, mobili sfondati e luce polverosa: la casa abbandonata separa e confonde i Perdenti appena varcata la soglia.</figcaption>
+      </figure>
+
+      <p>
+        Usciti dalla casa, i Perdenti si sfaldano. Richie e Bill litigano violentemente, la madre di Eddie gli proibisce di rivedere gli amici, ognuno torna a chiudersi nel proprio guscio. Lontanissimi sembrano i giorni dei tuffi alla cava, quando Beverly si era unita ai ragazzi tra lotte in acqua e confidenze.
+      </p>
+
+      <figure class="article__figure article__figure--wide">
+        <img src="../img/it_08.webp"
+             alt="I bagni alla cava, prima della frattura" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>I tuffi alla cava, tra lotte in acqua e confidenze, raccontano un&#x27;estate qualunque che presto sembrerà lontanissima.</figcaption>
+      </figure>
+
+      <details class="spoiler">
+        <summary class="spoiler__summary">
+          <span class="spoiler__icon" aria-hidden="true">!</span>
+          <span class="spoiler__text">
+            <strong>La seconda parte contiene spoiler</strong>
+            <small>Da qui in avanti si rivela il finale. Tocca per continuare a leggere.</small>
+          </span>
+        </summary>
+        <div class="spoiler__body">
+
+      <p>
+        È Beverly a rompere l&#x27;isolamento, a modo suo. Quando il padre la aggredisce lei lo colpisce con il coperchio di ceramica del water, ma subito dopo Pennywise la rapisce. Bill raduna di nuovo il gruppo; Henry, armato di un coltello e ormai completamente in balia di It, tenta di fermarli e finisce giù per il pozzo della casa di Neibolt Street, spinto da Mike. Nella cisterna sotterranea i Perdenti trovano Beverly sospesa a mezz&#x27;aria, e Ben la risveglia con un bacio. Poi Bill si trova davanti Georgie, o qualcosa che ne ha preso le sembianze, e capisce che non è più suo fratello. Uniti, i ragazzi affrontano il clown e lo costringono a ritirarsi nell&#x27;abisso. A fine estate si tagliano il palmo della mano con una scheggia di vetro e giurano di tornare se It dovesse ricomparire.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/it_09.webp"
+             alt="Il patto di sangue, mani tagliate strette in cerchio sotto il sole" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Mani strette in cerchio: i Perdenti celebrano un rito d&#x27;infanzia, ingenuo e commovente, contro l&#x27;oblio degli adulti.</figcaption>
+      </figure>
+
+      <p>
+        Beverly deve partire, mandata a vivere da una zia a Portland. Prima di andarsene saluta i ragazzi uno per uno, e a Bill, al momento del commiato, regala un bacio.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/it_10.webp"
+             alt="Beverly e Bill, l&#x27;ultimo saluto" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Bill (Jaeden Martell) e Beverly a fine estate: i capelli corti di lei misurano la strada percorsa.</figcaption>
+      </figure>
+
+      <p>
+        Il gruppo si scioglie con la fine delle vacanze. Il cartello finale, Capitolo 1, ricorda che il patto dovrà essere onorato: It, secondo le ricerche di Ben, torna ogni ventisette anni.
+      </p>
+
+      <figure class="article__figure article__figure--wide">
+        <img src="../img/it_11.webp"
+             alt="I Perdenti in bicicletta per le strade del quartiere" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>I Perdenti spingono le biciclette per le strade del quartiere: un gruppo unito, l&#x27;immagine più rara di tutta Derry.</figcaption>
+      </figure>
+
+      <p>
+        È facile leggere It come una metafora del passaggio all&#x27;età adulta attraverso la sconfitta dei traumi, come King stesso l&#x27;ha sempre presentato. Ma il film di Muschietti, più ancora del romanzo, suggerisce uno spunto meno ovvio: il vero terreno di coltura del male, a Derry, è l&#x27;indifferenza degli adulti. Quasi nessuno di loro è cattivo in senso attivo; sono assenti, anestetizzati, e il padre di Beverly che non vede il sangue nel bagno è, per chi scrive, la sintesi più lucida del film. Non sono complici di Pennywise perché lo servono, ma perché hanno smesso di percepire quello che succede ai figli, e il clown prospera in questo vuoto, nutrendosi di ciò che i bambini affrontano da soli. La forza dei Perdenti sta nel rifiuto di restare isolati nel proprio trauma, e il vero momento eroico è la pulizia di quel bagno, molto più del confronto nelle fogne. Non tutto, però, è misurato con la stessa cura: le apparizioni di Pennywise seguono spesso lo stesso schema (attesa, scatto, computer grafica) e alla lunga l&#x27;effetto si attenua; e Mike, che nel romanzo è lo storico e il custode della memoria di Derry, cede questa funzione a Ben e resta in disparte, un peccato considerando il discorso sulla memoria condivisa che il film porta avanti. A conti fatti, però, It - Capitolo 1 riesce là dove molti adattamenti di King hanno fallito, perché capisce che quelle pagine non spaventano per i mostri, ma per le persone normali che li lasciano fare. Il patto di sangue è un rito d&#x27;infanzia un po&#x27; ingenuo e un po&#x27; commovente, e l&#x27;esatto contrario di ciò che fanno gli adulti di Derry: invece di dimenticare, i Perdenti promettono di ricordare. E di non lasciarsi soli.
+      </p>
+        </div>
+      </details>
+
+      <p class="article__signature">— P. M.</p>
+    </div>
+
+    <!-- ---------- Colonna laterale ---------- -->
+    <aside class="article__aside">
+
+      <figure class="aside-poster">
+        <img src="../img/it_poster.webp" alt="Locandina di It" width="440" height="660" decoding="async">
+        <figcaption>Locandina ufficiale</figcaption>
+      </figure>
+
+      <div class="article__aside-sticky">
+      <div class="filmcard">
+        <h2 class="filmcard__title">La scheda</h2>
+        <dl class="filmcard__list">
+          <dt>Titolo</dt><dd>It</dd>
+          <dt>Regia</dt><dd>Andy Muschietti</dd>
+          <dt>Sceneggiatura</dt><dd>Chase Palmer, Cary Joji Fukunaga, Gary Dauberman</dd>
+          <dt>Anno</dt><dd>2017</dd>
+          <dt>Durata</dt><dd><time datetime="PT135M">135 min</time></dd>
+          <dt>Genere</dt><dd>Horror</dd>
+          <dt>Paese</dt><dd>Stati Uniti</dd>
+          <dt>Cast</dt><dd>Jaeden Martell, Bill Skarsgård, Finn Wolfhard, Sophia Lillis, Jeremy Ray Taylor, Jack Dylan Grazer, Wyatt Oleff, Chosen Jacobs</dd>
+          <dt>Musiche</dt><dd>Benjamin Wallfisch</dd>
+          <dt>Fotografia</dt><dd>Chung-hoon Chung</dd>
+          <dt>Uscita</dt><dd><time datetime="2017-09-08">8 settembre 2017</time> (USA)</dd>
+        </dl>
+      </div>
+
+      <div class="authorcard">
+        <img class="authorcard__avatar" src="../img/autori/paolo-m.webp" alt="" width="58" height="58" loading="lazy" decoding="async">
+        <div>
+          <p class="authorcard__name">Paolo M.</p>
+          <p class="authorcard__bio">
+            Fondatore e unico autore de L'Antro. Appassionato di cinema horror, scrive per capire come funziona la paura e cosa racconta di noi.
+            <a href="../autori.html">Chi siamo</a>
+          </p>
+        </div>
+      </div>
+      </div>
+
+    </aside>
+  </div>
+
+  <!-- ---------- Precedente / successiva ---------- -->
+  <nav class="container postnav" aria-label="Recensioni vicine">
+    <a class="postnav__link postnav__link--prev" href="alien-covenant.html">
+      <img src="../img/alien_covenant_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>← Recensione precedente</small><strong>Alien: Covenant</strong></span>
+    </a>
+    <a class="postnav__link postnav__link--next" href="revenge.html">
+      <img src="../img/revenge_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>Recensione successiva →</small><strong>Revenge</strong></span>
+    </a>
+  </nav>
+
+  <!-- ---------- Correlate ---------- -->
+  <section class="section" aria-labelledby="related-title">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="related-title">Continua a leggere</h2>
+          <p class="section__sub">Tre recensioni dall'archivio, a partire da quelle dello stesso regista.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="../recensioni.html">
+          Tutte le recensioni
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <div class="grid" id="relatedGrid">
+
+        <article class="card">
+          <a class="card__media" href="a-cure-for-wellness.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Gotico</span>
+            <img src="../img/a_cure_for_wellness_sfondo.webp" alt="A Cure for Wellness" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2021-04-28">28 aprile 2021</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="a-cure-for-wellness.html">A Cure for Wellness</a></h3>
+          <p class="card__meta"><span>regia di Gore Verbinski</span><span class="dot" aria-hidden="true"></span><span>2016</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+        <article class="card">
+          <a class="card__media" href="the-menu.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Satira sociale</span>
+            <img src="../img/the_menu_sfondo.webp" alt="The Menu" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2024-05-30">30 maggio 2024</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="the-menu.html">The Menu</a></h3>
+          <p class="card__meta"><span>regia di Mark Mylod</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+        <article class="card">
+          <a class="card__media" href="annihilation.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Fantascienza horror</span>
+            <img src="../img/annihilation_sfondo.webp" alt="Annihilation" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2021-12-31">31 dicembre 2021</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="annihilation.html">Annihilation</a></h3>
+          <p class="card__meta"><span>regia di Alex Garland</span><span class="dot" aria-hidden="true"></span><span>2018</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</article>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+
+    <div class="site-footer__brand">
+      <a class="logo" href="../index.html" aria-label="L'Antro — home">
+        <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+        <span class="logo__text"><strong>L'</strong>Antro</span>
+      </a>
+      <p class="site-footer__about">
+        Recensioni di cinema scritte, senza fretta.
+        Un posto buio dove si parla di film per esteso.
+      </p>
+    </div>
+
+    <nav aria-labelledby="f-nav-1">
+      <h2 class="site-footer__title" id="f-nav-1">Esplora</h2>
+      <ul class="site-footer__list">
+        <li><a href="../index.html#home">Home</a></li>
+        <li><a href="../recensioni.html">Recensioni</a></li>
+        <li><a href="../archivio.html">Archivio</a></li>
+        <li><a href="../registi.html">Registi</a></li>
+        <li><a href="../gallery.html">Gallery</a></li>
+        <li><a href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <nav aria-labelledby="f-nav-2">
+      <h2 class="site-footer__title" id="f-nav-2">Ultime recensioni</h2>
+      <ul class="site-footer__list site-footer__list--latest" id="footerLatest">
+        <li><a href="../movies/resident-evil.html">Resident Evil <span>2026</span></a></li>
+        <li><a href="../movies/backrooms.html">Backrooms <span>2026</span></a></li>
+        <li><a href="../movies/hokum.html">Hokum <span>2026</span></a></li>
+        <li><a href="../movies/send-help.html">Send Help <span>2026</span></a></li>
+      </ul>
+    </nav>
+
+    <div>
+      <h2 class="site-footer__title">Resta aggiornato</h2>
+      <p class="site-footer__about">Una nuova recensione al mese, nell'ultima settimana del mese.</p>
+      <a class="btn btn--ghost btn--sm" href="../feed.xml">
+        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="2.2" fill="currentColor"/><path d="M3 10.5a10.5 10.5 0 0 1 10.5 10.5M3 3.5A17.5 17.5 0 0 1 20.5 21" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        Feed RSS
+      </a>
+    </div>
+
+  </div>
+  <div class="container site-footer__bottom">
+    <p>© <span id="year">2026</span> L'Antro. Testi di Paolo M., tutti i diritti riservati.</p>
+    <p class="site-footer__legal">Locandine e fotogrammi appartengono ai rispettivi aventi diritto e sono riprodotti a scopo di critica e discussione.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Torna in cima" hidden>
+  <svg width="20" height="20" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "It",
+  "description": "Recensione di It (2017) di Andy Muschietti: Derry, Maine, estate 1989: i bambini spariscono e sette ragazzini emarginati sono perseguitati da un clown che assume la forma delle loro paure. Andy…",
+  "inLanguage": "it-IT",
+  "datePublished": "2021-08-29",
+  "dateModified": "2021-08-29",
+  "image": "https://www.lantro.example/img/it_sfondo.webp",
+  "author": {
+    "@type": "Person",
+    "name": "Paolo M."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "L'Antro"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.lantro.example/movies/it.html"
+  },
+  "isPartOf": {
+    "@type": "Blog",
+    "@id": "https://www.lantro.example/#blog"
+  },
+  "about": {
+    "@type": "Movie",
+    "name": "It",
+    "dateCreated": "2017",
+    "duration": "PT135M",
+    "genre": [
+      "Horror"
+    ],
+    "director": {
+      "@type": "Person",
+      "name": "Andy Muschietti"
+    },
+    "actor": [
+      {
+        "@type": "Person",
+        "name": "Jaeden Martell"
+      },
+      {
+        "@type": "Person",
+        "name": "Bill Skarsgård"
+      },
+      {
+        "@type": "Person",
+        "name": "Finn Wolfhard"
+      },
+      {
+        "@type": "Person",
+        "name": "Sophia Lillis"
+      }
+    ]
+  }
+}
+</script>
+
+<script src="../assets/js/catalog.js" defer></script>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

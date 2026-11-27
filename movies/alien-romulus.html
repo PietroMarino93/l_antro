@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+
+<title>Alien: Romulus — L&#x27;Antro</title>
+<meta name="description" content="Recensione di Alien: Romulus (2024) di Fede Álvarez: Jackson&#x27;s Star, colonia mineraria senza sole: un gruppo di ragazzi sale su una stazione abbandonata per rubare le capsule criogeniche e fuggire. Fede Álvarez…">
+<link rel="canonical" href="https://www.lantro.example/movies/alien-romulus.html">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="L'Antro">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Alien: Romulus — L&#x27;Antro">
+<meta property="og:description" content="Recensione di Alien: Romulus (2024) di Fede Álvarez: Jackson&#x27;s Star, colonia mineraria senza sole: un gruppo di ragazzi sale su una stazione abbandonata per rubare le capsule criogeniche e fuggire. Fede Álvarez…">
+<meta property="og:image" content="https://www.lantro.example/img/alien_romulus_sfondo.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="32x32" href="../img/logo/logo-32.png">
+<link rel="apple-touch-icon" href="../img/logo/logo-180.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="L&#x27;Antro — Recensioni" href="../feed.xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap">
+
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Salta al contenuto</a>
+
+<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-camera" viewBox="0 0 32 24">
+    <rect x="0" y="2" width="21" height="20" rx="3" fill="currentColor"/>
+    <path d="M23 10l9-6v16l-9-6z" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-close" viewBox="0 0 24 24">
+    <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24">
+    <path d="M4 20l1-4.5L15.5 5A2.1 2.1 0 0 1 18.5 8L8 18.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24">
+    <path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24">
+    <path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24">
+    <path d="M9 4H4v5M15 4h5v5M15 20h5v-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header is-solid" id="header">
+  <div class="container site-header__inner">
+
+    <a class="logo" href="../index.html" aria-label="L'Antro — home">
+      <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+      <span class="logo__text"><strong>L'</strong>Antro</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigazione principale">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="../index.html#home">Home</a></li>
+        <li><a class="nav__link is-active" href="../recensioni.html" aria-current="page">Recensioni</a></li>
+        <li><a class="nav__link" href="../archivio.html">Archivio</a></li>
+        <li><a class="nav__link" href="../registi.html">Registi</a></li>
+        <li><a class="nav__link" href="../gallery.html">Gallery</a></li>
+        <li><a class="nav__link" href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <button class="icon-btn" id="searchToggle" type="button"
+              aria-label="Apri la ricerca" aria-expanded="false" aria-controls="searchPanel">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"></use></svg>
+      </button>
+      <button class="burger" id="burger" type="button"
+              aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Pannello di ricerca -->
+  <div class="search-panel" id="searchPanel" hidden>
+    <div class="container search-panel__inner">
+      <form class="search-form" role="search" id="searchForm" method="get" action="../recensioni.html">
+        <svg class="search-form__icon" width="20" height="20" aria-hidden="true"><use href="#i-search"></use></svg>
+        <label class="visually-hidden" for="searchInput">Cerca una recensione</label>
+        <input class="search-form__input" id="searchInput" name="q" type="search"
+               placeholder="Cerca un film, un regista, un genere…" autocomplete="off">
+        <button class="icon-btn search-form__close" id="searchClose" type="button" aria-label="Chiudi la ricerca">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </form>
+      <p class="search-panel__hint" id="searchStatus" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</header>
+
+<div class="read-progress" id="readProgress" aria-hidden="true"><span></span></div>
+
+<main id="main">
+<article class="article">
+
+  <!-- ---------- Testata ---------- -->
+  <header class="article__head">
+    <div class="container article__head-inner">
+      <nav class="crumbs" aria-label="Percorso">
+        <a href="../index.html">Home</a> <span aria-hidden="true">/</span>
+        <a href="../recensioni.html">Recensioni</a> <span aria-hidden="true">/</span>
+        <span aria-current="page">Alien: Romulus</span>
+      </nav>
+
+      <p class="badge badge--static">Fantascienza horror</p>
+
+      <h1 class="article__title">Alien: Romulus</h1>
+
+      <p class="article__standfirst">
+        Jackson&#x27;s Star, colonia mineraria senza sole: un gruppo di ragazzi sale su una stazione abbandonata per rubare le capsule criogeniche e fuggire. Fede Álvarez firma il miglior Alien da anni, teso e artigianale, ma troppo devoto alle citazioni per sorprendere.
+      </p>
+
+      <p class="article__meta">
+        <span class="meta-item">
+          <svg class="ico-red" width="18" height="18" aria-hidden="true"><use href="#i-pen"></use></svg>
+          di <strong>Paolo M.</strong>
+        </span>
+        <span class="dot" aria-hidden="true"></span>
+        <time datetime="2025-06-29">29 giugno 2025</time>
+        <span class="dot" aria-hidden="true"></span>
+        <span class="meta-item">7 min di lettura</span>
+      </p>
+      <div class="share" role="group" aria-label="Condividi la recensione">
+        <span class="share__label">Condividi</span>
+        <a class="share__btn" data-share="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="share__btn" data-share="x" href="#" target="_blank" rel="noopener">X</a>
+        <a class="share__btn" data-share="facebook" href="#" target="_blank" rel="noopener">Facebook</a>
+        <button class="share__btn" data-share="copy" type="button">Copia link</button>
+      </div>
+    </div>
+  </header>
+
+  <figure class="article__hero" style="background-image:url('../img/alien_romulus_sfondo.webp')">
+    <img src="../img/alien_romulus_sfondo.webp"
+         alt="Alien: Romulus (Fede Álvarez, 2024)" width="1280" height="720" fetchpriority="high" decoding="async">
+  </figure>
+
+  <!-- ---------- Corpo ---------- -->
+  <div class="container article__layout">
+
+    <div class="article__body">
+
+      <p>
+        Nel 1979 bastava un corridoio. Un corridoio stretto, male illuminato, pieno di tubi che gocciolano, e dentro una creatura che nessuno aveva mai visto e che il film aveva il buon gusto di mostrare il meno possibile. Quarantacinque anni dopo, con alle spalle sei film, due crossover e un&#x27;intera mitologia di ingegneri, androidi poeti e dna rimescolato, Fede Álvarez prende la saga di Alien e la riporta in quel corridoio. È la mossa più sensata che si potesse fare dopo Alien: Covenant, il film in cui Ridley Scott aveva definitivamente sposato le domande sulla creazione e lasciato lo xenomorfo a fare da comparsa nel proprio franchise. Ed è anche, a mio parere, la mossa che rivela il limite di Alien: Romulus: un film costruito benissimo, con mani d&#x27;artigiano, che però tratta il capolavoro da cui discende come un museo da visitare più che come una lezione da capire.
+      </p>
+
+      <p>
+        Álvarez, uruguaiano, arriva al progetto con un curriculum che sembra disegnato apposta: il remake di La casa (2013), che aveva rifatto Sam Raimi con più sangue e meno ironia, e L&#x27;uomo nel buio (2016), un thriller di spazi chiusi e di ragazzi che entrano dove non dovrebbero. Con Rodo Sayagues, suo sceneggiatore di sempre, colloca Romulus tra il primo Alien e Aliens di James Cameron, cioè nell&#x27;unico spazio in cui la saga poteva ancora permettersi di non sapere troppo di sé.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/alien_romulus_01.webp"
+             alt="Andy (David Jonsson), con la giacca da lavoro e il logo della compagnia sul petto, avanza…" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>Andy (David Jonsson), l&#x27;androide che Rain tratta come un fratello, avanza in un corridoio che cita il 1979.</figcaption>
+      </figure>
+
+      <p>
+        L&#x27;impianto è quello di un horror da ragazzi in trappola. Su Jackson&#x27;s Star, colonia mineraria dove il sole non si vede mai, la giovane Rain (Cailee Spaeny) scopre che la Weyland-Yutani le ha prolungato il contratto senza chiederle nulla. Con lei ci sono Andy (David Jonsson), un androide difettoso che il padre le ha lasciato in eredità e che lei tratta come un fratello minore, e un piccolo gruppo di coetanei: l&#x27;ex fidanzato Tyler (Archie Renaux), la sorella di lui Kay (Isabela Merced), incinta, il cugino Bjorn (Spike Fearn) e la pilota Navarro (Aileen Wu). Il piano: salire su una stazione spaziale abbandonata, rubare le capsule criogeniche e fuggire verso Yvaga III, dove il sole splende davvero. La stazione si chiama Renaissance ed è divisa in due moduli, Romulus e Remus. Va da sé che non è abbandonata del tutto.
+      </p>
+
+      <p>
+        Il primo atto è la parte più riuscita del film. La colonia mineraria, con i suoi uffici in cui una macchina comunica a Rain che il suo futuro è stato rinviato di qualche anno, è un piccolo saggio di distopia industriale che prende sul serio ciò che il film del 1979 lasciava sullo sfondo: la compagnia, il lavoro, la vita umana come voce di bilancio. E Andy è un personaggio bellissimo. David Jonsson lo interpreta come un ragazzo un po&#x27; lento, che racconta battute da padre di famiglia; quando, per aprire le porte della stazione, Rain gli inserisce il modulo di un androide della compagnia, Andy diventa un&#x27;altra persona, fredda, efficiente, capace di decidere chi lasciar morire. È l&#x27;unica idea davvero nuova del film, e la più coerente con la saga: in Alien gli androidi sono sempre stati il volto gentile del padrone.
+      </p>
+
+      <figure class="article__figure article__figure--wide">
+        <img src="../img/alien_romulus_02.webp"
+             alt="Rain (Cailee Spaeny), il volto segnato e il fucile stretto tra le mani, si gira di scatto…" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>Rain (Cailee Spaeny), fucile in pugno e volto segnato, è un&#x27;eroina riluttante che vorrebbe soltanto andarsene.</figcaption>
+      </figure>
+
+      <p>
+        Dal momento in cui i ragazzi aprono la camera dove dormono i facehugger, Romulus diventa un&#x27;altra cosa: un meccanismo a orologeria, in cui ogni stanza è una prova e ogni prova costa qualcuno. Qui Álvarez dà il meglio di sé come regista d&#x27;azione. La sequenza in cui il gruppo deve attraversare un locale pieno di facehugger, sapendo che reagiscono al calore dei corpi, è costruita con una pazienza che il cinema di genere contemporaneo ha quasi dimenticato; e più avanti c&#x27;è un&#x27;idea visiva memorabile, con Rain che spegne la gravità artificiale per sparare agli xenomorfi senza farsi colpire dal loro sangue acido, che resta sospeso nell&#x27;aria in gocce da schivare una per una. Gli effetti sono in gran parte pratici, animatronici e pupazzi, e si vede: le creature hanno peso, viscosità, una presenza fisica che il digitale aveva perso.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/alien_romulus_03.webp"
+             alt="Lo xenomorfo si china su una ragazza bloccata contro una parete, la mano di lei stretta…" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>Lo xenomorfo si china sulla ragazza bloccata contro la parete: Álvarez restituisce alla creatura una fisicità viscida e tangibile.</figcaption>
+      </figure>
+
+      <p>
+        Detto questo, c&#x27;è un problema, e coincide con il gioco delle citazioni. Romulus è un film che ama la saga in modo quasi devoto, e come spesso accade con i figli devoti non riesce a smettere di dirlo. Ci sono il computer di bordo chiamato Madre, le battute riprese da Aliens, gli oggetti presi in prestito dal videogioco Alien: Isolation, i rimandi a Prometheus. Il caso più discusso è Rook, l&#x27;androide scienziato che spiega ai ragazzi che cosa è successo sulla stazione: ha il volto di Ian Holm, scomparso nel 2020, ricostruito a partire da una vecchia scansione e da un animatrone, con il consenso della famiglia. L&#x27;effetto, almeno nella versione vista in sala, è quello di un manichino parlante, e Álvarez stesso ha ammesso che quelle immagini sono state ritoccate per l&#x27;edizione casalinga. Ma il punto, ho l&#x27;impressione, non è tecnico. È che Ash, nel 1979, era un tradimento: lo scopri a metà film e la paura cambia natura. Rook è un omaggio, e un omaggio non spaventa nessuno.
+      </p>
+
+      <p>
+        Provo a spiegarmi meglio. Il primo Alien funzionava perché nessuno, dentro e fuori lo schermo, sapeva niente. Romulus presuppone uno spettatore che sa tutto: sa che cos&#x27;è un facehugger, sa che il sangue è acido, sa che la compagnia mente. Il film non può fingere che non sia così, e allora sceglie di giocare su quel sapere, mettendo in scena le cose che conosciamo come una sequenza di stazioni di un luna park. Quando, nel pieno di uno scontro, Andy recita una delle battute più celebri della saga, la sala non trattiene il fiato: sorride.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/alien_romulus_04.webp"
+             alt="Una figura femminile in controluce cammina lungo una passerella metallica verso un muro di…" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>La silhouette in controluce sulla passerella metallica rifà il corridoio del primo Alien con il gusto compositivo di oggi.</figcaption>
+      </figure>
+
+      <p>
+        Va detto che Cailee Spaeny tiene il film sulle spalle con una sobrietà notevole. La sua Rain non è una Ripley in miniatura, almeno non subito: è una ragazza stanca, che vuole andarsene e che non ha nessuna voglia di fare l&#x27;eroina. Gli altri ragazzi, invece, sono disegnati con pochi tratti e muoiono più o meno nell&#x27;ordine in cui ce lo aspettiamo, il che è una regola del genere ma anche un&#x27;occasione mancata: la sceneggiatura si ferma alle funzioni, e a parte Kay, che porta con sé una gravidanza destinata a diventare il vero cuore del finale, nessuno lascia un segno.
+      </p>
+
+      <details class="spoiler">
+        <summary class="spoiler__summary">
+          <span class="spoiler__icon" aria-hidden="true">!</span>
+          <span class="spoiler__text">
+            <strong>La seconda parte contiene spoiler</strong>
+            <small>Da qui in avanti si rivela il finale. Tocca per continuare a leggere.</small>
+          </span>
+        </summary>
+        <div class="spoiler__body">
+
+      <p>
+        Rook rivela che la stazione studiava lo xenomorfo recuperato dopo la distruzione del Nostromo e ne aveva estratto un composto, chiamato Z-01, capace di riscrivere il dna; la compagnia vuole che Andy lo porti via a qualunque costo. Navarro muore per prima, uccisa dalla creatura che le esce dal petto; Bjorn ferisce uno xenomorfo e finisce sciolto dal suo sangue; Kay viene trascinata via. I superstiti la ritrovano viva nel nido, e Tyler si sacrifica per coprire la fuga. Rain restituisce ad Andy la sua programmazione originale, e insieme, con la stazione che precipita verso gli anelli del pianeta, raggiungono la nave. Ma Kay, gravemente ferita, si è iniettata il composto, e partorisce una creatura: un ibrido tra l&#x27;umano e lo xenomorfo, altissimo, pallido, che uccide la madre e mette fuori uso Andy. Rain riesce a espellerlo nello spazio, dove viene disintegrato dagli anelli. Poi, insieme al suo fratello sintetico, entra nella capsula criogenica, diretta verso un sole che forse non esiste.
+      </p>
+
+      <figure class="article__figure article__figure--wide">
+        <img src="../img/alien_romulus_05.webp"
+             alt="Il primo piano dello xenomorfo con la seconda mandibola in vista, la bava che cola in fili…" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>Effetti pratici e animatronica restituiscono peso e bava allo xenomorfo, icona che il pubblico conosce ormai a memoria.</figcaption>
+      </figure>
+
+      <p>
+        Il finale è il momento in cui Romulus prova a staccarsi dalla nostalgia, e per certi versi ci riesce: la creatura ibrida, interpretata dal cestista rumeno Robert Bobroczkyi, è disturbante proprio perché ha qualcosa di umano, un volto che sembra quello di un neonato cresciuto troppo in fretta. È anche, però, l&#x27;ennesima variazione sul tema della gravidanza mostruosa che la saga mette in scena dal 1979, e dopo un&#x27;ora e mezza di citazioni è difficile non leggerla come l&#x27;ultima, e più vistosa, delle stazioni del luna park.
+      </p>
+
+      <p>
+        A conti fatti, Alien: Romulus è il miglior capitolo della saga da molto tempo a questa parte. Álvarez sa dove mettere la macchina da presa, sa quanto far durare un&#x27;attesa, sa costruire un set che si può toccare. Ha capito che Alien è un film sullo sfruttamento prima ancora che sui mostri, e lo ha detto con Andy. Ma ha anche capito, forse troppo bene, che il pubblico di oggi conosce quel corridoio del 1979 a memoria, e invece di trovare un nuovo modo per farci perdere lì dentro ha preferito farci da guida. Torniamo a bomba: nel primo Alien la paura nasceva dal non sapere. Romulus, dal primo all&#x27;ultimo fotogramma, è un film che sa tutto, e che ci chiede soltanto di ricordare.
+      </p>
+        </div>
+      </details>
+
+      <p class="article__signature">— P. M.</p>
+    </div>
+
+    <!-- ---------- Colonna laterale ---------- -->
+    <aside class="article__aside">
+
+      <figure class="aside-poster">
+        <img src="../img/alien_romulus_poster.webp" alt="Locandina di Alien: Romulus" width="780" height="1170" decoding="async">
+        <figcaption>Locandina ufficiale</figcaption>
+      </figure>
+
+      <div class="article__aside-sticky">
+      <div class="filmcard">
+        <h2 class="filmcard__title">La scheda</h2>
+        <dl class="filmcard__list">
+          <dt>Titolo</dt><dd>Alien: Romulus</dd>
+          <dt>Regia</dt><dd>Fede Álvarez</dd>
+          <dt>Sceneggiatura</dt><dd>Fede Álvarez, Rodo Sayagues</dd>
+          <dt>Anno</dt><dd>2024</dd>
+          <dt>Durata</dt><dd><time datetime="PT119M">119 min</time></dd>
+          <dt>Genere</dt><dd>Fantascienza, Horror</dd>
+          <dt>Paese</dt><dd>Stati Uniti, Regno Unito</dd>
+          <dt>Cast</dt><dd>Cailee Spaeny, David Jonsson, Archie Renaux, Isabela Merced, Spike Fearn, Aileen Wu</dd>
+          <dt>Musiche</dt><dd>Benjamin Wallfisch</dd>
+          <dt>Fotografia</dt><dd>Galo Olivares</dd>
+          <dt>Uscita</dt><dd><time datetime="2024-08-14">14 agosto 2024</time> (Italia)</dd>
+        </dl>
+      </div>
+
+      <div class="authorcard">
+        <img class="authorcard__avatar" src="../img/autori/paolo-m.webp" alt="" width="58" height="58" loading="lazy" decoding="async">
+        <div>
+          <p class="authorcard__name">Paolo M.</p>
+          <p class="authorcard__bio">
+            Fondatore e unico autore de L'Antro. Appassionato di cinema horror, scrive per capire come funziona la paura e cosa racconta di noi.
+            <a href="../autori.html">Chi siamo</a>
+          </p>
+        </div>
+      </div>
+      </div>
+
+    </aside>
+  </div>
+
+  <!-- ---------- Precedente / successiva ---------- -->
+  <nav class="container postnav" aria-label="Recensioni vicine">
+    <a class="postnav__link postnav__link--prev" href="longlegs.html">
+      <img src="../img/longlegs_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>← Recensione precedente</small><strong>Longlegs</strong></span>
+    </a>
+    <a class="postnav__link postnav__link--next" href="nosferatu.html">
+      <img src="../img/nosferatu_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>Recensione successiva →</small><strong>Nosferatu</strong></span>
+    </a>
+  </nav>
+
+  <!-- ---------- Correlate ---------- -->
+  <section class="section" aria-labelledby="related-title">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="related-title">Continua a leggere</h2>
+          <p class="section__sub">Tre recensioni dall'archivio, a partire da quelle dello stesso regista.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="../recensioni.html">
+          Tutte le recensioni
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <div class="grid" id="relatedGrid">
+
+        <article class="card">
+          <a class="card__media" href="candyman.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Soprannaturale</span>
+            <img src="../img/candyman_sfondo.webp" alt="Candyman" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2023-04-24">24 aprile 2023</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="candyman.html">Candyman</a></h3>
+          <p class="card__meta"><span>regia di Nia DaCosta</span><span class="dot" aria-hidden="true"></span><span>2021</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+        <article class="card">
+          <a class="card__media" href="a-cure-for-wellness.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Gotico</span>
+            <img src="../img/a_cure_for_wellness_sfondo.webp" alt="A Cure for Wellness" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2021-04-28">28 aprile 2021</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="a-cure-for-wellness.html">A Cure for Wellness</a></h3>
+          <p class="card__meta"><span>regia di Gore Verbinski</span><span class="dot" aria-hidden="true"></span><span>2016</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+        <article class="card">
+          <a class="card__media" href="it-follows.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Soprannaturale</span>
+            <img src="../img/it_follows_sfondo.webp" alt="It Follows" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2020-07-25">25 luglio 2020</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="it-follows.html">It Follows</a></h3>
+          <p class="card__meta"><span>regia di David Robert Mitchell</span><span class="dot" aria-hidden="true"></span><span>2014</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</article>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+
+    <div class="site-footer__brand">
+      <a class="logo" href="../index.html" aria-label="L'Antro — home">
+        <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+        <span class="logo__text"><strong>L'</strong>Antro</span>
+      </a>
+      <p class="site-footer__about">
+        Recensioni di cinema scritte, senza fretta.
+        Un posto buio dove si parla di film per esteso.
+      </p>
+    </div>
+
+    <nav aria-labelledby="f-nav-1">
+      <h2 class="site-footer__title" id="f-nav-1">Esplora</h2>
+      <ul class="site-footer__list">
+        <li><a href="../index.html#home">Home</a></li>
+        <li><a href="../recensioni.html">Recensioni</a></li>
+        <li><a href="../archivio.html">Archivio</a></li>
+        <li><a href="../registi.html">Registi</a></li>
+        <li><a href="../gallery.html">Gallery</a></li>
+        <li><a href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <nav aria-labelledby="f-nav-2">
+      <h2 class="site-footer__title" id="f-nav-2">Ultime recensioni</h2>
+      <ul class="site-footer__list site-footer__list--latest" id="footerLatest">
+        <li><a href="../movies/resident-evil.html">Resident Evil <span>2026</span></a></li>
+        <li><a href="../movies/backrooms.html">Backrooms <span>2026</span></a></li>
+        <li><a href="../movies/hokum.html">Hokum <span>2026</span></a></li>
+        <li><a href="../movies/send-help.html">Send Help <span>2026</span></a></li>
+      </ul>
+    </nav>
+
+    <div>
+      <h2 class="site-footer__title">Resta aggiornato</h2>
+      <p class="site-footer__about">Una nuova recensione al mese, nell'ultima settimana del mese.</p>
+      <a class="btn btn--ghost btn--sm" href="../feed.xml">
+        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="2.2" fill="currentColor"/><path d="M3 10.5a10.5 10.5 0 0 1 10.5 10.5M3 3.5A17.5 17.5 0 0 1 20.5 21" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        Feed RSS
+      </a>
+    </div>
+
+  </div>
+  <div class="container site-footer__bottom">
+    <p>© <span id="year">2026</span> L'Antro. Testi di Paolo M., tutti i diritti riservati.</p>
+    <p class="site-footer__legal">Locandine e fotogrammi appartengono ai rispettivi aventi diritto e sono riprodotti a scopo di critica e discussione.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Torna in cima" hidden>
+  <svg width="20" height="20" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Alien: Romulus",
+  "description": "Recensione di Alien: Romulus (2024) di Fede Álvarez: Jackson's Star, colonia mineraria senza sole: un gruppo di ragazzi sale su una stazione abbandonata per rubare le capsule criogeniche e fuggire. Fede Álvarez…",
+  "inLanguage": "it-IT",
+  "datePublished": "2025-06-29",
+  "dateModified": "2025-06-29",
+  "image": "https://www.lantro.example/img/alien_romulus_sfondo.webp",
+  "author": {
+    "@type": "Person",
+    "name": "Paolo M."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "L'Antro"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.lantro.example/movies/alien-romulus.html"
+  },
+  "isPartOf": {
+    "@type": "Blog",
+    "@id": "https://www.lantro.example/#blog"
+  },
+  "about": {
+    "@type": "Movie",
+    "name": "Alien: Romulus",
+    "dateCreated": "2024",
+    "duration": "PT119M",
+    "genre": [
+      "Fantascienza",
+      "Horror"
+    ],
+    "director": {
+      "@type": "Person",
+      "name": "Fede Álvarez"
+    },
+    "actor": [
+      {
+        "@type": "Person",
+        "name": "Cailee Spaeny"
+      },
+      {
+        "@type": "Person",
+        "name": "David Jonsson"
+      },
+      {
+        "@type": "Person",
+        "name": "Archie Renaux"
+      },
+      {
+        "@type": "Person",
+        "name": "Isabela Merced"
+      }
+    ]
+  }
+}
+</script>
+
+<script src="../assets/js/catalog.js" defer></script>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

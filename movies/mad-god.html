@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+
+<title>Mad God — L&#x27;Antro</title>
+<meta name="description" content="Recensione di Mad God (2021) di Phil Tippett: Un soldato con la maschera antigas viene calato in un sottosuolo di rovine e mostri, con una valigia da consegnare. Phil Tippett firma dopo trent&#x27;anni di…">
+<link rel="canonical" href="https://www.lantro.example/movies/mad-god.html">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="L'Antro">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Mad God — L&#x27;Antro">
+<meta property="og:description" content="Recensione di Mad God (2021) di Phil Tippett: Un soldato con la maschera antigas viene calato in un sottosuolo di rovine e mostri, con una valigia da consegnare. Phil Tippett firma dopo trent&#x27;anni di…">
+<meta property="og:image" content="https://www.lantro.example/img/mad_god_sfondo.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="32x32" href="../img/logo/logo-32.png">
+<link rel="apple-touch-icon" href="../img/logo/logo-180.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="L&#x27;Antro — Recensioni" href="../feed.xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap">
+
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Salta al contenuto</a>
+
+<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-camera" viewBox="0 0 32 24">
+    <rect x="0" y="2" width="21" height="20" rx="3" fill="currentColor"/>
+    <path d="M23 10l9-6v16l-9-6z" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-close" viewBox="0 0 24 24">
+    <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24">
+    <path d="M4 20l1-4.5L15.5 5A2.1 2.1 0 0 1 18.5 8L8 18.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24">
+    <path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24">
+    <path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24">
+    <path d="M9 4H4v5M15 4h5v5M15 20h5v-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header is-solid" id="header">
+  <div class="container site-header__inner">
+
+    <a class="logo" href="../index.html" aria-label="L'Antro — home">
+      <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+      <span class="logo__text"><strong>L'</strong>Antro</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigazione principale">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="../index.html#home">Home</a></li>
+        <li><a class="nav__link is-active" href="../recensioni.html" aria-current="page">Recensioni</a></li>
+        <li><a class="nav__link" href="../archivio.html">Archivio</a></li>
+        <li><a class="nav__link" href="../registi.html">Registi</a></li>
+        <li><a class="nav__link" href="../gallery.html">Gallery</a></li>
+        <li><a class="nav__link" href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <button class="icon-btn" id="searchToggle" type="button"
+              aria-label="Apri la ricerca" aria-expanded="false" aria-controls="searchPanel">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"></use></svg>
+      </button>
+      <button class="burger" id="burger" type="button"
+              aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Pannello di ricerca -->
+  <div class="search-panel" id="searchPanel" hidden>
+    <div class="container search-panel__inner">
+      <form class="search-form" role="search" id="searchForm" method="get" action="../recensioni.html">
+        <svg class="search-form__icon" width="20" height="20" aria-hidden="true"><use href="#i-search"></use></svg>
+        <label class="visually-hidden" for="searchInput">Cerca una recensione</label>
+        <input class="search-form__input" id="searchInput" name="q" type="search"
+               placeholder="Cerca un film, un regista, un genere…" autocomplete="off">
+        <button class="icon-btn search-form__close" id="searchClose" type="button" aria-label="Chiudi la ricerca">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </form>
+      <p class="search-panel__hint" id="searchStatus" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</header>
+
+<div class="read-progress" id="readProgress" aria-hidden="true"><span></span></div>
+
+<main id="main">
+<article class="article">
+
+  <!-- ---------- Testata ---------- -->
+  <header class="article__head">
+    <div class="container article__head-inner">
+      <nav class="crumbs" aria-label="Percorso">
+        <a href="../index.html">Home</a> <span aria-hidden="true">/</span>
+        <a href="../recensioni.html">Recensioni</a> <span aria-hidden="true">/</span>
+        <span aria-current="page">Mad God</span>
+      </nav>
+
+      <p class="badge badge--static">Animazione</p>
+
+      <h1 class="article__title">Mad God</h1>
+
+      <p class="article__standfirst">
+        Un soldato con la maschera antigas viene calato in un sottosuolo di rovine e mostri, con una valigia da consegnare. Phil Tippett firma dopo trent&#x27;anni di lavoro un incubo in stop-motion senza parole: artigianato unico, ma la seconda metà si sfilaccia.
+      </p>
+
+      <p class="article__meta">
+        <span class="meta-item">
+          <svg class="ico-red" width="18" height="18" aria-hidden="true"><use href="#i-pen"></use></svg>
+          di <strong>Paolo M.</strong>
+        </span>
+        <span class="dot" aria-hidden="true"></span>
+        <time datetime="2023-03-28">28 marzo 2023</time>
+        <span class="dot" aria-hidden="true"></span>
+        <span class="meta-item">6 min di lettura</span>
+      </p>
+      <div class="share" role="group" aria-label="Condividi la recensione">
+        <span class="share__label">Condividi</span>
+        <a class="share__btn" data-share="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="share__btn" data-share="x" href="#" target="_blank" rel="noopener">X</a>
+        <a class="share__btn" data-share="facebook" href="#" target="_blank" rel="noopener">Facebook</a>
+        <button class="share__btn" data-share="copy" type="button">Copia link</button>
+      </div>
+    </div>
+  </header>
+
+  <figure class="article__hero" style="background-image:url('../img/mad_god_sfondo.webp')">
+    <img src="../img/mad_god_sfondo.webp"
+         alt="Mad God (Phil Tippett, 2021)" width="1280" height="720" fetchpriority="high" decoding="async">
+  </figure>
+
+  <!-- ---------- Corpo ---------- -->
+  <div class="container article__layout">
+
+    <div class="article__body">
+
+      <p>
+        Mad God si apre con una citazione dal Levitico, quella in cui il Signore promette di ridurre in rovina le città e di rendere deserti i santuari, e con l&#x27;immagine di una torre che si leva verso un sole rosso sangue, assediata dalle nuvole. Babele, naturalmente, e la sua caduta è già scritta. È difficile trovare un incipit più adatto a un film che ha richiesto trent&#x27;anni di lavoro e ha rischiato più volte di restare un cumulo di macerie. Phil Tippett, il mago della stop-motion che aveva animato le creature della saga di Star Wars, l&#x27;ED-209 di RoboCop e, con il suo studio, i dinosauri di Jurassic Park, comincia a costruire questo mondo alla fine degli anni Ottanta, lo abbandona quando la computer grafica sembra destinata a spazzare via l&#x27;animazione a passo uno, e lo riprende quasi vent&#x27;anni dopo, grazie a una campagna di crowdfunding e al lavoro di un piccolo esercito di volontari. Il film è stato presentato nel 2021 al Festival di Locarno ed è arrivato al pubblico internazionale attraverso la piattaforma Shudder. È un&#x27;opera senza dialoghi, senza nomi, senza spiegazioni: si guarda come si attraversa un incubo.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/mad_god_01.webp"
+             alt="La torre di mattoni contro il disco rosso del sole, mentre le nubi la stringono dall&#x27;alto" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>La torre di Babele svetta sotto un sole rosso sangue: l&#x27;immagine d&#x27;apertura annuncia una caduta già scritta.</figcaption>
+      </figure>
+
+      <p>
+        Poi la cinepresa scende, letteralmente. Una campana da palombaro arrugginita viene calata da un cavo attraverso strati di detriti, rovine e caverne, e dal suo portello esce una figura in impermeabile, elmetto e maschera antigas: i titoli di coda lo chiamano l&#x27;Assassino, ma nel film non è che un piccolo soldato senza volto. Porta con sé una valigia e una vecchia mappa ingiallita che gli si sbriciola tra le dita mentre la consulta, come se il mondo che dovrebbe descrivere non esistesse più. Il suo compito, intuiamo, è raggiungere un punto preciso di questo sottosuolo e lasciarci quello che ha nella valigia.
+      </p>
+
+      <figure class="article__figure article__figure--wide">
+        <img src="../img/mad_god_02.webp"
+             alt="Il soldato con la maschera antigas sotto una scala di ferro, il braccio teso verso una…" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>Il soldato con la maschera antigas scende nelle viscere del mondo, piccolo e ostinato tra scale di ferro e roccia.</figcaption>
+      </figure>
+
+      <p>
+        Il viaggio è una catena di visioni, ognuna costruita con una cura quasi maniacale per la materia: ruggine, fango, carne, metallo bagnato. Il soldato attraversa campi di battaglia dove soldati giganteschi si fanno a pezzi, paesaggi di ossa e cavi elettrici, villaggi di creature deformi. In una delle sequenze più memorabili scopriamo una specie di fabbrica popolata da omuncoli senza volto, figurine di carne grezza che lavorano a catena e vengono schiacciate, fulminate, triturate dalle macchine con una indifferenza burocratica, e sostituite subito dopo da altre identiche. Tippett mescola marionette, modellini, pupazzi animati a passo uno e qualche inserto con attori in carne e ossa, e lo fa senza preoccuparsi di nascondere le cuciture: si vede la mano dell&#x27;artigiano, e proprio questo rende tutto più inquietante. Il sonoro fa il resto: nessuna parola, soltanto stridori metallici, gemiti, colpi, un tappeto di rumori industriali che sembra provenire dalle viscere stesse di questo mondo e che accompagna il nostro soldato come una cantilena senza melodia. Lui, intanto, avanza con la sua valigia, piccolo e ostinato, senza mai voltarsi.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/mad_god_03.webp"
+             alt="Il soldato stringe tra le mani il suo carico, immerso in un rosso infernale di tubi e…" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>Rossi infernali e lamiere arrugginite circondano il soldato: Tippett plasma ogni superficie con una cura maniacale per la materia.</figcaption>
+      </figure>
+
+      <p>
+        Il soldato arriva infine a destinazione, apre la valigia e attiva il congegno che contiene, una bomba a orologeria. Ma l&#x27;eroe, se così vogliamo chiamarlo, non ha il tempo di vedere il risultato. Viene catturato da creature che lo trascinano via, e il film, che fino a quel momento ci aveva tenuti ancorati alla sua piccola sagoma, si sfrangia ulteriormente. Il ritmo cambia, la logica si dissolve. Si intravede una figura vecchia e ieratica, in carne e ossa (è il regista Alex Cox, nel ruolo dell&#x27;Ultimo Uomo), che sembra spedire nel sottosuolo questi soldati uno dopo l&#x27;altro; si attraversano lande abitate da mostri che si combattono senza ragione, in una lotta di tutti contro tutti che non ha né inizio né fine.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/mad_god_04.webp"
+             alt="Due creature con il capo chiuso in sacchi di rete si affrontano tra le rocce armate di…" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>Due creature con la testa chiusa in sacchi di rete si affrontano a bastonate in un paesaggio di roccia nera.</figcaption>
+      </figure>
+
+      <p>
+        Il soldato catturato finisce in una sala operatoria che ricorda un mattatoio, sotto le mani di un chirurgo dalla mascherina insanguinata e dagli occhiali che brillano come fari, assistito da un&#x27;infermiera (anche qui attori in carne e ossa, ripresi in una luce sporca e granulosa). L&#x27;operazione è un&#x27;autopsia su un corpo ancora vivo: i chirurghi gli aprono il ventre e, tra le viscere, estraggono un oggetto dopo l&#x27;altro, finché non tirano fuori una piccola creatura che piange come un neonato.
+      </p>
+
+      <figure class="article__figure article__figure--wide">
+        <img src="../img/mad_god_05.webp"
+             alt="Il chirurgo con la mascherina sporca di sangue e le lenti incandescenti" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>La grana sporca e gli occhiali incandescenti fanno del chirurgo dalla mascherina insanguinata una figura da mattatoio.</figcaption>
+      </figure>
+
+      <details class="spoiler">
+        <summary class="spoiler__summary">
+          <span class="spoiler__icon" aria-hidden="true">!</span>
+          <span class="spoiler__text">
+            <strong>La seconda parte contiene spoiler</strong>
+            <small>Da qui in avanti si rivela il finale. Tocca per continuare a leggere.</small>
+          </span>
+        </summary>
+        <div class="spoiler__body">
+
+      <p>
+        La creatura viene presa in consegna da una figura simile a una strega o a un&#x27;alchimista, che la porta via attraverso altri paesaggi devastati. Da qui il film abbandona del tutto la parvenza di una trama e si apre su una dimensione cosmica: vediamo mondi che nascono e si distruggono, cicli di creazione e annientamento, e capiamo che il soldato con la maschera antigas non era il primo e non sarà l&#x27;ultimo. Altri soldati, identici, vengono calati in altre campane da palombaro verso lo stesso destino, in una ripetizione che ha qualcosa del mito di Sisifo e qualcosa della catena di montaggio. La bomba, se esplode, non cambia nulla. Il film si chiude senza riscatto e senza morale.
+      </p>
+
+      <p>
+        Lo confesso: Mad God è un film che si fa fatica a raccontare e si fa ancora più fatica a giudicare con il metro abituale, perché non ha personaggi da seguire né conflitti da risolvere, e chi ci cerca una sceneggiatura, nel senso dei pesi e delle misure di un racconto, resterà a mani vuote. Il punto è che non è questo il suo obiettivo. Tippett costruisce un meta-racconto sul proprio stesso lavoro, e la genealogia è evidente: l&#x27;immaginario di Hieronymus Bosch e di Gustave Doré, i fratelli Quay e Jan Švankmajer, l&#x27;industrialismo marcio di Eraserhead, e naturalmente la grande tradizione della stop-motion di Ray Harryhausen, di cui Tippett è uno degli ultimi eredi diretti. È un film su un mondo che produce soltanto distruzione, girato da un artigiano che per tre decenni ha visto il proprio mestiere minacciato di estinzione e che ha scelto di ostinarsi, fotogramma dopo fotogramma. Non è un caso che il cuore del film sia la fabbrica degli omuncoli senza volto, creati e distrutti a getto continuo, come se Tippett guardasse con orrore e tenerezza le sue stesse marionette. Attenzione, però. L&#x27;assenza di una struttura, che è la scelta più coraggiosa, è anche il limite più evidente: nella seconda metà le visioni si accumulano senza una progressione, l&#x27;attenzione cala, e il rischio è quello del catalogo di meraviglie (e di orrori) più che dell&#x27;esperienza compiuta, tanto che a tratti si ha l&#x27;impressione di sfogliare un portfolio bellissimo e infinito. Gli inserti con attori dal vivo, poi, non sempre si integrano con il resto e hanno a volte un&#x27;aria più da cortometraggio sperimentale che da necessità. Detto questo, è difficile non restare ammirati davanti a un&#x27;opera così cocciutamente fuori dal tempo, fatta a mano in un&#x27;epoca che non fa più quasi nulla a mano. Torniamo all&#x27;inizio, alla torre che svetta sotto un sole rosso: Babele è il mito dell&#x27;uomo che costruisce troppo in alto e viene punito, condannato alla confusione delle lingue. Tippett ci mostra il mondo dopo quella punizione, dove nessuno parla più e tutti continuano a costruire, a distruggere, a ricominciare. Lui, intanto, ha finito la sua torre. Non è poco.
+      </p>
+        </div>
+      </details>
+
+      <p class="article__signature">— P. M.</p>
+    </div>
+
+    <!-- ---------- Colonna laterale ---------- -->
+    <aside class="article__aside">
+
+      <figure class="aside-poster">
+        <img src="../img/mad_god_poster.webp" alt="Locandina di Mad God" width="780" height="1170" decoding="async">
+        <figcaption>Locandina ufficiale</figcaption>
+      </figure>
+
+      <div class="article__aside-sticky">
+      <div class="filmcard">
+        <h2 class="filmcard__title">La scheda</h2>
+        <dl class="filmcard__list">
+          <dt>Titolo</dt><dd>Mad God</dd>
+          <dt>Regia</dt><dd>Phil Tippett</dd>
+          <dt>Sceneggiatura</dt><dd>Phil Tippett</dd>
+          <dt>Anno</dt><dd>2021</dd>
+          <dt>Durata</dt><dd><time datetime="PT83M">83 min</time></dd>
+          <dt>Genere</dt><dd>Animazione, Horror</dd>
+          <dt>Paese</dt><dd>Stati Uniti</dd>
+          <dt>Cast</dt><dd>Alex Cox, Niketa Roman, Satish Ratakonda, Harper Taylor</dd>
+          <dt>Musiche</dt><dd>Dan Wool</dd>
+          <dt>Uscita</dt><dd><time datetime="2022-06-16">16 giugno 2022</time> (USA, Shudder)</dd>
+        </dl>
+      </div>
+
+      <div class="authorcard">
+        <img class="authorcard__avatar" src="../img/autori/paolo-m.webp" alt="" width="58" height="58" loading="lazy" decoding="async">
+        <div>
+          <p class="authorcard__name">Paolo M.</p>
+          <p class="authorcard__bio">
+            Fondatore e unico autore de L'Antro. Appassionato di cinema horror, scrive per capire come funziona la paura e cosa racconta di noi.
+            <a href="../autori.html">Chi siamo</a>
+          </p>
+        </div>
+      </div>
+      </div>
+
+    </aside>
+  </div>
+
+  <!-- ---------- Precedente / successiva ---------- -->
+  <nav class="container postnav" aria-label="Recensioni vicine">
+    <a class="postnav__link postnav__link--prev" href="titane.html">
+      <img src="../img/titane_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>← Recensione precedente</small><strong>Titane</strong></span>
+    </a>
+    <a class="postnav__link postnav__link--next" href="candyman.html">
+      <img src="../img/candyman_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>Recensione successiva →</small><strong>Candyman</strong></span>
+    </a>
+  </nav>
+
+  <!-- ---------- Correlate ---------- -->
+  <section class="section" aria-labelledby="related-title">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="related-title">Continua a leggere</h2>
+          <p class="section__sub">Tre recensioni dall'archivio, a partire da quelle dello stesso regista.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="../recensioni.html">
+          Tutte le recensioni
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <div class="grid" id="relatedGrid">
+
+        <article class="card">
+          <a class="card__media" href="late-night-with-the-devil.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Possessione e occulto</span>
+            <img src="../img/late_night_with_the_devil_sfondo.webp" alt="Late Night with the Devil" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2024-09-29">29 settembre 2024</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="late-night-with-the-devil.html">Late Night with the Devil</a></h3>
+          <p class="card__meta"><span>regia di Cameron e Colin Cairnes</span><span class="dot" aria-hidden="true"></span><span>2023</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+        <article class="card">
+          <a class="card__media" href="candyman.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Soprannaturale</span>
+            <img src="../img/candyman_sfondo.webp" alt="Candyman" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2023-04-24">24 aprile 2023</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="candyman.html">Candyman</a></h3>
+          <p class="card__meta"><span>regia di Nia DaCosta</span><span class="dot" aria-hidden="true"></span><span>2021</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+        <article class="card">
+          <a class="card__media" href="the-menu.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Satira sociale</span>
+            <img src="../img/the_menu_sfondo.webp" alt="The Menu" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2024-05-30">30 maggio 2024</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="the-menu.html">The Menu</a></h3>
+          <p class="card__meta"><span>regia di Mark Mylod</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</article>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+
+    <div class="site-footer__brand">
+      <a class="logo" href="../index.html" aria-label="L'Antro — home">
+        <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+        <span class="logo__text"><strong>L'</strong>Antro</span>
+      </a>
+      <p class="site-footer__about">
+        Recensioni di cinema scritte, senza fretta.
+        Un posto buio dove si parla di film per esteso.
+      </p>
+    </div>
+
+    <nav aria-labelledby="f-nav-1">
+      <h2 class="site-footer__title" id="f-nav-1">Esplora</h2>
+      <ul class="site-footer__list">
+        <li><a href="../index.html#home">Home</a></li>
+        <li><a href="../recensioni.html">Recensioni</a></li>
+        <li><a href="../archivio.html">Archivio</a></li>
+        <li><a href="../registi.html">Registi</a></li>
+        <li><a href="../gallery.html">Gallery</a></li>
+        <li><a href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <nav aria-labelledby="f-nav-2">
+      <h2 class="site-footer__title" id="f-nav-2">Ultime recensioni</h2>
+      <ul class="site-footer__list site-footer__list--latest" id="footerLatest">
+        <li><a href="../movies/resident-evil.html">Resident Evil <span>2026</span></a></li>
+        <li><a href="../movies/backrooms.html">Backrooms <span>2026</span></a></li>
+        <li><a href="../movies/hokum.html">Hokum <span>2026</span></a></li>
+        <li><a href="../movies/send-help.html">Send Help <span>2026</span></a></li>
+      </ul>
+    </nav>
+
+    <div>
+      <h2 class="site-footer__title">Resta aggiornato</h2>
+      <p class="site-footer__about">Una nuova recensione al mese, nell'ultima settimana del mese.</p>
+      <a class="btn btn--ghost btn--sm" href="../feed.xml">
+        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="2.2" fill="currentColor"/><path d="M3 10.5a10.5 10.5 0 0 1 10.5 10.5M3 3.5A17.5 17.5 0 0 1 20.5 21" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        Feed RSS
+      </a>
+    </div>
+
+  </div>
+  <div class="container site-footer__bottom">
+    <p>© <span id="year">2026</span> L'Antro. Testi di Paolo M., tutti i diritti riservati.</p>
+    <p class="site-footer__legal">Locandine e fotogrammi appartengono ai rispettivi aventi diritto e sono riprodotti a scopo di critica e discussione.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Torna in cima" hidden>
+  <svg width="20" height="20" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Mad God",
+  "description": "Recensione di Mad God (2021) di Phil Tippett: Un soldato con la maschera antigas viene calato in un sottosuolo di rovine e mostri, con una valigia da consegnare. Phil Tippett firma dopo trent'anni di…",
+  "inLanguage": "it-IT",
+  "datePublished": "2023-03-28",
+  "dateModified": "2023-03-28",
+  "image": "https://www.lantro.example/img/mad_god_sfondo.webp",
+  "author": {
+    "@type": "Person",
+    "name": "Paolo M."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "L'Antro"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.lantro.example/movies/mad-god.html"
+  },
+  "isPartOf": {
+    "@type": "Blog",
+    "@id": "https://www.lantro.example/#blog"
+  },
+  "about": {
+    "@type": "Movie",
+    "name": "Mad God",
+    "dateCreated": "2021",
+    "duration": "PT83M",
+    "genre": [
+      "Animazione",
+      "Horror"
+    ],
+    "director": {
+      "@type": "Person",
+      "name": "Phil Tippett"
+    },
+    "actor": [
+      {
+        "@type": "Person",
+        "name": "Alex Cox"
+      },
+      {
+        "@type": "Person",
+        "name": "Niketa Roman"
+      },
+      {
+        "@type": "Person",
+        "name": "Satish Ratakonda"
+      }
+    ]
+  }
+}
+</script>
+
+<script src="../assets/js/catalog.js" defer></script>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

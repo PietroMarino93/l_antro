@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+
+<title>Together — L&#x27;Antro</title>
+<meta name="description" content="Recensione di Together (2025) di Michael Shanks: Una coppia in crisi si trasferisce in campagna e, dopo una notte in una grotta, scopre che i corpi tendono a fondersi. Michael Shanks esordisce con un body…">
+<link rel="canonical" href="https://www.lantro.example/movies/together.html">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="L'Antro">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Together — L&#x27;Antro">
+<meta property="og:description" content="Recensione di Together (2025) di Michael Shanks: Una coppia in crisi si trasferisce in campagna e, dopo una notte in una grotta, scopre che i corpi tendono a fondersi. Michael Shanks esordisce con un body…">
+<meta property="og:image" content="https://www.lantro.example/img/together_sfondo.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="32x32" href="../img/logo/logo-32.png">
+<link rel="apple-touch-icon" href="../img/logo/logo-180.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="L&#x27;Antro — Recensioni" href="../feed.xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap">
+
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Salta al contenuto</a>
+
+<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-camera" viewBox="0 0 32 24">
+    <rect x="0" y="2" width="21" height="20" rx="3" fill="currentColor"/>
+    <path d="M23 10l9-6v16l-9-6z" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-close" viewBox="0 0 24 24">
+    <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24">
+    <path d="M4 20l1-4.5L15.5 5A2.1 2.1 0 0 1 18.5 8L8 18.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24">
+    <path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24">
+    <path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24">
+    <path d="M9 4H4v5M15 4h5v5M15 20h5v-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header is-solid" id="header">
+  <div class="container site-header__inner">
+
+    <a class="logo" href="../index.html" aria-label="L'Antro — home">
+      <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+      <span class="logo__text"><strong>L'</strong>Antro</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigazione principale">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="../index.html#home">Home</a></li>
+        <li><a class="nav__link is-active" href="../recensioni.html" aria-current="page">Recensioni</a></li>
+        <li><a class="nav__link" href="../archivio.html">Archivio</a></li>
+        <li><a class="nav__link" href="../registi.html">Registi</a></li>
+        <li><a class="nav__link" href="../gallery.html">Gallery</a></li>
+        <li><a class="nav__link" href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <button class="icon-btn" id="searchToggle" type="button"
+              aria-label="Apri la ricerca" aria-expanded="false" aria-controls="searchPanel">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"></use></svg>
+      </button>
+      <button class="burger" id="burger" type="button"
+              aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Pannello di ricerca -->
+  <div class="search-panel" id="searchPanel" hidden>
+    <div class="container search-panel__inner">
+      <form class="search-form" role="search" id="searchForm" method="get" action="../recensioni.html">
+        <svg class="search-form__icon" width="20" height="20" aria-hidden="true"><use href="#i-search"></use></svg>
+        <label class="visually-hidden" for="searchInput">Cerca una recensione</label>
+        <input class="search-form__input" id="searchInput" name="q" type="search"
+               placeholder="Cerca un film, un regista, un genere…" autocomplete="off">
+        <button class="icon-btn search-form__close" id="searchClose" type="button" aria-label="Chiudi la ricerca">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </form>
+      <p class="search-panel__hint" id="searchStatus" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</header>
+
+<div class="read-progress" id="readProgress" aria-hidden="true"><span></span></div>
+
+<main id="main">
+<article class="article">
+
+  <!-- ---------- Testata ---------- -->
+  <header class="article__head">
+    <div class="container article__head-inner">
+      <nav class="crumbs" aria-label="Percorso">
+        <a href="../index.html">Home</a> <span aria-hidden="true">/</span>
+        <a href="../recensioni.html">Recensioni</a> <span aria-hidden="true">/</span>
+        <span aria-current="page">Together</span>
+      </nav>
+
+      <p class="badge badge--static">Body horror</p>
+
+      <h1 class="article__title">Together</h1>
+
+      <p class="article__standfirst">
+        Una coppia in crisi si trasferisce in campagna e, dopo una notte in una grotta, scopre che i corpi tendono a fondersi. Michael Shanks esordisce con un body horror romantico e divertente: mitologia debole, ma Dave Franco e Alison Brie formidabili.
+      </p>
+
+      <p class="article__meta">
+        <span class="meta-item">
+          <svg class="ico-red" width="18" height="18" aria-hidden="true"><use href="#i-pen"></use></svg>
+          di <strong>Paolo M.</strong>
+        </span>
+        <span class="dot" aria-hidden="true"></span>
+        <time datetime="2025-10-27">27 ottobre 2025</time>
+        <span class="dot" aria-hidden="true"></span>
+        <span class="meta-item">6 min di lettura</span>
+      </p>
+      <div class="share" role="group" aria-label="Condividi la recensione">
+        <span class="share__label">Condividi</span>
+        <a class="share__btn" data-share="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="share__btn" data-share="x" href="#" target="_blank" rel="noopener">X</a>
+        <a class="share__btn" data-share="facebook" href="#" target="_blank" rel="noopener">Facebook</a>
+        <button class="share__btn" data-share="copy" type="button">Copia link</button>
+      </div>
+    </div>
+  </header>
+
+  <figure class="article__hero" style="background-image:url('../img/together_sfondo.webp')">
+    <img src="../img/together_sfondo.webp"
+         alt="Together (Michael Shanks, 2025)" width="1280" height="720" fetchpriority="high" decoding="async">
+  </figure>
+
+  <!-- ---------- Corpo ---------- -->
+  <div class="container article__layout">
+
+    <div class="article__body">
+
+      <p>
+        Nel Simposio di Platone, Aristofane racconta che un tempo gli esseri umani erano doppi: quattro braccia, quattro gambe, due volti su un&#x27;unica testa. Zeus, temendone la forza, li tagliò a metà, e da allora ognuno di noi passa la vita a cercare l&#x27;altra metà perduta. È il mito fondativo di ogni romanticismo, quello dell&#x27;anima gemella e del «tu mi completi». Michael Shanks, regista australiano al primo lungometraggio, l&#x27;ha preso alla lettera e si è chiesto che cosa succederebbe se la metà mancante, una volta trovata, ci si incollasse addosso. Senza metafora, intendo: pelle con pelle, osso con osso. Together, presentato al Sundance nel gennaio 2025 e uscito nelle sale americane a fine luglio, è una commedia romantica girata come un body horror, o forse il contrario. E funziona molto meglio di quanto un&#x27;idea così sfacciata lascerebbe sperare.
+      </p>
+
+      <p>
+        Shanks arriva dal web: ha cominciato su YouTube con il canale TimTimFed, poi è passato ai cortometraggi e alla televisione australiana, portandosi dietro una solida esperienza negli effetti visivi. L&#x27;idea, ha raccontato, nasce dalla sua relazione con la compagna, lunga ormai più di quindici anni, e da una domanda: dove finisco io e dove comincia lei? Appena trovata la premessa, ha detto, ha capito che si trattava di un film horror. A dare corpo alla domanda c&#x27;è una coppia che nella vita è sposata davvero, Dave Franco e Alison Brie, che del film sono anche produttori. Il dettaglio non è pettegolezzo: è parte del dispositivo, perché tutto ciò che di imbarazzante, tenero e sgradevole passa tra i due personaggi sembra avere il peso di qualcosa che gli attori conoscono bene.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/together_01.webp"
+             alt="Una casa di legno scuro sotto le fronde di una quercia enorme, il furgone del trasloco…" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>La casa in campagna, schiacciata sotto una quercia enorme: il trasloco della coppia comincia già all&#x27;ombra di qualcosa.</figcaption>
+      </figure>
+
+      <p>
+        Millie (Alison Brie) è un&#x27;insegnante che ha accettato un posto in una scuola di campagna; Tim (Dave Franco) è un musicista mancato, chiuso in sé stesso da quando ha perso i genitori, che la segue più per inerzia che per convinzione. Prima della partenza, durante la festa d&#x27;addio, lei gli chiede di sposarla davanti a tutti gli amici, e lui esita. È un&#x27;esitazione di pochi secondi, ma il film la tiene in primo piano come una ferita aperta. La coppia che arriva nella casa nuova è già incrinata: lei vuole costruire, lui vuole non decidere. Va da sé che Shanks non ci mette molto a farci capire di che cosa parla davvero Together: la dipendenza affettiva, la paura di perdersi nell&#x27;altro, il terrore e il desiderio di non poter più tornare indietro.
+      </p>
+
+      <p>
+        L&#x27;innesco è da racconto dell&#x27;orrore classico. Durante un&#x27;escursione nei boschi, sorpresi da un temporale, Millie e Tim si rifugiano in una caverna. Tim, assetato, beve da una pozza d&#x27;acqua; Millie no. La mattina dopo si svegliano con le gambe appiccicate, e liquidano la cosa con una risata imbarazzata, colpa della muffa. Poi Tim comincia ad avere strani attacchi in cui il suo corpo viene risucchiato verso quello di lei, come da una calamita. Un medico parla di attacchi di panico. Noi spettatori sappiamo bene che non lo sono.
+      </p>
+
+      <figure class="article__figure article__figure--wide">
+        <img src="../img/together_02.webp"
+             alt="Il fondo della grotta, illuminato da una cascata di pioggia che filtra dall&#x27;alto e dalla…" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>Millie (Alison Brie) e Tim (Dave Franco) si rifugiano nella grotta durante il temporale, minuscoli sotto la pioggia che filtra.</figcaption>
+      </figure>
+
+      <p>
+        Il merito più evidente di Shanks è la gestione del tono. Together fa ridere, e fa ridere apposta, perché le situazioni sono intrinsecamente comiche: due persone che non riescono a staccarsi l&#x27;una dall&#x27;altra, che devono andare in bagno, al lavoro, a dormire, senza mai separarsi del tutto. Ma il film non tradisce mai il disagio: ogni gag ha un risvolto doloroso, ogni momento di tenerezza diventa una minaccia. Per certi versi è la stessa operazione che faceva Cronenberg negli anni Ottanta, quando trasformava ansie intime in mutazioni della carne, e Shanks non nasconde i suoi debiti, tanto che ha citato La cosa di John Carpenter come modello per uno dei suoi spaventi più riusciti. Il tutto con un ritmo da commedia americana, che sa quando affondare e quando lasciar respirare.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/together_03.webp"
+             alt="Un abbraccio controluce davanti alle tende chiare, lui con la maglietta macchiata di…" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>Il controluce morbido delle tende avvolge un abbraccio macchiato di sangue: tenerezza e ferita condividono la stessa inquadratura.</figcaption>
+      </figure>
+
+      <p>
+        Nel frattempo il paesaggio intorno si popola di segnali. Un&#x27;altra coppia del posto è scomparsa, e Tim scopre che anche loro avevano visitato la grotta. Il collega di Millie, Jamie (Damon Herriman), un uomo affabile e un po&#x27; troppo interessato, parla di Platone e delle metà perdute con un entusiasmo che suona stonato. E la grotta, si scopre, è stata usata in passato da una chiesa di tipo New Age, che lì sotto celebrava qualcosa di molto simile a un matrimonio definitivo. Qui il film mostra le sue crepe: la mitologia di contorno è appena abbozzata, e i misteri del luogo vengono spiegati in fretta e con qualche didascalismo di troppo. Ho l&#x27;impressione che Shanks non si fidi del tutto della propria allegoria, e che senta il bisogno di aggiungere un livello di trama soprannaturale che in realtà non serve. Il film è molto più forte quando resta chiuso in casa con i due protagonisti.
+      </p>
+
+      <p>
+        E i due protagonisti sono la vera ragione per vederlo. Alison Brie è bravissima a far convivere la determinazione di Millie con il suo bisogno di approvazione; Dave Franco, che di solito gioca sul fascino stralunato, qui trova una fragilità rabbiosa, quella di un uomo che teme di essere inghiottito e che allo stesso tempo non sa stare da solo. La loro alchimia, va da sé, è quella di chi si conosce da anni, e il film la sfrutta senza vergogna.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/together_04.webp"
+             alt="Tim in primo piano, i denti scoperti e gli occhi sbarrati, mentre il volto di Millie resta…" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>Tim mostra i denti mentre Millie resta sfocata ai margini: Dave Franco trova qui una fragilità rabbiosa.</figcaption>
+      </figure>
+
+      <p>
+        Una nota anche per la parte tecnica. La fotografia di Germain McMicking passa dalla luce lattiginosa degli interni alle tenebre umide della grotta senza perdere coerenza, e gli effetti di fusione, realizzati con un misto di protesi e computer grafica, hanno una concretezza che fa male. In una delle scene più discusse, dopo un momento di intimità, i due scoprono di essere rimasti attaccati nel modo più imbarazzante possibile: è la sequenza in cui l&#x27;horror e la commedia coincidono perfettamente, e in sala si ride e si distoglie lo sguardo nello stesso istante.
+      </p>
+
+      <details class="spoiler">
+        <summary class="spoiler__summary">
+          <span class="spoiler__icon" aria-hidden="true">!</span>
+          <span class="spoiler__text">
+            <strong>La seconda parte contiene spoiler</strong>
+            <small>Da qui in avanti si rivela il finale. Tocca per continuare a leggere.</small>
+          </span>
+        </summary>
+        <div class="spoiler__body">
+
+      <p>
+        La fusione progredisce: prima le braccia, poi altro. Millie scopre la verità su Jamie: anche lui è il risultato di un&#x27;unione, la fusione di due uomini avvenuta anni prima attraverso il rito della chiesa della grotta, ed è lui a spingerla a completare il processo con Tim. Lei scappa, ma la scelta non può essere rimandata. Davanti all&#x27;alternativa tra una separazione impossibile e una mutazione mostruosa, è Tim a compiere il gesto decisivo: per salvare Millie, ferita, unisce il proprio braccio alla sua ferita, accettando una volta per tutte di non tornare più indietro. Nell&#x27;ultima scena i genitori di Millie arrivano in visita e trovano ad aprire la porta un&#x27;unica persona, un essere androgino che ha i lineamenti di entrambi.
+      </p>
+
+      <figure class="article__figure article__figure--wide">
+        <img src="../img/together_05.webp"
+             alt="Su fondo nero, lui e lei si fronteggiano con le mani strette in una presa che è insieme…" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>Su fondo nero, la presa tra Tim e Millie è insieme carezza e lotta: il film in un solo gesto.</figcaption>
+      </figure>
+
+      <p>
+        A conti fatti, Together è un film più semplice di quanto vorrebbe sembrare, e proprio per questo efficace. Il finale è insieme una resa e una dichiarazione d&#x27;amore, e lascia aperta la domanda che il film si porta dietro fin dall&#x27;inizio: quello che vediamo sulla soglia è il compimento di una coppia o la sua estinzione? Shanks non risponde, e fa bene. Detto questo, il racconto non è privo di difetti: la parte centrale si allunga un po&#x27; troppo, la mitologia della grotta è debole, e qualche svolta arriva per esigenza di copione più che per necessità dei personaggi. Ma il cuore è al posto giusto, e il cuore, qui, è letteralmente condiviso. Torniamo ad Aristofane e alle metà separate da Zeus: il mito ci ha insegnato a sognare la ricongiunzione come la felicità perfetta. Together ci ricorda che il prezzo, forse, è smettere di essere qualcuno. Un&#x27;idea vecchia di duemila anni, raccontata con il sorriso storto di chi l&#x27;ha vissuta sulla propria pelle.
+      </p>
+        </div>
+      </details>
+
+      <p class="article__signature">— P. M.</p>
+    </div>
+
+    <!-- ---------- Colonna laterale ---------- -->
+    <aside class="article__aside">
+
+      <figure class="aside-poster">
+        <img src="../img/together_poster.webp" alt="Locandina di Together" width="780" height="1170" decoding="async">
+        <figcaption>Locandina ufficiale</figcaption>
+      </figure>
+
+      <div class="article__aside-sticky">
+      <div class="filmcard">
+        <h2 class="filmcard__title">La scheda</h2>
+        <dl class="filmcard__list">
+          <dt>Titolo</dt><dd>Together</dd>
+          <dt>Regia</dt><dd>Michael Shanks</dd>
+          <dt>Sceneggiatura</dt><dd>Michael Shanks</dd>
+          <dt>Anno</dt><dd>2025</dd>
+          <dt>Durata</dt><dd><time datetime="PT102M">102 min</time></dd>
+          <dt>Genere</dt><dd>Horror, Commedia</dd>
+          <dt>Paese</dt><dd>Australia, USA</dd>
+          <dt>Cast</dt><dd>Dave Franco, Alison Brie, Damon Herriman, Mia Morrissey, Michael Shanks, Karl Richmond, Jack Kenny, Francesca Waters</dd>
+          <dt>Musiche</dt><dd>Cornel Wilczek</dd>
+          <dt>Fotografia</dt><dd>Germain McMicking</dd>
+          <dt>Uscita</dt><dd><time datetime="2025-07-30">30 luglio 2025</time> (USA)</dd>
+        </dl>
+      </div>
+
+      <div class="authorcard">
+        <img class="authorcard__avatar" src="../img/autori/paolo-m.webp" alt="" width="58" height="58" loading="lazy" decoding="async">
+        <div>
+          <p class="authorcard__name">Paolo M.</p>
+          <p class="authorcard__bio">
+            Fondatore e unico autore de L'Antro. Appassionato di cinema horror, scrive per capire come funziona la paura e cosa racconta di noi.
+            <a href="../autori.html">Chi siamo</a>
+          </p>
+        </div>
+      </div>
+      </div>
+
+    </aside>
+  </div>
+
+  <!-- ---------- Precedente / successiva ---------- -->
+  <nav class="container postnav" aria-label="Recensioni vicine">
+    <a class="postnav__link postnav__link--prev" href="the-ugly-stepsister.html">
+      <img src="../img/the_ugly_stepsister_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>← Recensione precedente</small><strong>The Ugly Stepsister</strong></span>
+    </a>
+    <a class="postnav__link postnav__link--next" href="sinners.html">
+      <img src="../img/sinners_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>Recensione successiva →</small><strong>Sinners</strong></span>
+    </a>
+  </nav>
+
+  <!-- ---------- Correlate ---------- -->
+  <section class="section" aria-labelledby="related-title">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="related-title">Continua a leggere</h2>
+          <p class="section__sub">Tre recensioni dall'archivio, a partire da quelle dello stesso regista.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="../recensioni.html">
+          Tutte le recensioni
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <div class="grid" id="relatedGrid">
+
+        <article class="card">
+          <a class="card__media" href="the-boogeyman.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Creature</span>
+            <img src="../img/the_boogeyman_sfondo.webp" alt="The Boogeyman" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2024-10-27">27 ottobre 2024</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="the-boogeyman.html">The Boogeyman</a></h3>
+          <p class="card__meta"><span>regia di Rob Savage</span><span class="dot" aria-hidden="true"></span><span>2023</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+        <article class="card">
+          <a class="card__media" href="a-cure-for-wellness.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Gotico</span>
+            <img src="../img/a_cure_for_wellness_sfondo.webp" alt="A Cure for Wellness" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2021-04-28">28 aprile 2021</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="a-cure-for-wellness.html">A Cure for Wellness</a></h3>
+          <p class="card__meta"><span>regia di Gore Verbinski</span><span class="dot" aria-hidden="true"></span><span>2016</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+        <article class="card">
+          <a class="card__media" href="the-menu.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Satira sociale</span>
+            <img src="../img/the_menu_sfondo.webp" alt="The Menu" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2024-05-30">30 maggio 2024</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="the-menu.html">The Menu</a></h3>
+          <p class="card__meta"><span>regia di Mark Mylod</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</article>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+
+    <div class="site-footer__brand">
+      <a class="logo" href="../index.html" aria-label="L'Antro — home">
+        <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+        <span class="logo__text"><strong>L'</strong>Antro</span>
+      </a>
+      <p class="site-footer__about">
+        Recensioni di cinema scritte, senza fretta.
+        Un posto buio dove si parla di film per esteso.
+      </p>
+    </div>
+
+    <nav aria-labelledby="f-nav-1">
+      <h2 class="site-footer__title" id="f-nav-1">Esplora</h2>
+      <ul class="site-footer__list">
+        <li><a href="../index.html#home">Home</a></li>
+        <li><a href="../recensioni.html">Recensioni</a></li>
+        <li><a href="../archivio.html">Archivio</a></li>
+        <li><a href="../registi.html">Registi</a></li>
+        <li><a href="../gallery.html">Gallery</a></li>
+        <li><a href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <nav aria-labelledby="f-nav-2">
+      <h2 class="site-footer__title" id="f-nav-2">Ultime recensioni</h2>
+      <ul class="site-footer__list site-footer__list--latest" id="footerLatest">
+        <li><a href="../movies/resident-evil.html">Resident Evil <span>2026</span></a></li>
+        <li><a href="../movies/backrooms.html">Backrooms <span>2026</span></a></li>
+        <li><a href="../movies/hokum.html">Hokum <span>2026</span></a></li>
+        <li><a href="../movies/send-help.html">Send Help <span>2026</span></a></li>
+      </ul>
+    </nav>
+
+    <div>
+      <h2 class="site-footer__title">Resta aggiornato</h2>
+      <p class="site-footer__about">Una nuova recensione al mese, nell'ultima settimana del mese.</p>
+      <a class="btn btn--ghost btn--sm" href="../feed.xml">
+        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="2.2" fill="currentColor"/><path d="M3 10.5a10.5 10.5 0 0 1 10.5 10.5M3 3.5A17.5 17.5 0 0 1 20.5 21" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        Feed RSS
+      </a>
+    </div>
+
+  </div>
+  <div class="container site-footer__bottom">
+    <p>© <span id="year">2026</span> L'Antro. Testi di Paolo M., tutti i diritti riservati.</p>
+    <p class="site-footer__legal">Locandine e fotogrammi appartengono ai rispettivi aventi diritto e sono riprodotti a scopo di critica e discussione.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Torna in cima" hidden>
+  <svg width="20" height="20" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Together",
+  "description": "Recensione di Together (2025) di Michael Shanks: Una coppia in crisi si trasferisce in campagna e, dopo una notte in una grotta, scopre che i corpi tendono a fondersi. Michael Shanks esordisce con un body…",
+  "inLanguage": "it-IT",
+  "datePublished": "2025-10-27",
+  "dateModified": "2025-10-27",
+  "image": "https://www.lantro.example/img/together_sfondo.webp",
+  "author": {
+    "@type": "Person",
+    "name": "Paolo M."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "L'Antro"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.lantro.example/movies/together.html"
+  },
+  "isPartOf": {
+    "@type": "Blog",
+    "@id": "https://www.lantro.example/#blog"
+  },
+  "about": {
+    "@type": "Movie",
+    "name": "Together",
+    "dateCreated": "2025",
+    "duration": "PT102M",
+    "genre": [
+      "Horror",
+      "Commedia"
+    ],
+    "director": {
+      "@type": "Person",
+      "name": "Michael Shanks"
+    },
+    "actor": [
+      {
+        "@type": "Person",
+        "name": "Dave Franco"
+      },
+      {
+        "@type": "Person",
+        "name": "Alison Brie"
+      },
+      {
+        "@type": "Person",
+        "name": "Damon Herriman"
+      },
+      {
+        "@type": "Person",
+        "name": "Mia Morrissey"
+      }
+    ]
+  }
+}
+</script>
+
+<script src="../assets/js/catalog.js" defer></script>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

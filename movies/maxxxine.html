@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+
+<title>MaXXXine — L&#x27;Antro</title>
+<meta name="description" content="Recensione di MaXXXine (2024) di Ti West: Los Angeles, 1985. Sopravvissuta a X, Maxine ottiene il ruolo della vita mentre un killer colpisce chi le sta intorno. Ti West chiude la trilogia con una…">
+<link rel="canonical" href="https://www.lantro.example/movies/maxxxine.html">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="L'Antro">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="MaXXXine — L&#x27;Antro">
+<meta property="og:description" content="Recensione di MaXXXine (2024) di Ti West: Los Angeles, 1985. Sopravvissuta a X, Maxine ottiene il ruolo della vita mentre un killer colpisce chi le sta intorno. Ti West chiude la trilogia con una…">
+<meta property="og:image" content="https://www.lantro.example/img/maxxxine_sfondo.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="32x32" href="../img/logo/logo-32.png">
+<link rel="apple-touch-icon" href="../img/logo/logo-180.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="L&#x27;Antro — Recensioni" href="../feed.xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap">
+
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Salta al contenuto</a>
+
+<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-camera" viewBox="0 0 32 24">
+    <rect x="0" y="2" width="21" height="20" rx="3" fill="currentColor"/>
+    <path d="M23 10l9-6v16l-9-6z" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-close" viewBox="0 0 24 24">
+    <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24">
+    <path d="M4 20l1-4.5L15.5 5A2.1 2.1 0 0 1 18.5 8L8 18.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24">
+    <path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24">
+    <path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24">
+    <path d="M9 4H4v5M15 4h5v5M15 20h5v-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header is-solid" id="header">
+  <div class="container site-header__inner">
+
+    <a class="logo" href="../index.html" aria-label="L'Antro — home">
+      <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+      <span class="logo__text"><strong>L'</strong>Antro</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigazione principale">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="../index.html#home">Home</a></li>
+        <li><a class="nav__link is-active" href="../recensioni.html" aria-current="page">Recensioni</a></li>
+        <li><a class="nav__link" href="../archivio.html">Archivio</a></li>
+        <li><a class="nav__link" href="../registi.html">Registi</a></li>
+        <li><a class="nav__link" href="../gallery.html">Gallery</a></li>
+        <li><a class="nav__link" href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <button class="icon-btn" id="searchToggle" type="button"
+              aria-label="Apri la ricerca" aria-expanded="false" aria-controls="searchPanel">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"></use></svg>
+      </button>
+      <button class="burger" id="burger" type="button"
+              aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Pannello di ricerca -->
+  <div class="search-panel" id="searchPanel" hidden>
+    <div class="container search-panel__inner">
+      <form class="search-form" role="search" id="searchForm" method="get" action="../recensioni.html">
+        <svg class="search-form__icon" width="20" height="20" aria-hidden="true"><use href="#i-search"></use></svg>
+        <label class="visually-hidden" for="searchInput">Cerca una recensione</label>
+        <input class="search-form__input" id="searchInput" name="q" type="search"
+               placeholder="Cerca un film, un regista, un genere…" autocomplete="off">
+        <button class="icon-btn search-form__close" id="searchClose" type="button" aria-label="Chiudi la ricerca">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </form>
+      <p class="search-panel__hint" id="searchStatus" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</header>
+
+<div class="read-progress" id="readProgress" aria-hidden="true"><span></span></div>
+
+<main id="main">
+<article class="article">
+
+  <!-- ---------- Testata ---------- -->
+  <header class="article__head">
+    <div class="container article__head-inner">
+      <nav class="crumbs" aria-label="Percorso">
+        <a href="../index.html">Home</a> <span aria-hidden="true">/</span>
+        <a href="../recensioni.html">Recensioni</a> <span aria-hidden="true">/</span>
+        <span aria-current="page">MaXXXine</span>
+      </nav>
+
+      <p class="badge badge--static">Slasher</p>
+
+      <h1 class="article__title">MaXXXine</h1>
+
+      <p class="article__standfirst">
+        Los Angeles, 1985. Sopravvissuta a X, Maxine ottiene il ruolo della vita mentre un killer colpisce chi le sta intorno. Ti West chiude la trilogia con una ricostruzione d&#x27;epoca sontuosa e un intreccio gracile: il capitolo più debole, retto da Mia Goth.
+      </p>
+
+      <p class="article__meta">
+        <span class="meta-item">
+          <svg class="ico-red" width="18" height="18" aria-hidden="true"><use href="#i-pen"></use></svg>
+          di <strong>Paolo M.</strong>
+        </span>
+        <span class="dot" aria-hidden="true"></span>
+        <time datetime="2025-04-27">27 aprile 2025</time>
+        <span class="dot" aria-hidden="true"></span>
+        <span class="meta-item">6 min di lettura</span>
+      </p>
+      <div class="share" role="group" aria-label="Condividi la recensione">
+        <span class="share__label">Condividi</span>
+        <a class="share__btn" data-share="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="share__btn" data-share="x" href="#" target="_blank" rel="noopener">X</a>
+        <a class="share__btn" data-share="facebook" href="#" target="_blank" rel="noopener">Facebook</a>
+        <button class="share__btn" data-share="copy" type="button">Copia link</button>
+      </div>
+    </div>
+  </header>
+
+  <figure class="article__hero" style="background-image:url('../img/maxxxine_sfondo.webp')">
+    <img src="../img/maxxxine_sfondo.webp"
+         alt="MaXXXine (Ti West, 2024)" width="1280" height="720" fetchpriority="high" decoding="async">
+  </figure>
+
+  <!-- ---------- Corpo ---------- -->
+  <div class="container article__layout">
+
+    <div class="article__body">
+
+      <p>
+        «Finché nel mio mestiere non sei conosciuta come un mostro, non sei una star»: la frase è di Bette Davis e Ti West la mette in apertura di MaXXXine, come un&#x27;epigrafe incisa sul portone. È una dichiarazione d&#x27;intenti, e insieme la chiave di lettura dell&#x27;intera trilogia cominciata nel 2022. In X - A Sexy Horror Story c&#x27;era una ragazza che voleva diventare famosa e una vecchia che quella fame l&#x27;aveva provata e tradita; in Pearl la vecchia tornava giovane e scopriva che il sogno, se negato, si trasforma in forcone. Con MaXXXine il cerchio si chiude a Hollywood, nel cuore stesso della fabbrica dei sogni, e la domanda diventa esplicita: quanto mostro bisogna essere per arrivare in cima?
+      </p>
+
+      <p>
+        A mio parere è la domanda giusta, ed è anche il motivo per cui il film convince più come capitolo conclusivo che come opera a sé stante. Ti West, che come sempre scrive, dirige, produce e monta, costruisce una pellicola sontuosa nella superficie e più gracile nell&#x27;ossatura, un film in cui l&#x27;ambientazione conta più dell&#x27;intreccio. Provo a spiegarmi.
+      </p>
+
+      <p>
+        Siamo nel 1985, sei anni dopo il massacro nella fattoria texana. Maxine Minx (Mia Goth) è sopravvissuta, ha cambiato città e lavora nel porno, ma non ha perso di vista l&#x27;obiettivo. Si presenta a un provino per The Puritan II, il seguito di un horror di successo diretto da una regista britannica, Elizabeth Bender (Elizabeth Debicki), che la sceglie contro il parere dei produttori. Intanto Los Angeles vive nel terrore del Night Stalker, il serial killer che entra nelle case di notte, e qualcuno vestito di pelle nera comincia a uccidere le persone vicine a Maxine. Sulle sue tracce c&#x27;è anche un investigatore privato da quattro soldi, John Labat (Kevin Bacon), che sa del Texas e minaccia di parlare.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/maxxxine_01.webp"
+             alt="Una giovane bionda in denim e occhiali scuri attraversa il parcheggio davanti a un teatro…" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>La fila del provino sotto il cartello X Factor trasforma Hollywood in una catena di montaggio di aspiranti attrici.</figcaption>
+      </figure>
+
+      <p>
+        L&#x27;aspetto più riuscito di MaXXXine, va da sé, è la ricostruzione d&#x27;epoca. Ti West non si limita a vestire gli attori con le spalline e i capelli cotonati: lavora sulla grana dell&#x27;immagine, sui neon di Hollywood Boulevard, sui videonoleggi pieni di cassette horror, sulle sale porno e sui marciapiedi bagnati. La fotografia di Eliot Rockett, che aveva già firmato i due capitoli precedenti, alterna il sole bianco degli studi cinematografici alle notti sature di rosso e di verde, e la musica di Tyler Bates gioca con i sintetizzatori del decennio. Se X citava Non aprite quella porta e Pearl il Technicolor, qui i modelli sono il thriller urbano e il giallo all&#x27;italiana, con il killer dai guanti neri che fotografa e filma le proprie vittime. È un omaggio dichiarato, e West lo maneggia con l&#x27;affetto del cinefilo.
+      </p>
+
+      <figure class="article__figure article__figure--wide">
+        <img src="../img/maxxxine_02.webp"
+             alt="In una sala affollata, sotto luci calde, una ragazza dai riccioli biondi e con una fascia…" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>Riccioli cotonati, trucco rosso e corpi in rete: gli anni Ottanta ricostruiti da Ti West come un carnevale permanente.</figcaption>
+      </figure>
+
+      <p>
+        Il problema è che l&#x27;omaggio, a un certo punto, prende il posto del racconto. Prendiamo la linea gialla, quella dell&#x27;assassino misterioso. Gli omicidi delle amiche di Maxine, le attrici Amber (Chloe Farnworth) e Tabby (Halsey), e poi quello di Leon (Moses Sumney), il commesso del videonoleggio sotto casa, sono messi in scena con una certa crudeltà, ma restano quasi sempre fuori dal campo d&#x27;azione della protagonista: lei li scopre dopo, li subisce, non li vive. La coppia di detective interpretata da Michelle Monaghan e Bobby Cannavale entra ed esce dalla storia senza lasciare il segno, come due caratteristi chiamati a ricordarci che esiste anche un&#x27;indagine. Per certi versi è una scelta coerente: a Maxine interessa il film, non l&#x27;inchiesta. Ma noi spettatori finiamo per seguire un thriller in cui la suspense è affidata più ai luoghi che alle persone.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/maxxxine_03.webp"
+             alt="Una ragazza in giacca verde e pantaloni di pelle osserva, immobile sul marciapiede bagnato…" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>Il nastro della scena del crimine sulla vetrina porno: gli omicidi arrivano sempre a cose fatte, dietro un vetro.</figcaption>
+      </figure>
+
+      <p>
+        Molto meglio funzionano le sequenze in cui Maxine prende in mano la situazione. C&#x27;è un vicolo notturno in cui un uomo travestito da Buster Keaton la segue con intenzioni poco nobili, e lei rovescia i ruoli con una ferocia che strappa più di un sorriso. E c&#x27;è l&#x27;inseguimento con Labat negli studi Universal, che termina dentro la casa di Psyco: Maxine si rifugia tra le pareti finte della dimora di Norman Bates, la scenografia più celebre della storia dell&#x27;horror, e lì dentro capiamo che per lei il cinema è letteralmente un riparo. Kevin Bacon si diverte un mondo a fare il viscido, e il film si diverte con lui. Sono i momenti in cui West si ricorda che il suo personaggio è una sopravvissuta, non una vittima, e che la determinazione di Maxine è un motore narrativo più potente di qualunque assassino mascherato.
+      </p>
+
+      <p>
+        Un discorso a parte merita Elizabeth Debicki. La sua Elizabeth Bender è il personaggio più interessante del film, perché incarna l&#x27;altra faccia di Hollywood: una regista che vuole portare un horror di serie B a un livello più alto, che disprezza i manifestanti religiosi accampati davanti agli studi, e che a Maxine chiede soltanto una cosa, cioè di togliere di mezzo qualunque ostacolo si frapponga tra lei e il lavoro. Maxine le risponde che intende farlo. In quello scambio c&#x27;è tutto il senso della trilogia: il successo come patto, la carriera come qualcosa che si ottiene schiacciando. Peccato che la sceneggiatura non dia a questo rapporto lo spazio che meriterebbe.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/maxxxine_04.webp"
+             alt="In un laboratorio di effetti speciali, una ragazza dai lunghi capelli castani e guanti neri…" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>Il calco di gesso sulla testa di un&#x27;attrice ricorda che a Hollywood anche il corpo è materiale di scena.</figcaption>
+      </figure>
+
+      <details class="spoiler">
+        <summary class="spoiler__summary">
+          <span class="spoiler__icon" aria-hidden="true">!</span>
+          <span class="spoiler__text">
+            <strong>La seconda parte contiene spoiler</strong>
+            <small>Da qui in avanti si rivela il finale. Tocca per continuare a leggere.</small>
+          </span>
+        </summary>
+        <div class="spoiler__body">
+
+      <p>
+        L&#x27;assassino è il padre di Maxine, Ernest Miller (Simon Prast), il predicatore televisivo che in X compariva sullo schermo del televisore e che dal pulpito tuonava contro il peccato. È stato lui, con il suo gruppo di fedeli, a uccidere le amiche della figlia e a filmare gli omicidi per un documentario che dovrebbe smascherare la corruzione di Hollywood; è stato lui ad assoldare Labat per rintracciarla. Maxine, dopo aver eliminato l&#x27;investigatore schiacciandolo con la sua auto in uno sfasciacarrozze, con l&#x27;aiuto del suo agente (Giancarlo Esposito), segue l&#x27;indirizzo che Labat le aveva dato. Sulle colline trova il corpo smembrato di Molly Bennett (Lily Collins), la protagonista del primo Puritan, e poco dopo finisce legata a un albero, pronta per l&#x27;esorcismo che il padre intende celebrare davanti alla cinepresa. L&#x27;irruzione dei detective scatena una sparatoria, i seguaci muoiono, e lo scontro finale si sposta sotto la scritta di Hollywood. Lì Maxine si concede una fantasia di gloria, i talk show e i red carpet, poi torna alla realtà e spara al padre in faccia. Un mese dopo è sul set di The Puritan II, e alla regista che le chiede cosa vorrà fare dopo risponde che non vuole che finisca mai.
+      </p>
+
+      <p>
+        La rivelazione ha una sua logica: il mantra di Maxine, «Non accetterò una vita che non merito», scopriamo che glielo aveva insegnato proprio il padre, quando da bambina ballava per lui. Ti West chiude così il ragionamento cominciato in X: l&#x27;ambizione e il fanatismo religioso sono figli della stessa radice, e la ragazza che vuole essere una stella è la figlia del predicatore che vuole salvare le anime. Detto questo, la messa in scena del finale è sbrigativa, quasi distratta: la setta è una macchietta, la sparatoria ha poco respiro, e il cattivo arriva troppo tardi per diventare davvero un antagonista. A conti fatti l&#x27;identità dell&#x27;assassino è l&#x27;elemento meno sorprendente e meno sfruttato del film.
+      </p>
+
+      <figure class="article__figure article__figure--wide">
+        <img src="../img/maxxxine_05.webp"
+             alt="Maxine (Mia Goth), il viso lentigginoso bagnato di luce rossa, punta una pistola fuori…" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>Maxine Minx (Mia Goth) punta la pistola nella luce rossa, con la calma di una sopravvissuta, non di una vittima.</figcaption>
+      </figure>
+
+      <p>
+        Torniamo a bomba, cioè alla frase di Bette Davis. A mio parere MaXXXine è il capitolo più debole della trilogia, ma non è un film sbagliato: è un film che preferisce l&#x27;atmosfera all&#x27;intreccio, il catalogo delle citazioni al disegno generale, e che regge soprattutto grazie a Mia Goth, capace di rendere Maxine insieme fragile e spietata, simpatica e inquietante. Ti West ha detto che i tre film sono stati pensati per completarsi a vicenda, e visti in fila hanno una coerenza che il singolo capitolo, da solo, fatica a dimostrare. Nell&#x27;inquadratura conclusiva, del resto, la Hollywood dei sogni e quella degli incubi coincidono. Maxine ha finalmente la vita che pensa di meritare, e per ottenerla è diventata un piccolo mostro: esattamente come diceva l&#x27;epigrafe.
+      </p>
+        </div>
+      </details>
+
+      <p class="article__signature">— P. M.</p>
+    </div>
+
+    <!-- ---------- Colonna laterale ---------- -->
+    <aside class="article__aside">
+
+      <figure class="aside-poster">
+        <img src="../img/maxxxine_poster.webp" alt="Locandina di MaXXXine" width="780" height="1170" decoding="async">
+        <figcaption>Locandina ufficiale</figcaption>
+      </figure>
+
+      <div class="article__aside-sticky">
+      <div class="filmcard">
+        <h2 class="filmcard__title">La scheda</h2>
+        <dl class="filmcard__list">
+          <dt>Titolo</dt><dd>MaXXXine</dd>
+          <dt>Regia</dt><dd>Ti West</dd>
+          <dt>Sceneggiatura</dt><dd>Ti West</dd>
+          <dt>Anno</dt><dd>2024</dd>
+          <dt>Durata</dt><dd><time datetime="PT104M">104 min</time></dd>
+          <dt>Genere</dt><dd>Horror, Thriller</dd>
+          <dt>Paese</dt><dd>Stati Uniti</dd>
+          <dt>Cast</dt><dd>Mia Goth, Elizabeth Debicki, Kevin Bacon, Moses Sumney, Michelle Monaghan, Bobby Cannavale, Halsey, Lily Collins</dd>
+          <dt>Musiche</dt><dd>Tyler Bates</dd>
+          <dt>Fotografia</dt><dd>Eliot Rockett</dd>
+          <dt>Uscita</dt><dd><time datetime="2024-07-05">5 luglio 2024</time> (USA)</dd>
+        </dl>
+      </div>
+
+      <div class="authorcard">
+        <img class="authorcard__avatar" src="../img/autori/paolo-m.webp" alt="" width="58" height="58" loading="lazy" decoding="async">
+        <div>
+          <p class="authorcard__name">Paolo M.</p>
+          <p class="authorcard__bio">
+            Fondatore e unico autore de L'Antro. Appassionato di cinema horror, scrive per capire come funziona la paura e cosa racconta di noi.
+            <a href="../autori.html">Chi siamo</a>
+          </p>
+        </div>
+      </div>
+      </div>
+
+    </aside>
+  </div>
+
+  <!-- ---------- Precedente / successiva ---------- -->
+  <nav class="container postnav" aria-label="Recensioni vicine">
+    <a class="postnav__link postnav__link--prev" href="the-substance.html">
+      <img src="../img/the_substance_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>← Recensione precedente</small><strong>The Substance</strong></span>
+    </a>
+    <a class="postnav__link postnav__link--next" href="longlegs.html">
+      <img src="../img/longlegs_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>Recensione successiva →</small><strong>Longlegs</strong></span>
+    </a>
+  </nav>
+
+  <!-- ---------- Correlate ---------- -->
+  <section class="section" aria-labelledby="related-title">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="related-title">Continua a leggere</h2>
+          <p class="section__sub">Tre recensioni dall'archivio, a partire da quelle dello stesso regista.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="../recensioni.html">
+          Tutte le recensioni
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <div class="grid" id="relatedGrid">
+
+        <article class="card">
+          <a class="card__media" href="x.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Slasher</span>
+            <img src="../img/x_sfondo.webp" alt="X" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2023-11-27">27 novembre 2023</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="x.html">X</a></h3>
+          <p class="card__meta"><span>regia di Ti West</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+        <article class="card">
+          <a class="card__media" href="pearl.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Slasher</span>
+            <img src="../img/pearl_sfondo.webp" alt="Pearl" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2024-04-27">27 aprile 2024</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="pearl.html">Pearl</a></h3>
+          <p class="card__meta"><span>regia di Ti West</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+        <article class="card">
+          <a class="card__media" href="it-follows.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Soprannaturale</span>
+            <img src="../img/it_follows_sfondo.webp" alt="It Follows" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2020-07-25">25 luglio 2020</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="it-follows.html">It Follows</a></h3>
+          <p class="card__meta"><span>regia di David Robert Mitchell</span><span class="dot" aria-hidden="true"></span><span>2014</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</article>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+
+    <div class="site-footer__brand">
+      <a class="logo" href="../index.html" aria-label="L'Antro — home">
+        <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+        <span class="logo__text"><strong>L'</strong>Antro</span>
+      </a>
+      <p class="site-footer__about">
+        Recensioni di cinema scritte, senza fretta.
+        Un posto buio dove si parla di film per esteso.
+      </p>
+    </div>
+
+    <nav aria-labelledby="f-nav-1">
+      <h2 class="site-footer__title" id="f-nav-1">Esplora</h2>
+      <ul class="site-footer__list">
+        <li><a href="../index.html#home">Home</a></li>
+        <li><a href="../recensioni.html">Recensioni</a></li>
+        <li><a href="../archivio.html">Archivio</a></li>
+        <li><a href="../registi.html">Registi</a></li>
+        <li><a href="../gallery.html">Gallery</a></li>
+        <li><a href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <nav aria-labelledby="f-nav-2">
+      <h2 class="site-footer__title" id="f-nav-2">Ultime recensioni</h2>
+      <ul class="site-footer__list site-footer__list--latest" id="footerLatest">
+        <li><a href="../movies/resident-evil.html">Resident Evil <span>2026</span></a></li>
+        <li><a href="../movies/backrooms.html">Backrooms <span>2026</span></a></li>
+        <li><a href="../movies/hokum.html">Hokum <span>2026</span></a></li>
+        <li><a href="../movies/send-help.html">Send Help <span>2026</span></a></li>
+      </ul>
+    </nav>
+
+    <div>
+      <h2 class="site-footer__title">Resta aggiornato</h2>
+      <p class="site-footer__about">Una nuova recensione al mese, nell'ultima settimana del mese.</p>
+      <a class="btn btn--ghost btn--sm" href="../feed.xml">
+        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="2.2" fill="currentColor"/><path d="M3 10.5a10.5 10.5 0 0 1 10.5 10.5M3 3.5A17.5 17.5 0 0 1 20.5 21" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        Feed RSS
+      </a>
+    </div>
+
+  </div>
+  <div class="container site-footer__bottom">
+    <p>© <span id="year">2026</span> L'Antro. Testi di Paolo M., tutti i diritti riservati.</p>
+    <p class="site-footer__legal">Locandine e fotogrammi appartengono ai rispettivi aventi diritto e sono riprodotti a scopo di critica e discussione.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Torna in cima" hidden>
+  <svg width="20" height="20" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "MaXXXine",
+  "description": "Recensione di MaXXXine (2024) di Ti West: Los Angeles, 1985. Sopravvissuta a X, Maxine ottiene il ruolo della vita mentre un killer colpisce chi le sta intorno. Ti West chiude la trilogia con una…",
+  "inLanguage": "it-IT",
+  "datePublished": "2025-04-27",
+  "dateModified": "2025-04-27",
+  "image": "https://www.lantro.example/img/maxxxine_sfondo.webp",
+  "author": {
+    "@type": "Person",
+    "name": "Paolo M."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "L'Antro"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.lantro.example/movies/maxxxine.html"
+  },
+  "isPartOf": {
+    "@type": "Blog",
+    "@id": "https://www.lantro.example/#blog"
+  },
+  "about": {
+    "@type": "Movie",
+    "name": "MaXXXine",
+    "dateCreated": "2024",
+    "duration": "PT104M",
+    "genre": [
+      "Horror",
+      "Thriller"
+    ],
+    "director": {
+      "@type": "Person",
+      "name": "Ti West"
+    },
+    "actor": [
+      {
+        "@type": "Person",
+        "name": "Mia Goth"
+      },
+      {
+        "@type": "Person",
+        "name": "Elizabeth Debicki"
+      },
+      {
+        "@type": "Person",
+        "name": "Kevin Bacon"
+      },
+      {
+        "@type": "Person",
+        "name": "Moses Sumney"
+      }
+    ]
+  }
+}
+</script>
+
+<script src="../assets/js/catalog.js" defer></script>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

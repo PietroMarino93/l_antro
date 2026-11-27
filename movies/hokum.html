@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+
+<title>Hokum — L&#x27;Antro</title>
+<meta name="description" content="Recensione di Hokum (2026) di Damian McCarthy: Uno scrittore scettico porta le ceneri dei genitori in un vecchio albergo irlandese, dove la suite nuziale è chiusa da anni: ci abiterebbe una strega. Damian…">
+<link rel="canonical" href="https://www.lantro.example/movies/hokum.html">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="L'Antro">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Hokum — L&#x27;Antro">
+<meta property="og:description" content="Recensione di Hokum (2026) di Damian McCarthy: Uno scrittore scettico porta le ceneri dei genitori in un vecchio albergo irlandese, dove la suite nuziale è chiusa da anni: ci abiterebbe una strega. Damian…">
+<meta property="og:image" content="https://www.lantro.example/img/hokum_sfondo.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="32x32" href="../img/logo/logo-32.png">
+<link rel="apple-touch-icon" href="../img/logo/logo-180.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="L&#x27;Antro — Recensioni" href="../feed.xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap">
+
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Salta al contenuto</a>
+
+<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-camera" viewBox="0 0 32 24">
+    <rect x="0" y="2" width="21" height="20" rx="3" fill="currentColor"/>
+    <path d="M23 10l9-6v16l-9-6z" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-close" viewBox="0 0 24 24">
+    <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24">
+    <path d="M4 20l1-4.5L15.5 5A2.1 2.1 0 0 1 18.5 8L8 18.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24">
+    <path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24">
+    <path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24">
+    <path d="M9 4H4v5M15 4h5v5M15 20h5v-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header is-solid" id="header">
+  <div class="container site-header__inner">
+
+    <a class="logo" href="../index.html" aria-label="L'Antro — home">
+      <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+      <span class="logo__text"><strong>L'</strong>Antro</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigazione principale">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="../index.html#home">Home</a></li>
+        <li><a class="nav__link is-active" href="../recensioni.html" aria-current="page">Recensioni</a></li>
+        <li><a class="nav__link" href="../archivio.html">Archivio</a></li>
+        <li><a class="nav__link" href="../registi.html">Registi</a></li>
+        <li><a class="nav__link" href="../gallery.html">Gallery</a></li>
+        <li><a class="nav__link" href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <button class="icon-btn" id="searchToggle" type="button"
+              aria-label="Apri la ricerca" aria-expanded="false" aria-controls="searchPanel">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"></use></svg>
+      </button>
+      <button class="burger" id="burger" type="button"
+              aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Pannello di ricerca -->
+  <div class="search-panel" id="searchPanel" hidden>
+    <div class="container search-panel__inner">
+      <form class="search-form" role="search" id="searchForm" method="get" action="../recensioni.html">
+        <svg class="search-form__icon" width="20" height="20" aria-hidden="true"><use href="#i-search"></use></svg>
+        <label class="visually-hidden" for="searchInput">Cerca una recensione</label>
+        <input class="search-form__input" id="searchInput" name="q" type="search"
+               placeholder="Cerca un film, un regista, un genere…" autocomplete="off">
+        <button class="icon-btn search-form__close" id="searchClose" type="button" aria-label="Chiudi la ricerca">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </form>
+      <p class="search-panel__hint" id="searchStatus" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</header>
+
+<div class="read-progress" id="readProgress" aria-hidden="true"><span></span></div>
+
+<main id="main">
+<article class="article">
+
+  <!-- ---------- Testata ---------- -->
+  <header class="article__head">
+    <div class="container article__head-inner">
+      <nav class="crumbs" aria-label="Percorso">
+        <a href="../index.html">Home</a> <span aria-hidden="true">/</span>
+        <a href="../recensioni.html">Recensioni</a> <span aria-hidden="true">/</span>
+        <span aria-current="page">Hokum</span>
+      </nav>
+
+      <p class="badge badge--static">Soprannaturale</p>
+
+      <h1 class="article__title">Hokum</h1>
+
+      <p class="article__standfirst">
+        Uno scrittore scettico porta le ceneri dei genitori in un vecchio albergo irlandese, dove la suite nuziale è chiusa da anni: ci abiterebbe una strega. Damian McCarthy firma il suo film più maturo e insieme più squilibrato, con un ottimo Adam Scott.
+      </p>
+
+      <p class="article__meta">
+        <span class="meta-item">
+          <svg class="ico-red" width="18" height="18" aria-hidden="true"><use href="#i-pen"></use></svg>
+          di <strong>Paolo M.</strong>
+        </span>
+        <span class="dot" aria-hidden="true"></span>
+        <time datetime="2026-09-28">28 settembre 2026</time>
+        <span class="dot" aria-hidden="true"></span>
+        <span class="meta-item">6 min di lettura</span>
+      </p>
+      <div class="share" role="group" aria-label="Condividi la recensione">
+        <span class="share__label">Condividi</span>
+        <a class="share__btn" data-share="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="share__btn" data-share="x" href="#" target="_blank" rel="noopener">X</a>
+        <a class="share__btn" data-share="facebook" href="#" target="_blank" rel="noopener">Facebook</a>
+        <button class="share__btn" data-share="copy" type="button">Copia link</button>
+      </div>
+    </div>
+  </header>
+
+  <figure class="article__hero" style="background-image:url('../img/hokum_sfondo.webp')">
+    <img src="../img/hokum_sfondo.webp"
+         alt="Hokum (Damian McCarthy, 2026)" width="1000" height="563" fetchpriority="high" decoding="async">
+  </figure>
+
+  <!-- ---------- Corpo ---------- -->
+  <div class="container article__layout">
+
+    <div class="article__body">
+
+      <p>
+        In inglese &quot;hokum&quot; vuol dire fesseria, frottola, roba da creduloni. È la parola che Ohm Bauman, scrittore americano di successo, userebbe per liquidare qualunque storia di fantasmi, streghe o maledizioni; ed è il titolo che Damian McCarthy ha scelto per il suo terzo film, come a mettere le mani avanti con un sorriso storto. Chi ha visto Oddity, il film precedente del regista irlandese, ricorderà come andava a finire: con un uomo razionale che suonava un campanello maledetto per dimostrare che erano tutte sciocchezze, e con un fantasma alle sue spalle. Hokum riparte, idealmente, da lì. Ma questa volta l&#x27;uomo che non crede a niente è il protagonista, e il film gli dà la possibilità di cambiare idea prima che sia troppo tardi.
+      </p>
+
+      <p>
+        Ohm (Adam Scott) è bloccato sull&#x27;ultimo capitolo di una trilogia fortunata, la saga del Conquistador, e attraversa l&#x27;oceano per spargere le ceneri dei genitori nel luogo in cui avevano trascorso la luna di miele: un vecchio albergo nella campagna di Cork, ai margini di un bosco. È scorbutico, sprezzante, beve troppo. Tratta il personale come servitù e liquida con fastidio le ambizioni letterarie del giovane fattorino, Alby (Will O&#x27;Connell). L&#x27;unica a fare breccia è Fiona (Florence Ordesh), la barista, che riconosce il punto esatto in cui sua madre aveva scattato una vecchia fotografia. È lei a raccontargli, a metà tra lo scherzo e il pettegolezzo, che la suite nuziale dell&#x27;ultimo piano è chiusa a chiave da anni, perché ci abita una strega.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/hokum_01.webp"
+             alt="Ohm (Adam Scott), in impermeabile e occhiali, cammina da solo tra gli alberi del bosco che…" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>Ohm (Adam Scott), scrittore scorbutico e scettico, attraversa il bosco che circonda il vecchio albergo nella campagna di Cork.</figcaption>
+      </figure>
+
+      <p>
+        La strega ha un nome preciso, la Cailleach, figura del folclore irlandese, e nella versione che il proprietario Cob (Brendan Conroy) racconta ai bambini nella hall è una vecchia che trascina i piccoli nell&#x27;oltretomba in catene. Siamo a ridosso di Halloween, di Samhain, la notte in cui il confine tra i vivi e i morti si assottiglia. E ai margini del bosco vive Jerry (David Wilmot), un uomo che abita in un furgone, beve latte corretto con funghi allucinogeni e sostiene di aver visto cose che gli altri non vedono. McCarthy dispone le sue pedine con la pazienza di sempre: un albergo semideserto, una manciata di stanze, una leggenda, un uomo che non vuole ascoltarla.
+      </p>
+
+      <p>
+        A mio parere il film è più ambizioso di Oddity, e lo si capisce da come lavora sul protagonista. In Oddity l&#x27;ingranaggio era quello della vendetta, e i personaggi erano funzioni ben oliate; qui il cuore del racconto è il lutto di Ohm, la sua incapacità di finire un libro e di fare i conti con un&#x27;infanzia che il film svela a poco a poco. È un rischio, perché l&#x27;horror dell&#x27;elaborazione del trauma è ormai un sottogenere affollato, e alcuni critici hanno trovato un po&#x27; artificioso questo discorso sull&#x27;artista che riversa il proprio dolore nelle sue creature. Ho l&#x27;impressione che il rischio sia in buona parte compensato da Adam Scott, che costruisce un personaggio respingente senza mai chiedere la simpatia dello spettatore e che, proprio per questo, la ottiene quando smette di difendersi.
+      </p>
+
+      <figure class="article__figure article__figure--wide">
+        <img src="../img/hokum_02.webp"
+             alt="Ohm, fradicio, i capelli incollati alla fronte e gli occhiali appannati, seduto davanti a…" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>Fradicio, gli occhiali appannati davanti a un tendaggio pallido: lo scrittore che non credeva a niente comincia a vacillare.</figcaption>
+      </figure>
+
+      <p>
+        Detto questo, il vero personaggio di Hokum è l&#x27;albergo. Colm Hogan, già direttore della fotografia di Oddity, lo riprende con inquadrature chiuse, spesso centrate, che lasciano il buio mangiarsi i bordi del quadro; la suite nuziale, quando finalmente vi si entra, resta opprimente anche sotto la luce elettrica, con i suoi tendaggi e il suo letto d&#x27;altri tempi. Il richiamo più evidente è a Shining, e più al romanzo di Stephen King che al film di Kubrick: anche qui c&#x27;è uno scrittore alcolizzato in un hotel fuori stagione, anche qui l&#x27;edificio sembra avere una memoria e una volontà proprie. E anche qui, come nella casa di Oddity, lo spazio è uno strumento di tortura: corridoi, scale di servizio, un montacarichi in cui un adulto entra soltanto rannicchiandosi.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/hokum_03.webp"
+             alt="Ohm rannicchiato in un angusto vano di legno, una lanterna in mano e lo sguardo verso l&#x27;alto" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>Rannicchiato in un vano di legno con una lanterna: McCarthy fa dello spazio stretto uno strumento di tortura.</figcaption>
+      </figure>
+
+      <p>
+        C&#x27;è poi la passione del regista per gli oggetti, che in Oddity riempiva gli scaffali del negozio di Darcy e qui si sposta sulle suppellettili dell&#x27;albergo: le statuine e i putti sorridenti, le figurine con cui Cob spaventa i bambini, i giocattoli d&#x27;altri tempi. Sono le immagini più riuscite del film, quelle che restano addosso, perché McCarthy sa che un oggetto immobile con un sorriso fisso fa più paura di qualunque creatura in movimento. Va da sé che il film non rinuncia ai salti sulla poltrona, e qui arriviamo alle crepe: alcuni sono magistrali, come l&#x27;apparizione di un volto mostruoso oltre il tendaggio del letto, altri sono telegrafati e ripetuti, come se McCarthy non si fidasse fino in fondo della tensione che sa costruire così bene.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/hokum_04.webp"
+             alt="Una figura con orecchie d&#x27;asino, parrucca nera e occhi tondi e sporgenti emerge da dietro…" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>Un volto mostruoso con orecchie d&#x27;asino sbuca oltre il tendaggio del letto: uno dei salti sulla poltrona più riusciti.</figcaption>
+      </figure>
+
+      <p>
+        Per certi versi, la colonna sonora di Joseph Bishara lavora nella stessa direzione: più che accompagnare, preme, insiste, riempie i silenzi di un&#x27;inquietudine sorda. È una scelta coerente con un film che preferisce l&#x27;attesa allo scatto, anche se in un paio di occasioni la musica sembra annunciare lo spavento con troppo anticipo, togliendogli una parte del suo effetto. Resta il fatto che, quando McCarthy rallenta e lascia la macchina da presa ferma su un corridoio vuoto o su un soprammobile, Hokum diventa davvero il film che vuole essere.
+      </p>
+
+      <figure class="article__figure article__figure--wide">
+        <img src="../img/hokum_05.webp"
+             alt="Il volto di una statuina metallica di bambino, occhi strabuzzati e un mezzo sorriso, nel…" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Occhi strabuzzati e sorriso fisso: per McCarthy un oggetto immobile fa più paura di qualunque creatura in movimento.</figcaption>
+      </figure>
+
+      <details class="spoiler">
+        <summary class="spoiler__summary">
+          <span class="spoiler__icon" aria-hidden="true">!</span>
+          <span class="spoiler__text">
+            <strong>La seconda parte contiene spoiler</strong>
+            <small>Da qui in avanti si rivela il finale. Tocca per continuare a leggere.</small>
+          </span>
+        </summary>
+        <div class="spoiler__body">
+
+      <p>
+        Una delle prime notti nell&#x27;albergo finisce male: Ohm tenta di togliersi la vita, ed è Fiona a salvarlo. Quando torna, settimane dopo, scopre che la ragazza è scomparsa dopo la festa di Halloween, e che i sospetti ricadono su Jerry. Jerry, però, sostiene di averne visto il fantasma, e indica la suite nuziale. Lì dentro Ohm viene travolto dalle visioni e dai ricordi: da bambino aveva ucciso per errore la madre con la pistola del padre. E nel montacarichi trova il corpo di Fiona. Il colpevole non è la strega, ma Mal (Peter Coonan), l&#x27;impiegato della reception e genero del proprietario: Fiona aspettava un figlio da lui, e Mal l&#x27;aveva drogata e rinchiusa per nascondere la gravidanza alla famiglia. Mal chiude Ohm nella suite, uccide Jerry con una balestra e appicca il fuoco all&#x27;albergo. Ma la Cailleach esiste davvero, e le catene sono per lui: la strega lo trascina nell&#x27;oltretomba. Ohm, incatenato a sua volta, fa pace con il fantasma della madre, si libera e scampa all&#x27;incendio grazie al giardiniere Fergal (Michael Patric). In ospedale Alby gli confessa di avergli corretto il whisky con la polvere di funghi di Jerry, per dispetto. Ohm accetta di leggere il manoscritto del ragazzo e scrive per la sua trilogia un finale più luminoso.
+      </p>
+
+      <p>
+        Dunque? A conti fatti, Hokum è il film più maturo di McCarthy e anche il più squilibrato. Maturo perché tiene insieme il racconto di fantasmi, il noir di provincia e il ritratto di un uomo che deve perdonarsi, senza che nessuno dei tre schiacci gli altri; squilibrato perché le rivelazioni terrene, il delitto di Mal e la confessione di Alby, rischiano di sottrarre spazio al soprannaturale, e la polvere di funghi offre allo spettatore scettico una scappatoia che il film poi smentisce con la strega e le sue catene. Tenere il piede in due scarpe, qui, è quasi una dichiarazione di poetica, ma non sempre il gioco riesce senza sbavature. Restano la regia, sicura e cattiva come in Oddity, e un Adam Scott in stato di grazia. Torniamo al titolo: hokum, fesserie. Ohm è arrivato in Irlanda convinto che le storie di streghe fossero roba da creduloni, e se ne va avendo capito che le storie, anche le più assurde, servono a sopportare il peso dei morti. Non è poco, per uno che di mestiere le storie le scrive.
+      </p>
+        </div>
+      </details>
+
+      <p class="article__signature">— P. M.</p>
+    </div>
+
+    <!-- ---------- Colonna laterale ---------- -->
+    <aside class="article__aside">
+
+      <figure class="aside-poster">
+        <img src="../img/hokum_poster.webp" alt="Locandina di Hokum" width="440" height="660" decoding="async">
+        <figcaption>Locandina ufficiale</figcaption>
+      </figure>
+
+      <div class="article__aside-sticky">
+      <div class="filmcard">
+        <h2 class="filmcard__title">La scheda</h2>
+        <dl class="filmcard__list">
+          <dt>Titolo</dt><dd>Hokum</dd>
+          <dt>Regia</dt><dd>Damian McCarthy</dd>
+          <dt>Sceneggiatura</dt><dd>Damian McCarthy</dd>
+          <dt>Anno</dt><dd>2026</dd>
+          <dt>Durata</dt><dd><time datetime="PT107M">107 min</time></dd>
+          <dt>Genere</dt><dd>Horror, Thriller</dd>
+          <dt>Paese</dt><dd>Irlanda, Emirati Arabi Uniti</dd>
+          <dt>Cast</dt><dd>Adam Scott, Peter Coonan, David Wilmot, Florence Ordesh, Will O&#x27;Connell, Michael Patric, Brendan Conroy, Austin Amelio</dd>
+          <dt>Musiche</dt><dd>Joseph Bishara</dd>
+          <dt>Fotografia</dt><dd>Colm Hogan</dd>
+          <dt>Uscita</dt><dd><time datetime="2026-05-01">1 maggio 2026</time> (USA)</dd>
+        </dl>
+      </div>
+
+      <div class="authorcard">
+        <img class="authorcard__avatar" src="../img/autori/paolo-m.webp" alt="" width="58" height="58" loading="lazy" decoding="async">
+        <div>
+          <p class="authorcard__name">Paolo M.</p>
+          <p class="authorcard__bio">
+            Fondatore e unico autore de L'Antro. Appassionato di cinema horror, scrive per capire come funziona la paura e cosa racconta di noi.
+            <a href="../autori.html">Chi siamo</a>
+          </p>
+        </div>
+      </div>
+      </div>
+
+    </aside>
+  </div>
+
+  <!-- ---------- Precedente / successiva ---------- -->
+  <nav class="container postnav" aria-label="Recensioni vicine">
+    <a class="postnav__link postnav__link--prev" href="send-help.html">
+      <img src="../img/send_help_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>← Recensione precedente</small><strong>Send Help</strong></span>
+    </a>
+    <a class="postnav__link postnav__link--next" href="backrooms.html">
+      <img src="../img/backrooms_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>Recensione successiva →</small><strong>Backrooms</strong></span>
+    </a>
+  </nav>
+
+  <!-- ---------- Correlate ---------- -->
+  <section class="section" aria-labelledby="related-title">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="related-title">Continua a leggere</h2>
+          <p class="section__sub">Tre recensioni dall'archivio, a partire da quelle dello stesso regista.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="../recensioni.html">
+          Tutte le recensioni
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <div class="grid" id="relatedGrid">
+
+        <article class="card">
+          <a class="card__media" href="oddity.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Soprannaturale</span>
+            <img src="../img/oddity_sfondo.webp" alt="Oddity" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2025-02-24">24 febbraio 2025</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="oddity.html">Oddity</a></h3>
+          <p class="card__meta"><span>regia di Damian McCarthy</span><span class="dot" aria-hidden="true"></span><span>2024</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+        <article class="card">
+          <a class="card__media" href="smile.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Soprannaturale</span>
+            <img src="../img/smile_sfondo.webp" alt="Smile" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2024-06-28">28 giugno 2024</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="smile.html">Smile</a></h3>
+          <p class="card__meta"><span>regia di Parker Finn</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+        <article class="card">
+          <a class="card__media" href="the-boogeyman.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Creature</span>
+            <img src="../img/the_boogeyman_sfondo.webp" alt="The Boogeyman" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2024-10-27">27 ottobre 2024</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="the-boogeyman.html">The Boogeyman</a></h3>
+          <p class="card__meta"><span>regia di Rob Savage</span><span class="dot" aria-hidden="true"></span><span>2023</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</article>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+
+    <div class="site-footer__brand">
+      <a class="logo" href="../index.html" aria-label="L'Antro — home">
+        <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+        <span class="logo__text"><strong>L'</strong>Antro</span>
+      </a>
+      <p class="site-footer__about">
+        Recensioni di cinema scritte, senza fretta.
+        Un posto buio dove si parla di film per esteso.
+      </p>
+    </div>
+
+    <nav aria-labelledby="f-nav-1">
+      <h2 class="site-footer__title" id="f-nav-1">Esplora</h2>
+      <ul class="site-footer__list">
+        <li><a href="../index.html#home">Home</a></li>
+        <li><a href="../recensioni.html">Recensioni</a></li>
+        <li><a href="../archivio.html">Archivio</a></li>
+        <li><a href="../registi.html">Registi</a></li>
+        <li><a href="../gallery.html">Gallery</a></li>
+        <li><a href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <nav aria-labelledby="f-nav-2">
+      <h2 class="site-footer__title" id="f-nav-2">Ultime recensioni</h2>
+      <ul class="site-footer__list site-footer__list--latest" id="footerLatest">
+        <li><a href="../movies/resident-evil.html">Resident Evil <span>2026</span></a></li>
+        <li><a href="../movies/backrooms.html">Backrooms <span>2026</span></a></li>
+        <li><a href="../movies/hokum.html">Hokum <span>2026</span></a></li>
+        <li><a href="../movies/send-help.html">Send Help <span>2026</span></a></li>
+      </ul>
+    </nav>
+
+    <div>
+      <h2 class="site-footer__title">Resta aggiornato</h2>
+      <p class="site-footer__about">Una nuova recensione al mese, nell'ultima settimana del mese.</p>
+      <a class="btn btn--ghost btn--sm" href="../feed.xml">
+        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="2.2" fill="currentColor"/><path d="M3 10.5a10.5 10.5 0 0 1 10.5 10.5M3 3.5A17.5 17.5 0 0 1 20.5 21" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        Feed RSS
+      </a>
+    </div>
+
+  </div>
+  <div class="container site-footer__bottom">
+    <p>© <span id="year">2026</span> L'Antro. Testi di Paolo M., tutti i diritti riservati.</p>
+    <p class="site-footer__legal">Locandine e fotogrammi appartengono ai rispettivi aventi diritto e sono riprodotti a scopo di critica e discussione.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Torna in cima" hidden>
+  <svg width="20" height="20" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Hokum",
+  "description": "Recensione di Hokum (2026) di Damian McCarthy: Uno scrittore scettico porta le ceneri dei genitori in un vecchio albergo irlandese, dove la suite nuziale è chiusa da anni: ci abiterebbe una strega. Damian…",
+  "inLanguage": "it-IT",
+  "datePublished": "2026-09-28",
+  "dateModified": "2026-09-28",
+  "image": "https://www.lantro.example/img/hokum_sfondo.webp",
+  "author": {
+    "@type": "Person",
+    "name": "Paolo M."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "L'Antro"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.lantro.example/movies/hokum.html"
+  },
+  "isPartOf": {
+    "@type": "Blog",
+    "@id": "https://www.lantro.example/#blog"
+  },
+  "about": {
+    "@type": "Movie",
+    "name": "Hokum",
+    "dateCreated": "2026",
+    "duration": "PT107M",
+    "genre": [
+      "Horror",
+      "Thriller"
+    ],
+    "director": {
+      "@type": "Person",
+      "name": "Damian McCarthy"
+    },
+    "actor": [
+      {
+        "@type": "Person",
+        "name": "Adam Scott"
+      },
+      {
+        "@type": "Person",
+        "name": "Peter Coonan"
+      },
+      {
+        "@type": "Person",
+        "name": "David Wilmot"
+      },
+      {
+        "@type": "Person",
+        "name": "Florence Ordesh"
+      }
+    ]
+  }
+}
+</script>
+
+<script src="../assets/js/catalog.js" defer></script>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

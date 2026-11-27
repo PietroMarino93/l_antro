@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+
+<title>Wolf Man — L&#x27;Antro</title>
+<meta name="description" content="Recensione di Wolf Man (2025) di Leigh Whannell: Graffiato da una creatura sui monti dell&#x27;Oregon, un padre si barrica in casa con moglie e figlia e comincia lentamente a cambiare. Leigh Whannell fa del lupo…">
+<link rel="canonical" href="https://www.lantro.example/movies/wolf-man.html">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="L'Antro">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Wolf Man — L&#x27;Antro">
+<meta property="og:description" content="Recensione di Wolf Man (2025) di Leigh Whannell: Graffiato da una creatura sui monti dell&#x27;Oregon, un padre si barrica in casa con moglie e figlia e comincia lentamente a cambiare. Leigh Whannell fa del lupo…">
+<meta property="og:image" content="https://www.lantro.example/img/wolf_man_sfondo.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="32x32" href="../img/logo/logo-32.png">
+<link rel="apple-touch-icon" href="../img/logo/logo-180.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="L&#x27;Antro — Recensioni" href="../feed.xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap">
+
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Salta al contenuto</a>
+
+<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-camera" viewBox="0 0 32 24">
+    <rect x="0" y="2" width="21" height="20" rx="3" fill="currentColor"/>
+    <path d="M23 10l9-6v16l-9-6z" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-close" viewBox="0 0 24 24">
+    <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24">
+    <path d="M4 20l1-4.5L15.5 5A2.1 2.1 0 0 1 18.5 8L8 18.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24">
+    <path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24">
+    <path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24">
+    <path d="M9 4H4v5M15 4h5v5M15 20h5v-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header is-solid" id="header">
+  <div class="container site-header__inner">
+
+    <a class="logo" href="../index.html" aria-label="L'Antro — home">
+      <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+      <span class="logo__text"><strong>L'</strong>Antro</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigazione principale">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="../index.html#home">Home</a></li>
+        <li><a class="nav__link is-active" href="../recensioni.html" aria-current="page">Recensioni</a></li>
+        <li><a class="nav__link" href="../archivio.html">Archivio</a></li>
+        <li><a class="nav__link" href="../registi.html">Registi</a></li>
+        <li><a class="nav__link" href="../gallery.html">Gallery</a></li>
+        <li><a class="nav__link" href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <button class="icon-btn" id="searchToggle" type="button"
+              aria-label="Apri la ricerca" aria-expanded="false" aria-controls="searchPanel">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"></use></svg>
+      </button>
+      <button class="burger" id="burger" type="button"
+              aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Pannello di ricerca -->
+  <div class="search-panel" id="searchPanel" hidden>
+    <div class="container search-panel__inner">
+      <form class="search-form" role="search" id="searchForm" method="get" action="../recensioni.html">
+        <svg class="search-form__icon" width="20" height="20" aria-hidden="true"><use href="#i-search"></use></svg>
+        <label class="visually-hidden" for="searchInput">Cerca una recensione</label>
+        <input class="search-form__input" id="searchInput" name="q" type="search"
+               placeholder="Cerca un film, un regista, un genere…" autocomplete="off">
+        <button class="icon-btn search-form__close" id="searchClose" type="button" aria-label="Chiudi la ricerca">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </form>
+      <p class="search-panel__hint" id="searchStatus" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</header>
+
+<div class="read-progress" id="readProgress" aria-hidden="true"><span></span></div>
+
+<main id="main">
+<article class="article">
+
+  <!-- ---------- Testata ---------- -->
+  <header class="article__head">
+    <div class="container article__head-inner">
+      <nav class="crumbs" aria-label="Percorso">
+        <a href="../index.html">Home</a> <span aria-hidden="true">/</span>
+        <a href="../recensioni.html">Recensioni</a> <span aria-hidden="true">/</span>
+        <span aria-current="page">Wolf Man</span>
+      </nav>
+
+      <p class="badge badge--static">Creature</p>
+
+      <h1 class="article__title">Wolf Man</h1>
+
+      <p class="article__standfirst">
+        Graffiato da una creatura sui monti dell&#x27;Oregon, un padre si barrica in casa con moglie e figlia e comincia lentamente a cambiare. Leigh Whannell fa del lupo mannaro una malattia: idea toccante, un ottimo Christopher Abbott, ma troppe svolte prevedibili.
+      </p>
+
+      <p class="article__meta">
+        <span class="meta-item">
+          <svg class="ico-red" width="18" height="18" aria-hidden="true"><use href="#i-pen"></use></svg>
+          di <strong>Paolo M.</strong>
+        </span>
+        <span class="dot" aria-hidden="true"></span>
+        <time datetime="2025-08-30">30 agosto 2025</time>
+        <span class="dot" aria-hidden="true"></span>
+        <span class="meta-item">7 min di lettura</span>
+      </p>
+      <div class="share" role="group" aria-label="Condividi la recensione">
+        <span class="share__label">Condividi</span>
+        <a class="share__btn" data-share="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="share__btn" data-share="x" href="#" target="_blank" rel="noopener">X</a>
+        <a class="share__btn" data-share="facebook" href="#" target="_blank" rel="noopener">Facebook</a>
+        <button class="share__btn" data-share="copy" type="button">Copia link</button>
+      </div>
+    </div>
+  </header>
+
+  <figure class="article__hero" style="background-image:url('../img/wolf_man_sfondo.webp')">
+    <img src="../img/wolf_man_sfondo.webp"
+         alt="Wolf Man (Leigh Whannell, 2025)" width="1280" height="720" fetchpriority="high" decoding="async">
+  </figure>
+
+  <!-- ---------- Corpo ---------- -->
+  <div class="container article__layout">
+
+    <div class="article__body">
+
+      <p>
+        Nel 2020 Leigh Whannell aveva risolto un problema che a Hollywood sembrava irrisolvibile. La Universal aveva provato per anni a rimettere in piedi i suoi mostri classici con un universo condiviso, film di supereroi travestiti da horror, e il progetto era naufragato prima ancora di cominciare. Lui prese l&#x27;Uomo invisibile, lo tolse dal museo e ne fece un film piccolo, cattivo, contemporaneo, in cui l&#x27;invisibilità era il modo in cui un uomo violento continua a perseguitare la donna che lo ha lasciato. The Invisible Man funzionava perché la metafora non si vedeva, come il suo mostro. Cinque anni dopo Whannell ci riprova con il lupo mannaro, stessa casa di produzione, la Blumhouse di Jason Blum, stessa idea di fondo: prendere il mostro e farne il riflesso di una paura reale. Questa volta però la metafora si vede benissimo, e il film paga il prezzo di questa trasparenza.
+      </p>
+
+      <p>
+        La paura, qui, è quella di diventare come il proprio padre. E di perdere sé stessi davanti agli occhi di chi si ama. Whannell, che ha scritto il film con Corbett Tuck, ha raccontato di aver pensato all&#x27;isolamento della pandemia e alle malattie neurodegenerative come la SLA, che gli ha portato via un amico. È un&#x27;intenzione nobile, e si sente in molti passaggi. Il problema è che Wolf Man non riesce mai a decidere quanto spazio dare alla malattia e quanto all&#x27;assedio, e finisce per fare un po&#x27; l&#x27;una e un po&#x27; l&#x27;altro, senza andare fino in fondo in nessuna delle due direzioni.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/wolf_man_01.webp"
+             alt="Un uomo con il fucile in spalla e un bambino con lo zaino, di spalle, guardano una valle…" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Nel prologo un padre e il figlio, fucile e zaino in spalla, contemplano la valle sotto montagne avvolte di nuvole.</figcaption>
+      </figure>
+
+      <p>
+        Il prologo è ambientato nel 1995, sui monti dell&#x27;Oregon (in realtà la Nuova Zelanda, dove il film è stato girato). Un escursionista è scomparso, e la gente del posto parla di una strana malattia che circola tra gli animali dei boschi. Il piccolo Blake va a caccia con il padre Grady (Sam Jaeger), un uomo duro, dal passato militare, che lo educa a suon di regole e di urla; quando nel bosco compare qualcosa di simile a un uomo, Grady spinge il figlio su un capanno sopraelevato e punta il fucile nell&#x27;oscurità. Trent&#x27;anni dopo, Blake (Christopher Abbott) è uno scrittore che vive a San Francisco con la moglie Charlotte (Julia Garner), giornalista assorbita dal lavoro, e con la figlia Ginger (Matilda Firth). Il matrimonio scricchiola; Blake ha giurato a sé stesso di essere un padre diverso da quello che ha avuto. Quando gli arriva il certificato di morte di Grady, che non vedeva da anni, decide di portare la famiglia nella vecchia fattoria di montagna per svuotarla. E, magari, per ricominciare.
+      </p>
+
+      <figure class="article__figure article__figure--wide">
+        <img src="../img/wolf_man_02.webp"
+             alt="Charlotte (Julia Garner), Ginger (Matilda Firth) e Blake (Christopher Abbott) nel bosco di…" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>Charlotte (Julia Garner), Ginger (Matilda Firth) e Blake (Christopher Abbott) fissano il buio del bosco, già in trappola.</figcaption>
+      </figure>
+
+      <p>
+        Lungo la strada di montagna, con a bordo Derek (Benedict Hardie), un vecchio amico di Blake che fa loro da guida, Blake sterza per evitare una creatura sbucata dal buio e il furgone finisce fuori strada. Derek viene ucciso, Blake è graffiato a un braccio, e quello che resta della famiglia si barrica nella casa del padre. Da qui in avanti il film è un assedio in una sola notte, e la cosa davvero interessante è che il mostro sta fuori e dentro la casa contemporaneamente. Perché Blake comincia a cambiare. Perde un dente, poi un altro; i rumori diventano insopportabili, gli odori lo travolgono; la voce di Charlotte si trasforma in una serie di suoni senza senso. Whannell mette in scena questa mutazione con l&#x27;idea migliore del film: a più riprese, senza stacchi, la macchina da presa passa dal punto di vista della moglie a quello del marito, e in quel passaggio cambiano i colori, la luce, il suono. Dal lato di Blake il buio si rischiara, il mondo si fa nitido e azzurrino, e le parole degli altri diventano un borbottio incomprensibile. Lo spettatore, insomma, vive la trasformazione dall&#x27;interno: non vede un uomo diventare lupo, sente un uomo smettere di capire.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/wolf_man_03.webp"
+             alt="Blake accasciato contro una porta di legno, la bocca aperta e lo sguardo perso, Charlotte…" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>Blake crolla contro la porta sotto gli occhi di Charlotte e Ginger: la trasformazione comincia come una malattia.</figcaption>
+      </figure>
+
+      <p>
+        È qui che Christopher Abbott tiene in piedi il film. Il suo Blake è un uomo che sa di perdersi e prova a dirlo finché ha le parole, e la sua fatica di comunicare, i gesti goffi, il panico negli occhi, sono la parte più toccante e insieme più spaventosa del racconto. Julia Garner ha un compito più ingrato: Charlotte è scritta in modo esile, una moglie che all&#x27;inizio sembra distante e che la notte trasforma in madre leonessa, senza che il passaggio venga davvero raccontato. Matilda Firth, nei panni di Ginger, è brava e misurata, ma anche lei è più funzione che personaggio: la bambina da proteggere e, nel finale, la voce che capisce.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/wolf_man_04.webp"
+             alt="Blake, sudato e con i capelli incollati alla fronte, si porta alla bocca un braccio coperto…" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>L&#x27;inquadratura dall&#x27;alto schiaccia Blake contro la parete mentre si morde il braccio insanguinato, ormai incapace di capire.</figcaption>
+      </figure>
+
+      <p>
+        Detto questo, i limiti emergono in fretta. La sceneggiatura, una volta chiusa la famiglia in casa, ha pochissimo da aggiungere: gli assalti si ripetono, i colpi di scena sono telefonati, e le scene d&#x27;azione, al buio e in spazi stretti, faticano a costruire una vera progressione. Il prologo, che introduce il rapporto tra Blake e il padre, è troppo esplicito per lasciare spazio al dubbio, e quando la sceneggiatura scopre le sue carte nessuno in sala resta sorpreso. Il trucco di Arjen Tuiten, che sceglie un lupo mannaro dall&#x27;aspetto malato, glabro a chiazze, più vicino a un uomo in decomposizione che a un animale, è coerente con l&#x27;idea di fondo; ma la creatura non riesce mai a fare davvero paura, né a imprimersi nella memoria come facevano i lupi mannari di John Landis o di Joe Dante. Un mostro che non resta negli occhi, in un film che porta il suo nome, è un problema serio.
+      </p>
+
+      <details class="spoiler">
+        <summary class="spoiler__summary">
+          <span class="spoiler__icon" aria-hidden="true">!</span>
+          <span class="spoiler__text">
+            <strong>La seconda parte contiene spoiler</strong>
+            <small>Da qui in avanti si rivela il finale. Tocca per continuare a leggere.</small>
+          </span>
+        </summary>
+        <div class="spoiler__body">
+
+      <p>
+        Il lupo che ha assalito la famiglia, quello che gira intorno alla casa per tutta la notte, è Grady. Il padre non è morto: è diventato la stessa cosa che sta diventando il figlio. Quando la famiglia prova a fuggire con il vecchio pick-up di Grady, la creatura sfonda il parabrezza; madre e figlia si rifugiano sul tetto di una serra, e Blake, ormai quasi del tutto trasformato, attira l&#x27;altra bestia nel bosco. Torna più tardi, deformato e zoppicante, ha un momento di lucidità e poi affronta Grady, uccidendolo con un morso alla gola: è allora che riconosce sul braccio della creatura il tatuaggio militare del padre. Ma ormai non c&#x27;è più differenza. Blake rientra in casa e dà la caccia a moglie e figlia; Charlotte lo ferisce a una mano e scappa con Ginger, lui finisce in una trappola per animali e, pur di liberarsi, si mangia il piede. All&#x27;alba, nel capanno sopraelevato dove Grady lo aveva nascosto da bambino, Charlotte gli punta contro il fucile. Ginger capisce che il padre soffre e vuole morire. Charlotte spara.
+      </p>
+
+      <figure class="article__figure article__figure--wide">
+        <img src="../img/wolf_man_05.webp"
+             alt="Charlotte stringe Ginger contro il petto nella penombra della casa, il volto rigato dalle…" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>Charlotte stringe a sé Ginger nella penombra della fattoria: la notte d&#x27;assedio la trasforma in una madre leonessa.</figcaption>
+      </figure>
+
+      <p>
+        A mio parere il finale è la cosa migliore di Wolf Man, perché per qualche minuto il film smette di essere un assedio e torna a essere ciò che voleva: la storia di una famiglia che deve lasciar andare qualcuno che ama e che non è più lui. Il gesto di Charlotte non è una vendetta, è un atto di pietà, e la valle che Blake aveva descritto da bambino, inquadrata mentre lui muore, chiude il cerchio aperto nel prologo con un&#x27;amarezza sincera. Peccato che ci si arrivi dopo un&#x27;ora di colpi di scena prevedibili e di un mostro che non spaventa. Il pubblico americano non l&#x27;ha amato e gli incassi sono stati deludenti, e la critica si è divisa: c&#x27;è chi ha apprezzato il coraggio di un horror malinconico, chi ha rimpianto la precisione di The Invisible Man.
+      </p>
+
+      <p>
+        Torniamo a bomba. Whannell aveva capito, con il suo film precedente, che un mostro classico può tornare a spaventare solo se diventa il volto di qualcosa che temiamo davvero. Con Wolf Man ha scelto una paura ancora più intima e universale, quella di trasformarsi nel proprio padre e di sparire dagli occhi dei propri figli. È un&#x27;ottima idea, e ci sono momenti, il cambio di prospettiva, la recitazione di Abbott, il finale nel capanno, in cui il film la rende con una sensibilità rara. Ma l&#x27;uomo invisibile era terrificante perché non lo vedevamo; il lupo mannaro di Whannell lo vediamo fin troppo bene, e non ci dice niente che non avessimo già capito nel prologo.
+      </p>
+        </div>
+      </details>
+
+      <p class="article__signature">— P. M.</p>
+    </div>
+
+    <!-- ---------- Colonna laterale ---------- -->
+    <aside class="article__aside">
+
+      <figure class="aside-poster">
+        <img src="../img/wolf_man_poster.webp" alt="Locandina di Wolf Man" width="780" height="1170" decoding="async">
+        <figcaption>Locandina ufficiale</figcaption>
+      </figure>
+
+      <div class="article__aside-sticky">
+      <div class="filmcard">
+        <h2 class="filmcard__title">La scheda</h2>
+        <dl class="filmcard__list">
+          <dt>Titolo</dt><dd>Wolf Man</dd>
+          <dt>Regia</dt><dd>Leigh Whannell</dd>
+          <dt>Sceneggiatura</dt><dd>Leigh Whannell, Corbett Tuck</dd>
+          <dt>Anno</dt><dd>2025</dd>
+          <dt>Durata</dt><dd><time datetime="PT103M">103 min</time></dd>
+          <dt>Genere</dt><dd>Horror, Thriller</dd>
+          <dt>Paese</dt><dd>Stati Uniti</dd>
+          <dt>Cast</dt><dd>Christopher Abbott, Julia Garner, Matilda Firth, Sam Jaeger, Benedict Hardie, Milo Cawthorne, Ben Prendergast</dd>
+          <dt>Musiche</dt><dd>Benjamin Wallfisch</dd>
+          <dt>Fotografia</dt><dd>Stefan Duscio</dd>
+          <dt>Uscita</dt><dd><time datetime="2025-01-15">15 gennaio 2025</time> (Francia)</dd>
+        </dl>
+      </div>
+
+      <div class="authorcard">
+        <img class="authorcard__avatar" src="../img/autori/paolo-m.webp" alt="" width="58" height="58" loading="lazy" decoding="async">
+        <div>
+          <p class="authorcard__name">Paolo M.</p>
+          <p class="authorcard__bio">
+            Fondatore e unico autore de L'Antro. Appassionato di cinema horror, scrive per capire come funziona la paura e cosa racconta di noi.
+            <a href="../autori.html">Chi siamo</a>
+          </p>
+        </div>
+      </div>
+      </div>
+
+    </aside>
+  </div>
+
+  <!-- ---------- Precedente / successiva ---------- -->
+  <nav class="container postnav" aria-label="Recensioni vicine">
+    <a class="postnav__link postnav__link--prev" href="nosferatu.html">
+      <img src="../img/nosferatu_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>← Recensione precedente</small><strong>Nosferatu</strong></span>
+    </a>
+    <a class="postnav__link postnav__link--next" href="the-ugly-stepsister.html">
+      <img src="../img/the_ugly_stepsister_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>Recensione successiva →</small><strong>The Ugly Stepsister</strong></span>
+    </a>
+  </nav>
+
+  <!-- ---------- Correlate ---------- -->
+  <section class="section" aria-labelledby="related-title">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="related-title">Continua a leggere</h2>
+          <p class="section__sub">Tre recensioni dall'archivio, a partire da quelle dello stesso regista.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="../recensioni.html">
+          Tutte le recensioni
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <div class="grid" id="relatedGrid">
+
+        <article class="card">
+          <a class="card__media" href="the-invisible-man.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Psicologico</span>
+            <img src="../img/the_invisible_man_sfondo.webp" alt="The Invisible Man" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2022-11-24">24 novembre 2022</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="the-invisible-man.html">The Invisible Man</a></h3>
+          <p class="card__meta"><span>regia di Leigh Whannell</span><span class="dot" aria-hidden="true"></span><span>2020</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+        <article class="card">
+          <a class="card__media" href="the-substance.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Body horror</span>
+            <img src="../img/the_substance_sfondo.webp" alt="The Substance" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2025-03-27">27 marzo 2025</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="the-substance.html">The Substance</a></h3>
+          <p class="card__meta"><span>regia di Coralie Fargeat</span><span class="dot" aria-hidden="true"></span><span>2024</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+        <article class="card">
+          <a class="card__media" href="the-vvitch.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Folk horror</span>
+            <img src="../img/the_vvitch_sfondo.webp" alt="The VVitch" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2020-08-27">27 agosto 2020</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="the-vvitch.html">The VVitch</a></h3>
+          <p class="card__meta"><span>regia di Robert Eggers</span><span class="dot" aria-hidden="true"></span><span>2015</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</article>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+
+    <div class="site-footer__brand">
+      <a class="logo" href="../index.html" aria-label="L'Antro — home">
+        <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+        <span class="logo__text"><strong>L'</strong>Antro</span>
+      </a>
+      <p class="site-footer__about">
+        Recensioni di cinema scritte, senza fretta.
+        Un posto buio dove si parla di film per esteso.
+      </p>
+    </div>
+
+    <nav aria-labelledby="f-nav-1">
+      <h2 class="site-footer__title" id="f-nav-1">Esplora</h2>
+      <ul class="site-footer__list">
+        <li><a href="../index.html#home">Home</a></li>
+        <li><a href="../recensioni.html">Recensioni</a></li>
+        <li><a href="../archivio.html">Archivio</a></li>
+        <li><a href="../registi.html">Registi</a></li>
+        <li><a href="../gallery.html">Gallery</a></li>
+        <li><a href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <nav aria-labelledby="f-nav-2">
+      <h2 class="site-footer__title" id="f-nav-2">Ultime recensioni</h2>
+      <ul class="site-footer__list site-footer__list--latest" id="footerLatest">
+        <li><a href="../movies/resident-evil.html">Resident Evil <span>2026</span></a></li>
+        <li><a href="../movies/backrooms.html">Backrooms <span>2026</span></a></li>
+        <li><a href="../movies/hokum.html">Hokum <span>2026</span></a></li>
+        <li><a href="../movies/send-help.html">Send Help <span>2026</span></a></li>
+      </ul>
+    </nav>
+
+    <div>
+      <h2 class="site-footer__title">Resta aggiornato</h2>
+      <p class="site-footer__about">Una nuova recensione al mese, nell'ultima settimana del mese.</p>
+      <a class="btn btn--ghost btn--sm" href="../feed.xml">
+        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="2.2" fill="currentColor"/><path d="M3 10.5a10.5 10.5 0 0 1 10.5 10.5M3 3.5A17.5 17.5 0 0 1 20.5 21" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        Feed RSS
+      </a>
+    </div>
+
+  </div>
+  <div class="container site-footer__bottom">
+    <p>© <span id="year">2026</span> L'Antro. Testi di Paolo M., tutti i diritti riservati.</p>
+    <p class="site-footer__legal">Locandine e fotogrammi appartengono ai rispettivi aventi diritto e sono riprodotti a scopo di critica e discussione.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Torna in cima" hidden>
+  <svg width="20" height="20" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Wolf Man",
+  "description": "Recensione di Wolf Man (2025) di Leigh Whannell: Graffiato da una creatura sui monti dell'Oregon, un padre si barrica in casa con moglie e figlia e comincia lentamente a cambiare. Leigh Whannell fa del lupo…",
+  "inLanguage": "it-IT",
+  "datePublished": "2025-08-30",
+  "dateModified": "2025-08-30",
+  "image": "https://www.lantro.example/img/wolf_man_sfondo.webp",
+  "author": {
+    "@type": "Person",
+    "name": "Paolo M."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "L'Antro"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.lantro.example/movies/wolf-man.html"
+  },
+  "isPartOf": {
+    "@type": "Blog",
+    "@id": "https://www.lantro.example/#blog"
+  },
+  "about": {
+    "@type": "Movie",
+    "name": "Wolf Man",
+    "dateCreated": "2025",
+    "duration": "PT103M",
+    "genre": [
+      "Horror",
+      "Thriller"
+    ],
+    "director": {
+      "@type": "Person",
+      "name": "Leigh Whannell"
+    },
+    "actor": [
+      {
+        "@type": "Person",
+        "name": "Christopher Abbott"
+      },
+      {
+        "@type": "Person",
+        "name": "Julia Garner"
+      },
+      {
+        "@type": "Person",
+        "name": "Matilda Firth"
+      },
+      {
+        "@type": "Person",
+        "name": "Sam Jaeger"
+      }
+    ]
+  }
+}
+</script>
+
+<script src="../assets/js/catalog.js" defer></script>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

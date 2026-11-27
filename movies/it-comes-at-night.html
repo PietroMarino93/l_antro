@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+
+<title>It Comes at Night — L&#x27;Antro</title>
+<meta name="description" content="Recensione di It Comes at Night (2017) di Trey Edward Shults: Fuori, una malattia senza nome ha svuotato il mondo; dentro, una famiglia barricata nel bosco accoglie un&#x27;altra famiglia. Trey Edward Shults firma un horror…">
+<link rel="canonical" href="https://www.lantro.example/movies/it-comes-at-night.html">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="L'Antro">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="It Comes at Night — L&#x27;Antro">
+<meta property="og:description" content="Recensione di It Comes at Night (2017) di Trey Edward Shults: Fuori, una malattia senza nome ha svuotato il mondo; dentro, una famiglia barricata nel bosco accoglie un&#x27;altra famiglia. Trey Edward Shults firma un horror…">
+<meta property="og:image" content="https://www.lantro.example/img/it_comes_at_night_sfondo.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="32x32" href="../img/logo/logo-32.png">
+<link rel="apple-touch-icon" href="../img/logo/logo-180.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="L&#x27;Antro — Recensioni" href="../feed.xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap">
+
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Salta al contenuto</a>
+
+<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-camera" viewBox="0 0 32 24">
+    <rect x="0" y="2" width="21" height="20" rx="3" fill="currentColor"/>
+    <path d="M23 10l9-6v16l-9-6z" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-close" viewBox="0 0 24 24">
+    <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24">
+    <path d="M4 20l1-4.5L15.5 5A2.1 2.1 0 0 1 18.5 8L8 18.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24">
+    <path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24">
+    <path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24">
+    <path d="M9 4H4v5M15 4h5v5M15 20h5v-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header is-solid" id="header">
+  <div class="container site-header__inner">
+
+    <a class="logo" href="../index.html" aria-label="L'Antro — home">
+      <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+      <span class="logo__text"><strong>L'</strong>Antro</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigazione principale">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="../index.html#home">Home</a></li>
+        <li><a class="nav__link is-active" href="../recensioni.html" aria-current="page">Recensioni</a></li>
+        <li><a class="nav__link" href="../archivio.html">Archivio</a></li>
+        <li><a class="nav__link" href="../registi.html">Registi</a></li>
+        <li><a class="nav__link" href="../gallery.html">Gallery</a></li>
+        <li><a class="nav__link" href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <button class="icon-btn" id="searchToggle" type="button"
+              aria-label="Apri la ricerca" aria-expanded="false" aria-controls="searchPanel">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"></use></svg>
+      </button>
+      <button class="burger" id="burger" type="button"
+              aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Pannello di ricerca -->
+  <div class="search-panel" id="searchPanel" hidden>
+    <div class="container search-panel__inner">
+      <form class="search-form" role="search" id="searchForm" method="get" action="../recensioni.html">
+        <svg class="search-form__icon" width="20" height="20" aria-hidden="true"><use href="#i-search"></use></svg>
+        <label class="visually-hidden" for="searchInput">Cerca una recensione</label>
+        <input class="search-form__input" id="searchInput" name="q" type="search"
+               placeholder="Cerca un film, un regista, un genere…" autocomplete="off">
+        <button class="icon-btn search-form__close" id="searchClose" type="button" aria-label="Chiudi la ricerca">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </form>
+      <p class="search-panel__hint" id="searchStatus" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</header>
+
+<div class="read-progress" id="readProgress" aria-hidden="true"><span></span></div>
+
+<main id="main">
+<article class="article">
+
+  <!-- ---------- Testata ---------- -->
+  <header class="article__head">
+    <div class="container article__head-inner">
+      <nav class="crumbs" aria-label="Percorso">
+        <a href="../index.html">Home</a> <span aria-hidden="true">/</span>
+        <a href="../recensioni.html">Recensioni</a> <span aria-hidden="true">/</span>
+        <span aria-current="page">It Comes at Night</span>
+      </nav>
+
+      <p class="badge badge--static">Sopravvivenza</p>
+
+      <h1 class="article__title">It Comes at Night</h1>
+
+      <p class="article__standfirst">
+        Fuori, una malattia senza nome ha svuotato il mondo; dentro, una famiglia barricata nel bosco accoglie un&#x27;altra famiglia. Trey Edward Shults firma un horror rigoroso sul dubbio che si fa violenza, con qualche schematismo nella parte centrale.
+      </p>
+
+      <p class="article__meta">
+        <span class="meta-item">
+          <svg class="ico-red" width="18" height="18" aria-hidden="true"><use href="#i-pen"></use></svg>
+          di <strong>Paolo M.</strong>
+        </span>
+        <span class="dot" aria-hidden="true"></span>
+        <time datetime="2021-06-27">27 giugno 2021</time>
+        <span class="dot" aria-hidden="true"></span>
+        <span class="meta-item">6 min di lettura</span>
+      </p>
+      <div class="share" role="group" aria-label="Condividi la recensione">
+        <span class="share__label">Condividi</span>
+        <a class="share__btn" data-share="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="share__btn" data-share="x" href="#" target="_blank" rel="noopener">X</a>
+        <a class="share__btn" data-share="facebook" href="#" target="_blank" rel="noopener">Facebook</a>
+        <button class="share__btn" data-share="copy" type="button">Copia link</button>
+      </div>
+    </div>
+  </header>
+
+  <figure class="article__hero" style="background-image:url('../img/it_comes_at_night_sfondo.webp')">
+    <img src="../img/it_comes_at_night_sfondo.webp"
+         alt="It Comes at Night (Trey Edward Shults, 2017)" width="1000" height="563" fetchpriority="high" decoding="async">
+  </figure>
+
+  <!-- ---------- Corpo ---------- -->
+  <div class="container article__layout">
+
+    <div class="article__body">
+
+      <p>
+        Un vecchio con la pelle coperta di piaghe scure e gli occhi neri come pozzi viene caricato su una carriola. Intorno a lui una famiglia con maschere antigas e guanti di gomma lo saluta, lo spinge nel bosco, lo uccide con un colpo di fucile e ne brucia il corpo in una fossa. Nessun cartello esplicativo, nessuna voce fuori campo: così si apre It Comes at Night (2017), secondo lungometraggio di Trey Edward Shults, che veniva da Krisha (2015), un piccolo e feroce dramma famigliare girato in casa propria con i propri parenti, e prima ancora da un apprendistato sui set di Terrence Malick. Distribuito da A24, il film era stato venduto da un trailer piuttosto fuorviante come un horror &quot;di mostri&quot;, con conseguente delusione di una parte del pubblico in sala. Il &quot;ciò che viene di notte&quot; del titolo, in questo prologo, ha già un volto: quello di un uomo malato, e di chi gli vuole abbastanza bene da ucciderlo.
+      </p>
+
+      <p>
+        Il vecchio si chiamava Bud (David Pendleton) ed era il padre di Sarah (Carmen Ejogo). Lei, il marito Paul (Joel Edgerton) e il figlio diciassettenne Travis (Kelvin Harrison Jr.) vivono asserragliati in una casa di legno in mezzo al bosco, mentre fuori una malattia mai nominata ha svuotato il mondo. Le regole sono poche e inderogabili: di notte non si esce, fuori si va solo in coppia, maschere e guanti a ogni contatto con l&#x27;esterno, e un unico accesso, una porta rossa da tenere sempre chiusa a chiave. Paul amministra questa routine con la calma metodica di chi ha già fatto i conti con il peggio. Il film, del resto, non nasconde dove andrà a parare: presto in quella casa dovranno convivere due famiglie, e il racconto sarà la cronaca di quella convivenza.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/it_comes_at_night_01.webp"
+             alt="Sarah e Kim davanti alla casa, guanti da lavoro e camicie di flanella" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Kim (Riley Keough) e Sarah (Carmen Ejogo) fanno amicizia nei giorni di quiete quasi pastorale attorno alla casa.</figcaption>
+      </figure>
+
+      <p>
+        Tutto comincia, com&#x27;è ovvio, di notte. Un rumore, una sagoma che forza l&#x27;ingresso, una colluttazione al buio: l&#x27;intruso è Will (Christopher Abbott), che giura di essere entrato soltanto per cercare acqua per la moglie e il figlio piccolo, rimasti in una casa a qualche ora di cammino. Paul non si fida, e non ha alcuna intenzione di farlo. Lo lega a un albero e lo lascia lì il tempo necessario a escludere i sintomi; poi lo interroga, fucile in mano, con quella cortesia asciutta che in lui è sempre più minacciosa della rabbia. Shults filma il faccia a faccia senza enfasi, in pieno giorno, quasi fosse un colloquio di lavoro (che, a conti fatti, è esattamente ciò che è).
+      </p>
+
+      <figure class="article__figure article__figure--wide">
+        <img src="../img/it_comes_at_night_02.webp"
+             alt="Paul interroga Will, legato a un albero e a piedi nudi" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>In pieno giorno e senza enfasi, Paul (Joel Edgerton) interroga Will (Christopher Abbott) come in un colloquio di lavoro.</figcaption>
+      </figure>
+
+      <p>
+        Convinto, o quasi, Paul accetta di accompagnare Will a prendere i suoi, in cambio delle provviste che quella famiglia dice di possedere. Lungo la strada i due finiscono in un&#x27;imboscata, uno scontro brutale e sbrigativo che lascia dietro di sé più domande che risposte. Al ritorno arrivano Kim (Riley Keough) e il piccolo Andrew (Griffin Robert Faulkner), e Paul spiega ai nuovi arrivati le regole della casa. Non serve che ne illustri le conseguenze: lo spettatore le ha già viste nel prologo, quando quelle stesse regole sono state applicate al padre di Sarah, senza eccezioni né sconti.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/it_comes_at_night_03.webp"
+             alt="Il rogo di Bud, nel prologo" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Maschere antigas e fossa in fiamme: il rogo del prologo mostra le regole della casa prima ancora di spiegarle.</figcaption>
+      </figure>
+
+      <p>
+        Seguono giorni di quiete quasi pastorale. Si spacca la legna, si lavora intorno alla casa, si cena tutti insieme; i due padri si scambiano confidenze, le due donne fanno amicizia, Andrew gioca con Stanley, il cane di famiglia. Al centro di tutto, però, c&#x27;è Travis, che non dorme. Vaga per i corridoi, origlia attraverso le pareti, guarda Kim con un desiderio che non sa dove mettere e precipita in incubi in cui il contagio, la morte del nonno e la presenza della giovane donna si confondono. In casa è appeso Il trionfo della morte di Bruegel, e Travis lo osserva come uno specchio deformante. La fotografia di Drew Daniels lavora sulla scarsità: lanterne che illuminano appena lo spazio necessario a non perdersi, porte chiuse, corridoi bui e, nelle sequenze oniriche, un formato dell&#x27;immagine che si restringe progressivamente. Un giorno Stanley si lancia abbaiando nel bosco, dietro a qualcosa che nessuno vede, e non torna.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/it_comes_at_night_04.webp"
+             alt="Travis davanti alla casa avvolta nella nebbia" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Travis (Kelvin Harrison Jr.) vaga davanti alla casa avvolta nella nebbia, dove veglia e incubo si confondono.</figcaption>
+      </figure>
+
+      <p>
+        Poi, una notte, Travis trova la porta rossa aperta. Stanley è tornato, ma giace a terra ferito, forse malato, e nessuno sa chi abbia tolto il chiavistello. Poco dopo il ragazzo scopre Andrew addormentato nella stanza che era stata di Bud e lo riporta alla madre. Da quel momento ogni gesto diventa un indizio: le due famiglie si chiudono ciascuna nelle proprie stanze, riaffiora una contraddizione nel racconto di Will a proposito di un fratello, e la convivenza si trasforma in un&#x27;attesa armata in cui nessuno può dimostrare di essere sano e nessuno può dimostrare che l&#x27;altro sia malato.
+      </p>
+
+      <figure class="article__figure article__figure--wide">
+        <img src="../img/it_comes_at_night_05.webp"
+             alt="Il volto di Bud consumato dalla malattia" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Bud (David Pendleton), il volto devastato dalla malattia, è lo spettro con cui la casa interpreta ogni sintomo.</figcaption>
+      </figure>
+
+      <details class="spoiler">
+        <summary class="spoiler__summary">
+          <span class="spoiler__icon" aria-hidden="true">!</span>
+          <span class="spoiler__text">
+            <strong>La seconda parte contiene spoiler</strong>
+            <small>Da qui in avanti si rivela il finale. Tocca per continuare a leggere.</small>
+          </span>
+        </summary>
+        <div class="spoiler__body">
+
+      <p>
+        Quando Paul e Sarah, mascherati e armati, pretendono di verificare le condizioni di Andrew, il confronto con Will e Kim degenera in pochi minuti. Le armi escono allo scoperto e, quando la violenza si esaurisce, Will, Kim e il bambino sono morti. Ma il colpo più duro arriva dentro la casa ormai &quot;sicura&quot;: è Travis a mostrare i sintomi della malattia, ed è Travis a spegnersi in un letto, sotto gli occhi dei genitori. L&#x27;ultima inquadratura mostra Paul e Sarah seduti al tavolo della cucina, uno di fronte all&#x27;altra, in silenzio.
+      </p>
+
+      <p>
+        Rivederlo oggi espone a una tentazione facile, quella del film &quot;profetico&quot;: mascherine, guanti, isolamento domestico, l&#x27;altro come vettore di contagio. Tutto vero, ed è la cosa meno interessante da dire, perché Shults non prevedeva nulla e si limitava a mettere a nudo un meccanismo antichissimo: di solito l&#x27;horror si fonda su ciò che spaventa, qui l&#x27;orrore nasce da ciò che non può essere verificato. La malattia esiste, ma resta volutamente opaca, e questa reticenza non è il vezzo di un cinema d&#x27;autore che si vergogna del genere, è il dispositivo stesso del racconto, che trasforma la casa in un laboratorio di epistemologia paranoica. Il punto è che Paul non è un mostro, né un sadico da survival movie (quanti epigoni di The Walking Dead hanno fatto del &quot;l&#x27;uomo è il vero mostro&quot; una formula consolatoria?): è un uomo razionale, perfino gentile a suo modo, e proprio la sua razionalità, l&#x27;ossessione di controllare variabili impossibili, lo porta a risolvere ogni dubbio nel modo più sicuro, cioè con la violenza. La moralità non viene infranta da un tradimento plateale, ma erosa da una sequenza di precauzioni, come già nella Cosa di Carpenter o nel finale della Notte dei morti viventi. Travis, l&#x27;unico che percepisce il dubbio senza riuscire a trasformarlo in azione, ne è il vero centro morale, e Kelvin Harrison Jr. (che Shults ritroverà in Waves) gli dà una fragilità insonne di rara intensità, mentre Edgerton lavora per sottrazione su un padre che fa più paura proprio perché non alza mai la voce. Tutto bene, quindi? Quasi: la parte centrale racconta la convivenza con una certa schematicità, funzionale soprattutto a preparare il crollo, e la porta rossa è sottolineata con un&#x27;insistenza di cui il resto del film non avrebbe avuto bisogno. Limiti di un&#x27;opera seconda che sa perfettamente che cosa vuole essere. Ciò che viene di notte, alla fine, non è un mostro né soltanto un virus, ma l&#x27;incapacità di tollerare il dubbio senza trasformarlo in violenza preventiva: dal rogo del prologo a quei due genitori svuotati, in una casa finalmente sicura e definitivamente inutile, il cerchio si chiude. Altro che film profetico: It Comes at Night racconta qualcosa che sapevamo già, e che continuiamo a dimenticare. Bei tempi, si fa per dire.
+      </p>
+        </div>
+      </details>
+
+      <p class="article__signature">— P. M.</p>
+    </div>
+
+    <!-- ---------- Colonna laterale ---------- -->
+    <aside class="article__aside">
+
+      <figure class="aside-poster">
+        <img src="../img/it_comes_at_night_poster.webp" alt="Locandina di It Comes at Night" width="440" height="660" decoding="async">
+        <figcaption>Locandina ufficiale</figcaption>
+      </figure>
+
+      <div class="article__aside-sticky">
+      <div class="filmcard">
+        <h2 class="filmcard__title">La scheda</h2>
+        <dl class="filmcard__list">
+          <dt>Titolo</dt><dd>It Comes at Night</dd>
+          <dt>Regia</dt><dd>Trey Edward Shults</dd>
+          <dt>Sceneggiatura</dt><dd>Trey Edward Shults</dd>
+          <dt>Anno</dt><dd>2017</dd>
+          <dt>Durata</dt><dd><time datetime="PT91M">91 min</time></dd>
+          <dt>Genere</dt><dd>Horror, Drammatico</dd>
+          <dt>Paese</dt><dd>Stati Uniti</dd>
+          <dt>Cast</dt><dd>Joel Edgerton, Christopher Abbott, Carmen Ejogo, Riley Keough, Kelvin Harrison Jr.</dd>
+          <dt>Musiche</dt><dd>Brian McOmber</dd>
+          <dt>Fotografia</dt><dd>Drew Daniels</dd>
+          <dt>Uscita</dt><dd><time datetime="2017-06-09">9 giugno 2017</time> (USA)</dd>
+        </dl>
+      </div>
+
+      <div class="authorcard">
+        <img class="authorcard__avatar" src="../img/autori/paolo-m.webp" alt="" width="58" height="58" loading="lazy" decoding="async">
+        <div>
+          <p class="authorcard__name">Paolo M.</p>
+          <p class="authorcard__bio">
+            Fondatore e unico autore de L'Antro. Appassionato di cinema horror, scrive per capire come funziona la paura e cosa racconta di noi.
+            <a href="../autori.html">Chi siamo</a>
+          </p>
+        </div>
+      </div>
+      </div>
+
+    </aside>
+  </div>
+
+  <!-- ---------- Precedente / successiva ---------- -->
+  <nav class="container postnav" aria-label="Recensioni vicine">
+    <a class="postnav__link postnav__link--prev" href="get-out.html">
+      <img src="../img/get_out_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>← Recensione precedente</small><strong>Get Out</strong></span>
+    </a>
+    <a class="postnav__link postnav__link--next" href="alien-covenant.html">
+      <img src="../img/alien_covenant_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>Recensione successiva →</small><strong>Alien: Covenant</strong></span>
+    </a>
+  </nav>
+
+  <!-- ---------- Correlate ---------- -->
+  <section class="section" aria-labelledby="related-title">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="related-title">Continua a leggere</h2>
+          <p class="section__sub">Tre recensioni dall'archivio, a partire da quelle dello stesso regista.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="../recensioni.html">
+          Tutte le recensioni
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <div class="grid" id="relatedGrid">
+
+        <article class="card">
+          <a class="card__media" href="watcher.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Psicologico</span>
+            <img src="../img/watcher_sfondo.webp" alt="Watcher" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2023-09-26">26 settembre 2023</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="watcher.html">Watcher</a></h3>
+          <p class="card__meta"><span>regia di Chloe Okuno</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+        <article class="card">
+          <a class="card__media" href="x.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Slasher</span>
+            <img src="../img/x_sfondo.webp" alt="X" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2023-11-27">27 novembre 2023</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="x.html">X</a></h3>
+          <p class="card__meta"><span>regia di Ti West</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+        <article class="card">
+          <a class="card__media" href="fresh.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Cannibali</span>
+            <img src="../img/fresh_sfondo.webp" alt="Fresh" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2023-08-30">30 agosto 2023</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="fresh.html">Fresh</a></h3>
+          <p class="card__meta"><span>regia di Mimi Cave</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</article>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+
+    <div class="site-footer__brand">
+      <a class="logo" href="../index.html" aria-label="L'Antro — home">
+        <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+        <span class="logo__text"><strong>L'</strong>Antro</span>
+      </a>
+      <p class="site-footer__about">
+        Recensioni di cinema scritte, senza fretta.
+        Un posto buio dove si parla di film per esteso.
+      </p>
+    </div>
+
+    <nav aria-labelledby="f-nav-1">
+      <h2 class="site-footer__title" id="f-nav-1">Esplora</h2>
+      <ul class="site-footer__list">
+        <li><a href="../index.html#home">Home</a></li>
+        <li><a href="../recensioni.html">Recensioni</a></li>
+        <li><a href="../archivio.html">Archivio</a></li>
+        <li><a href="../registi.html">Registi</a></li>
+        <li><a href="../gallery.html">Gallery</a></li>
+        <li><a href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <nav aria-labelledby="f-nav-2">
+      <h2 class="site-footer__title" id="f-nav-2">Ultime recensioni</h2>
+      <ul class="site-footer__list site-footer__list--latest" id="footerLatest">
+        <li><a href="../movies/resident-evil.html">Resident Evil <span>2026</span></a></li>
+        <li><a href="../movies/backrooms.html">Backrooms <span>2026</span></a></li>
+        <li><a href="../movies/hokum.html">Hokum <span>2026</span></a></li>
+        <li><a href="../movies/send-help.html">Send Help <span>2026</span></a></li>
+      </ul>
+    </nav>
+
+    <div>
+      <h2 class="site-footer__title">Resta aggiornato</h2>
+      <p class="site-footer__about">Una nuova recensione al mese, nell'ultima settimana del mese.</p>
+      <a class="btn btn--ghost btn--sm" href="../feed.xml">
+        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="2.2" fill="currentColor"/><path d="M3 10.5a10.5 10.5 0 0 1 10.5 10.5M3 3.5A17.5 17.5 0 0 1 20.5 21" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        Feed RSS
+      </a>
+    </div>
+
+  </div>
+  <div class="container site-footer__bottom">
+    <p>© <span id="year">2026</span> L'Antro. Testi di Paolo M., tutti i diritti riservati.</p>
+    <p class="site-footer__legal">Locandine e fotogrammi appartengono ai rispettivi aventi diritto e sono riprodotti a scopo di critica e discussione.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Torna in cima" hidden>
+  <svg width="20" height="20" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "It Comes at Night",
+  "description": "Recensione di It Comes at Night (2017) di Trey Edward Shults: Fuori, una malattia senza nome ha svuotato il mondo; dentro, una famiglia barricata nel bosco accoglie un'altra famiglia. Trey Edward Shults firma un horror…",
+  "inLanguage": "it-IT",
+  "datePublished": "2021-06-27",
+  "dateModified": "2021-06-27",
+  "image": "https://www.lantro.example/img/it_comes_at_night_sfondo.webp",
+  "author": {
+    "@type": "Person",
+    "name": "Paolo M."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "L'Antro"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.lantro.example/movies/it-comes-at-night.html"
+  },
+  "isPartOf": {
+    "@type": "Blog",
+    "@id": "https://www.lantro.example/#blog"
+  },
+  "about": {
+    "@type": "Movie",
+    "name": "It Comes at Night",
+    "dateCreated": "2017",
+    "duration": "PT91M",
+    "genre": [
+      "Horror",
+      "Drammatico"
+    ],
+    "director": {
+      "@type": "Person",
+      "name": "Trey Edward Shults"
+    },
+    "actor": [
+      {
+        "@type": "Person",
+        "name": "Joel Edgerton"
+      },
+      {
+        "@type": "Person",
+        "name": "Christopher Abbott"
+      },
+      {
+        "@type": "Person",
+        "name": "Carmen Ejogo"
+      },
+      {
+        "@type": "Person",
+        "name": "Riley Keough"
+      }
+    ]
+  }
+}
+</script>
+
+<script src="../assets/js/catalog.js" defer></script>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

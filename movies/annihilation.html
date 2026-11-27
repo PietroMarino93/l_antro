@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+
+<title>Annihilation — L&#x27;Antro</title>
+<meta name="description" content="Recensione di Annihilation (2018) di Alex Garland: Dal Bagliore, zona misteriosa che si espande lungo la costa, è tornato vivo solo il marito di Lena. Lei decide di entrarci. Alex Garland firma una fantascienza…">
+<link rel="canonical" href="https://www.lantro.example/movies/annihilation.html">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="L'Antro">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Annihilation — L&#x27;Antro">
+<meta property="og:description" content="Recensione di Annihilation (2018) di Alex Garland: Dal Bagliore, zona misteriosa che si espande lungo la costa, è tornato vivo solo il marito di Lena. Lei decide di entrarci. Alex Garland firma una fantascienza…">
+<meta property="og:image" content="https://www.lantro.example/img/annihilation_sfondo.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="32x32" href="../img/logo/logo-32.png">
+<link rel="apple-touch-icon" href="../img/logo/logo-180.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="L&#x27;Antro — Recensioni" href="../feed.xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap">
+
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Salta al contenuto</a>
+
+<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-camera" viewBox="0 0 32 24">
+    <rect x="0" y="2" width="21" height="20" rx="3" fill="currentColor"/>
+    <path d="M23 10l9-6v16l-9-6z" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-close" viewBox="0 0 24 24">
+    <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24">
+    <path d="M4 20l1-4.5L15.5 5A2.1 2.1 0 0 1 18.5 8L8 18.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24">
+    <path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24">
+    <path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24">
+    <path d="M9 4H4v5M15 4h5v5M15 20h5v-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header is-solid" id="header">
+  <div class="container site-header__inner">
+
+    <a class="logo" href="../index.html" aria-label="L'Antro — home">
+      <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+      <span class="logo__text"><strong>L'</strong>Antro</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigazione principale">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="../index.html#home">Home</a></li>
+        <li><a class="nav__link is-active" href="../recensioni.html" aria-current="page">Recensioni</a></li>
+        <li><a class="nav__link" href="../archivio.html">Archivio</a></li>
+        <li><a class="nav__link" href="../registi.html">Registi</a></li>
+        <li><a class="nav__link" href="../gallery.html">Gallery</a></li>
+        <li><a class="nav__link" href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <button class="icon-btn" id="searchToggle" type="button"
+              aria-label="Apri la ricerca" aria-expanded="false" aria-controls="searchPanel">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"></use></svg>
+      </button>
+      <button class="burger" id="burger" type="button"
+              aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Pannello di ricerca -->
+  <div class="search-panel" id="searchPanel" hidden>
+    <div class="container search-panel__inner">
+      <form class="search-form" role="search" id="searchForm" method="get" action="../recensioni.html">
+        <svg class="search-form__icon" width="20" height="20" aria-hidden="true"><use href="#i-search"></use></svg>
+        <label class="visually-hidden" for="searchInput">Cerca una recensione</label>
+        <input class="search-form__input" id="searchInput" name="q" type="search"
+               placeholder="Cerca un film, un regista, un genere…" autocomplete="off">
+        <button class="icon-btn search-form__close" id="searchClose" type="button" aria-label="Chiudi la ricerca">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </form>
+      <p class="search-panel__hint" id="searchStatus" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</header>
+
+<div class="read-progress" id="readProgress" aria-hidden="true"><span></span></div>
+
+<main id="main">
+<article class="article">
+
+  <!-- ---------- Testata ---------- -->
+  <header class="article__head">
+    <div class="container article__head-inner">
+      <nav class="crumbs" aria-label="Percorso">
+        <a href="../index.html">Home</a> <span aria-hidden="true">/</span>
+        <a href="../recensioni.html">Recensioni</a> <span aria-hidden="true">/</span>
+        <span aria-current="page">Annihilation</span>
+      </nav>
+
+      <p class="badge badge--static">Fantascienza horror</p>
+
+      <h1 class="article__title">Annihilation</h1>
+
+      <p class="article__standfirst">
+        Dal Bagliore, zona misteriosa che si espande lungo la costa, è tornato vivo solo il marito di Lena. Lei decide di entrarci. Alex Garland firma una fantascienza imperfetta e coraggiosa, a tratti troppo didascalica ma di rara forza visiva.
+      </p>
+
+      <p class="article__meta">
+        <span class="meta-item">
+          <svg class="ico-red" width="18" height="18" aria-hidden="true"><use href="#i-pen"></use></svg>
+          di <strong>Paolo M.</strong>
+        </span>
+        <span class="dot" aria-hidden="true"></span>
+        <time datetime="2021-12-31">31 dicembre 2021</time>
+        <span class="dot" aria-hidden="true"></span>
+        <span class="meta-item">6 min di lettura</span>
+      </p>
+      <div class="share" role="group" aria-label="Condividi la recensione">
+        <span class="share__label">Condividi</span>
+        <a class="share__btn" data-share="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="share__btn" data-share="x" href="#" target="_blank" rel="noopener">X</a>
+        <a class="share__btn" data-share="facebook" href="#" target="_blank" rel="noopener">Facebook</a>
+        <button class="share__btn" data-share="copy" type="button">Copia link</button>
+      </div>
+    </div>
+  </header>
+
+  <figure class="article__hero" style="background-image:url('../img/annihilation_sfondo.webp')">
+    <img src="../img/annihilation_sfondo.webp"
+         alt="Annihilation (Alex Garland, 2018)" width="1000" height="563" fetchpriority="high" decoding="async">
+  </figure>
+
+  <!-- ---------- Corpo ---------- -->
+  <div class="container article__layout">
+
+    <div class="article__body">
+
+      <p>
+        Una stanza bianca, una parete di vetro, uomini in tuta protettiva che osservano una donna seduta. Le chiedono che cosa abbia mangiato durante la missione, quanto sia durata, che fine abbiano fatto le sue compagne; lei risponde quasi sempre &quot;non lo so&quot;. Comincia così, con un sopravvissuto e un interrogatorio, Annihilation (2018), secondo film da regista di Alex Garland dopo Ex Machina, liberamente tratto dal primo romanzo della trilogia dell&#x27;Area X di Jeff VanderMeer. Un film dalla vita distributiva curiosa: dopo le proiezioni di prova la Paramount lo ha fatto uscire in sala negli Stati Uniti e in pochi altri paesi, affidandolo a Netflix per il resto del mondo, Italia compresa. Molti spettatori, insomma, hanno visto sullo schermo di casa un film pensato per il grande schermo, e si capisce presto perché la cosa abbia fatto discutere.
+      </p>
+
+      <p>
+        La donna si chiama Lena (Natalie Portman), è una biologa che insegna all&#x27;università e ha alle spalle sette anni nell&#x27;esercito. Il marito Kane (Oscar Isaac), soldato delle forze speciali, è partito per una missione segreta e non è più tornato; da un anno lei lo crede morto. Poi, una sera, Kane ricompare in casa, confuso, incapace di dire dove sia stato, e poco dopo comincia a sputare sangue. L&#x27;ambulanza che lo porta in ospedale viene intercettata dai militari, e Lena si ritrova in una base governativa costruita ai margini di una zona misteriosa: il Bagliore, una cupola di luce iridescente che si è sollevata attorno a un faro sulla costa dopo la caduta di un oggetto dal cielo, e che da allora si espande lentamente. Delle squadre mandate a esplorarlo nessuno è tornato, tranne Kane.
+      </p>
+
+      <p>
+        Lena decide di entrare con la spedizione successiva, guidata dalla psicologa Ventress (Jennifer Jason Leigh), una donna asciutta e reticente. Con loro ci sono la paramedica Anya Thorensen (Gina Rodriguez), la fisica Josie Radek (Tessa Thompson) e Cass Sheppard (Tuva Novotny). Dentro il Bagliore il tempo si inceppa: le donne si svegliano nella tenda senza ricordare nulla dei giorni appena trascorsi, con le provviste già consumate. Le bussole impazziscono, le radio tacciono. La natura, intorno, è rigogliosa e sbagliata: fiori di specie diverse spuntano dallo stesso stelo, colori che non dovrebbero esistere colano lungo le pareti degli edifici abbandonati. In un canale paludoso un alligatore albino attacca il gruppo; abbattuto l&#x27;animale, Lena ne esamina la bocca e scopre file di denti che appartengono a un&#x27;altra specie, uno squalo.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/annihilation_01.webp"
+             alt="Lena esamina le fauci dell&#x27;alligatore albino" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>La biologa Lena (Natalie Portman) esamina le fauci di un alligatore albino, prima prova delle mutazioni del Bagliore.</figcaption>
+      </figure>
+
+      <p>
+        Il Bagliore, capisce a poco a poco la spedizione, non distrugge: mescola. Josie, la fisica, formula l&#x27;ipotesi che lo spiega meglio: la cupola rifrange tutto, la luce, le onde radio, e anche il DNA, che passa da un organismo all&#x27;altro ricombinandosi. È una teoria elegante e spaventosa, e il film la traduce in immagini di grande bellezza, come quella dei due cervi bianchi dalle corna fiorite che si muovono nel bosco come uno lo specchio dell&#x27;altro. In una base militare abbandonata le donne trovano una scheda video lasciata dalla squadra di Kane, e la guardano: un soldato immobilizzato, il suo ventre aperto, e dentro qualcosa che si muove come una creatura viva. Lena, intanto, nasconde alle compagne di essere la moglie di quell&#x27;uomo.
+      </p>
+
+      <figure class="article__figure article__figure--wide">
+        <img src="../img/annihilation_02.webp"
+             alt="I due cervi dalle corna fiorite, l&#x27;uno il riflesso dell&#x27;altro" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Due cervi dalle corna fiorite, l&#x27;uno specchio dell&#x27;altro: nel Bagliore la meraviglia della natura ha sempre un fondo inquietante.</figcaption>
+      </figure>
+
+      <p>
+        Uno dopo l&#x27;altro, i membri della spedizione cedono. Cass viene trascinata via di notte da una creatura simile a un orso, dalla testa scarnificata. Anya, sconvolta dal sospetto e dalla paura, lega le compagne e minaccia di ucciderle, convinta che stiano mentendo; ed è allora che l&#x27;orso torna, ed emette dalla gola l&#x27;urlo di Cass, l&#x27;ultima cosa che la donna aveva gridato prima di morire. È la sequenza più terribile del film, e Garland la gira con una pazienza crudele, lasciando che il suono faccia tutto il lavoro. Josie, che da giorni osserva comparire sulle proprie braccia piccoli germogli, decide di non opporsi al cambiamento e si allontana tra le piante, per non essere più ritrovata. Restano Lena e Ventress, che ha già proseguito da sola verso il faro.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/annihilation_03.webp"
+             alt="Lena punta il fucile verso l&#x27;imboccatura di una cavità sotto il faro" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Inquadrata dall&#x27;interno della cavità, Lena punta il fucile verso il buio: il punto di vista diventa quello dell&#x27;ignoto.</figcaption>
+      </figure>
+
+      <p>
+        Il film, del resto, non ha mai smesso di tornare alla stanza bianca dell&#x27;inizio. Il racconto della spedizione è punteggiato dall&#x27;interrogatorio di Lena, condotto da Lomax (Benedict Wong), un uomo che vuole sapere e che continua a ricevere risposte incomplete. Garland usa questa cornice come un contrappunto freddo alla vegetazione esplosiva dell&#x27;Area X: da un lato la luce sterile del laboratorio e le tute protettive, dall&#x27;altro un mondo che non si lascia più contenere. Lo spettatore sa fin dall&#x27;inizio che Lena è sopravvissuta; non sa ancora che cosa sia tornato con lei.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/annihilation_04.webp"
+             alt="Lena interrogata dietro il vetro, osservata da figure in tuta protettiva" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Le tute protettive e il vetro che la separa dagli inquirenti: l&#x27;interrogatorio di Lena è la cornice dell&#x27;intero racconto.</figcaption>
+      </figure>
+
+      <details class="spoiler">
+        <summary class="spoiler__summary">
+          <span class="spoiler__icon" aria-hidden="true">!</span>
+          <span class="spoiler__text">
+            <strong>La seconda parte contiene spoiler</strong>
+            <small>Da qui in avanti si rivela il finale. Tocca per continuare a leggere.</small>
+          </span>
+        </summary>
+        <div class="spoiler__body">
+
+      <p>
+        Nel faro Lena trova un&#x27;altra scheda video. Kane, rimasto solo, parla alla telecamera, poi si fa esplodere con una granata al fosforo; dopo un attimo, nell&#x27;inquadratura entra un uomo identico a lui. Il Kane tornato a casa, dunque, non era Kane. Sotto il faro, in una cavità dalle pareti organiche, Lena ritrova Ventress, ormai trasformata, che con parole spezzate le dice che il Bagliore non distrugge ma sta creando qualcosa di nuovo, prima di dissolversi in una spirale di luce. Da quella luce nasce una figura umanoide, liscia e cangiante, che imita ogni movimento di Lena. Comincia una specie di danza, lunga e ipnotica, al ritmo di una musica elettronica sempre più insistente: la figura la blocca, la imita, la soffoca senza ostilità, finché Lena le mette in mano una granata al fosforo e la lascia bruciare. Il fuoco divora il faro e il Bagliore si dissolve.
+      </p>
+
+      <figure class="article__figure article__figure--wide">
+        <img src="../img/annihilation_05.webp"
+             alt="Lena, ferita, siede accanto al suo doppio cangiante, schiena contro schiena" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Ferita e sfinita, Lena siede accanto a una figura cangiante che ne imita la postura, in un silenzio quasi rituale.</figcaption>
+      </figure>
+
+      <p>
+        Di nuovo nella stanza bianca, Lomax non ottiene più di quanto abbia già ascoltato. Lena raggiunge Kane, o la creatura che ne ha preso il posto, guarito ora che il Bagliore è scomparso. Gli chiede se sia davvero lui; lui risponde di no, e le domanda se lei sia Lena. Lei non risponde. Si abbracciano, e nei loro occhi passa un riflesso iridescente.
+      </p>
+
+      <p>
+        Tutto sta nel titolo, e Garland lo sa: Annihilation non è un film di invasione, ma un film sull&#x27;autodistruzione. Ventress lo dice apertamente in una delle battute chiave, distinguendo il suicidio, che è raro, dall&#x27;autodistruzione, che riguarda quasi tutti; e ciascuna donna della spedizione porta con sé un piccolo annientamento privato, una malattia, un lutto, una dipendenza, un tradimento (quello di Lena, che il film racconta per flashback). Il Bagliore non attacca: rifrange, restituisce a ciascuno un&#x27;immagine deformata di sé. È una lettura che il film rende esplicita fin troppo, ed è qui che si annidano i suoi limiti: i personaggi sono spesso definiti da un unico trauma, come schede di un fascicolo, e certi dialoghi spiegano ciò che le immagini avevano già detto benissimo. La genealogia, invece, è nobile e ben assimilata. C&#x27;è Stalker di Tarkovskij, con la sua Zona in cui si entra per trovare non ciò che si cerca ma ciò che si è; c&#x27;è La Cosa di Carpenter, con l&#x27;orrore dell&#x27;imitazione e del corpo che non è più il proprio; e c&#x27;è, soprattutto, lo stesso Garland di Ex Machina, ossessionato dai doppi e dalla domanda su che cosa renda umano un essere umano. Rispetto al romanzo di VanderMeer, più ellittico e più vertiginoso, la trasposizione sceglie una strada più narrativa e più &quot;chiusa&quot;, e certo perde qualcosa in mistero. Ma guadagna una forma visiva che pochi film di fantascienza recenti possono vantare: la sequenza dell&#x27;orso, la danza con il doppio nel faro, quelle foreste di colori malati restano impresse a lungo. Per chi scrive è un film imperfetto e coraggioso, che preferisce l&#x27;inquietudine alla spiegazione e quasi sempre lo fa bene. Torniamo alla stanza bianca dell&#x27;inizio, alla donna che risponde &quot;non lo so&quot;: alla fine del film capiamo che non era reticenza, ma la risposta più onesta possibile. Neanche lei sa più chi è tornato.
+      </p>
+        </div>
+      </details>
+
+      <p class="article__signature">— P. M.</p>
+    </div>
+
+    <!-- ---------- Colonna laterale ---------- -->
+    <aside class="article__aside">
+
+      <figure class="aside-poster">
+        <img src="../img/annihilation_poster.webp" alt="Locandina di Annihilation" width="440" height="660" decoding="async">
+        <figcaption>Locandina ufficiale</figcaption>
+      </figure>
+
+      <div class="article__aside-sticky">
+      <div class="filmcard">
+        <h2 class="filmcard__title">La scheda</h2>
+        <dl class="filmcard__list">
+          <dt>Titolo</dt><dd>Annihilation</dd>
+          <dt>Regia</dt><dd>Alex Garland</dd>
+          <dt>Sceneggiatura</dt><dd>Alex Garland</dd>
+          <dt>Anno</dt><dd>2018</dd>
+          <dt>Durata</dt><dd><time datetime="PT115M">115 min</time></dd>
+          <dt>Genere</dt><dd>Fantascienza, Horror</dd>
+          <dt>Paese</dt><dd>Stati Uniti, Regno Unito</dd>
+          <dt>Cast</dt><dd>Natalie Portman, Jennifer Jason Leigh, Gina Rodriguez, Tessa Thompson, Tuva Novotny, Oscar Isaac, Benedict Wong, David Gyasi</dd>
+          <dt>Musiche</dt><dd>Ben Salisbury, Geoff Barrow</dd>
+          <dt>Fotografia</dt><dd>Rob Hardy</dd>
+          <dt>Uscita</dt><dd><time datetime="2018-02-23">23 febbraio 2018</time> (USA)</dd>
+        </dl>
+      </div>
+
+      <div class="authorcard">
+        <img class="authorcard__avatar" src="../img/autori/paolo-m.webp" alt="" width="58" height="58" loading="lazy" decoding="async">
+        <div>
+          <p class="authorcard__name">Paolo M.</p>
+          <p class="authorcard__bio">
+            Fondatore e unico autore de L'Antro. Appassionato di cinema horror, scrive per capire come funziona la paura e cosa racconta di noi.
+            <a href="../autori.html">Chi siamo</a>
+          </p>
+        </div>
+      </div>
+      </div>
+
+    </aside>
+  </div>
+
+  <!-- ---------- Precedente / successiva ---------- -->
+  <nav class="container postnav" aria-label="Recensioni vicine">
+    <a class="postnav__link postnav__link--prev" href="hereditary.html">
+      <img src="../img/hereditary_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>← Recensione precedente</small><strong>Hereditary</strong></span>
+    </a>
+    <a class="postnav__link postnav__link--next" href="a-quiet-place.html">
+      <img src="../img/a_quiet_place_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>Recensione successiva →</small><strong>A Quiet Place</strong></span>
+    </a>
+  </nav>
+
+  <!-- ---------- Correlate ---------- -->
+  <section class="section" aria-labelledby="related-title">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="related-title">Continua a leggere</h2>
+          <p class="section__sub">Tre recensioni dall'archivio, a partire da quelle dello stesso regista.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="../recensioni.html">
+          Tutte le recensioni
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <div class="grid" id="relatedGrid">
+
+        <article class="card">
+          <a class="card__media" href="men.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Folk horror</span>
+            <img src="../img/men_sfondo.webp" alt="Men" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2023-12-27">27 dicembre 2023</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="men.html">Men</a></h3>
+          <p class="card__meta"><span>regia di Alex Garland</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+        <article class="card">
+          <a class="card__media" href="suspiria.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Possessione e occulto</span>
+            <img src="../img/suspiria_sfondo.webp" alt="Suspiria" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2022-03-31">31 marzo 2022</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="suspiria.html">Suspiria</a></h3>
+          <p class="card__meta"><span>regia di Luca Guadagnino</span><span class="dot" aria-hidden="true"></span><span>2018</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+        <article class="card">
+          <a class="card__media" href="us.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Satira sociale</span>
+            <img src="../img/us_sfondo.webp" alt="Us" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2022-04-30">30 aprile 2022</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="us.html">Us</a></h3>
+          <p class="card__meta"><span>regia di Jordan Peele</span><span class="dot" aria-hidden="true"></span><span>2019</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</article>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+
+    <div class="site-footer__brand">
+      <a class="logo" href="../index.html" aria-label="L'Antro — home">
+        <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+        <span class="logo__text"><strong>L'</strong>Antro</span>
+      </a>
+      <p class="site-footer__about">
+        Recensioni di cinema scritte, senza fretta.
+        Un posto buio dove si parla di film per esteso.
+      </p>
+    </div>
+
+    <nav aria-labelledby="f-nav-1">
+      <h2 class="site-footer__title" id="f-nav-1">Esplora</h2>
+      <ul class="site-footer__list">
+        <li><a href="../index.html#home">Home</a></li>
+        <li><a href="../recensioni.html">Recensioni</a></li>
+        <li><a href="../archivio.html">Archivio</a></li>
+        <li><a href="../registi.html">Registi</a></li>
+        <li><a href="../gallery.html">Gallery</a></li>
+        <li><a href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <nav aria-labelledby="f-nav-2">
+      <h2 class="site-footer__title" id="f-nav-2">Ultime recensioni</h2>
+      <ul class="site-footer__list site-footer__list--latest" id="footerLatest">
+        <li><a href="../movies/resident-evil.html">Resident Evil <span>2026</span></a></li>
+        <li><a href="../movies/backrooms.html">Backrooms <span>2026</span></a></li>
+        <li><a href="../movies/hokum.html">Hokum <span>2026</span></a></li>
+        <li><a href="../movies/send-help.html">Send Help <span>2026</span></a></li>
+      </ul>
+    </nav>
+
+    <div>
+      <h2 class="site-footer__title">Resta aggiornato</h2>
+      <p class="site-footer__about">Una nuova recensione al mese, nell'ultima settimana del mese.</p>
+      <a class="btn btn--ghost btn--sm" href="../feed.xml">
+        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="2.2" fill="currentColor"/><path d="M3 10.5a10.5 10.5 0 0 1 10.5 10.5M3 3.5A17.5 17.5 0 0 1 20.5 21" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        Feed RSS
+      </a>
+    </div>
+
+  </div>
+  <div class="container site-footer__bottom">
+    <p>© <span id="year">2026</span> L'Antro. Testi di Paolo M., tutti i diritti riservati.</p>
+    <p class="site-footer__legal">Locandine e fotogrammi appartengono ai rispettivi aventi diritto e sono riprodotti a scopo di critica e discussione.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Torna in cima" hidden>
+  <svg width="20" height="20" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Annihilation",
+  "description": "Recensione di Annihilation (2018) di Alex Garland: Dal Bagliore, zona misteriosa che si espande lungo la costa, è tornato vivo solo il marito di Lena. Lei decide di entrarci. Alex Garland firma una fantascienza…",
+  "inLanguage": "it-IT",
+  "datePublished": "2021-12-31",
+  "dateModified": "2021-12-31",
+  "image": "https://www.lantro.example/img/annihilation_sfondo.webp",
+  "author": {
+    "@type": "Person",
+    "name": "Paolo M."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "L'Antro"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.lantro.example/movies/annihilation.html"
+  },
+  "isPartOf": {
+    "@type": "Blog",
+    "@id": "https://www.lantro.example/#blog"
+  },
+  "about": {
+    "@type": "Movie",
+    "name": "Annihilation",
+    "dateCreated": "2018",
+    "duration": "PT115M",
+    "genre": [
+      "Fantascienza",
+      "Horror"
+    ],
+    "director": {
+      "@type": "Person",
+      "name": "Alex Garland"
+    },
+    "actor": [
+      {
+        "@type": "Person",
+        "name": "Natalie Portman"
+      },
+      {
+        "@type": "Person",
+        "name": "Jennifer Jason Leigh"
+      },
+      {
+        "@type": "Person",
+        "name": "Gina Rodriguez"
+      },
+      {
+        "@type": "Person",
+        "name": "Tessa Thompson"
+      }
+    ]
+  }
+}
+</script>
+
+<script src="../assets/js/catalog.js" defer></script>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

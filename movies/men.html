@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+
+<title>Men — L&#x27;Antro</title>
+<meta name="description" content="Recensione di Men (2022) di Alex Garland: Rimasta vedova, Harper si ritira in un villaggio inglese dove gli uomini sembrano avere tutti lo stesso volto. Alex Garland firma un folk horror visivamente…">
+<link rel="canonical" href="https://www.lantro.example/movies/men.html">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="L'Antro">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Men — L&#x27;Antro">
+<meta property="og:description" content="Recensione di Men (2022) di Alex Garland: Rimasta vedova, Harper si ritira in un villaggio inglese dove gli uomini sembrano avere tutti lo stesso volto. Alex Garland firma un folk horror visivamente…">
+<meta property="og:image" content="https://www.lantro.example/img/men_sfondo.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="32x32" href="../img/logo/logo-32.png">
+<link rel="apple-touch-icon" href="../img/logo/logo-180.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="L&#x27;Antro — Recensioni" href="../feed.xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap">
+
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Salta al contenuto</a>
+
+<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-camera" viewBox="0 0 32 24">
+    <rect x="0" y="2" width="21" height="20" rx="3" fill="currentColor"/>
+    <path d="M23 10l9-6v16l-9-6z" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-close" viewBox="0 0 24 24">
+    <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24">
+    <path d="M4 20l1-4.5L15.5 5A2.1 2.1 0 0 1 18.5 8L8 18.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24">
+    <path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24">
+    <path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24">
+    <path d="M9 4H4v5M15 4h5v5M15 20h5v-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header is-solid" id="header">
+  <div class="container site-header__inner">
+
+    <a class="logo" href="../index.html" aria-label="L'Antro — home">
+      <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+      <span class="logo__text"><strong>L'</strong>Antro</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigazione principale">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="../index.html#home">Home</a></li>
+        <li><a class="nav__link is-active" href="../recensioni.html" aria-current="page">Recensioni</a></li>
+        <li><a class="nav__link" href="../archivio.html">Archivio</a></li>
+        <li><a class="nav__link" href="../registi.html">Registi</a></li>
+        <li><a class="nav__link" href="../gallery.html">Gallery</a></li>
+        <li><a class="nav__link" href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <button class="icon-btn" id="searchToggle" type="button"
+              aria-label="Apri la ricerca" aria-expanded="false" aria-controls="searchPanel">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"></use></svg>
+      </button>
+      <button class="burger" id="burger" type="button"
+              aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Pannello di ricerca -->
+  <div class="search-panel" id="searchPanel" hidden>
+    <div class="container search-panel__inner">
+      <form class="search-form" role="search" id="searchForm" method="get" action="../recensioni.html">
+        <svg class="search-form__icon" width="20" height="20" aria-hidden="true"><use href="#i-search"></use></svg>
+        <label class="visually-hidden" for="searchInput">Cerca una recensione</label>
+        <input class="search-form__input" id="searchInput" name="q" type="search"
+               placeholder="Cerca un film, un regista, un genere…" autocomplete="off">
+        <button class="icon-btn search-form__close" id="searchClose" type="button" aria-label="Chiudi la ricerca">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </form>
+      <p class="search-panel__hint" id="searchStatus" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</header>
+
+<div class="read-progress" id="readProgress" aria-hidden="true"><span></span></div>
+
+<main id="main">
+<article class="article">
+
+  <!-- ---------- Testata ---------- -->
+  <header class="article__head">
+    <div class="container article__head-inner">
+      <nav class="crumbs" aria-label="Percorso">
+        <a href="../index.html">Home</a> <span aria-hidden="true">/</span>
+        <a href="../recensioni.html">Recensioni</a> <span aria-hidden="true">/</span>
+        <span aria-current="page">Men</span>
+      </nav>
+
+      <p class="badge badge--static">Folk horror</p>
+
+      <h1 class="article__title">Men</h1>
+
+      <p class="article__standfirst">
+        Rimasta vedova, Harper si ritira in un villaggio inglese dove gli uomini sembrano avere tutti lo stesso volto. Alex Garland firma un folk horror visivamente splendido e dichiaratamente a tesi, che nell&#x27;ultima mezz&#x27;ora insiste fino al didascalico.
+      </p>
+
+      <p class="article__meta">
+        <span class="meta-item">
+          <svg class="ico-red" width="18" height="18" aria-hidden="true"><use href="#i-pen"></use></svg>
+          di <strong>Paolo M.</strong>
+        </span>
+        <span class="dot" aria-hidden="true"></span>
+        <time datetime="2023-12-27">27 dicembre 2023</time>
+        <span class="dot" aria-hidden="true"></span>
+        <span class="meta-item">7 min di lettura</span>
+      </p>
+      <div class="share" role="group" aria-label="Condividi la recensione">
+        <span class="share__label">Condividi</span>
+        <a class="share__btn" data-share="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="share__btn" data-share="x" href="#" target="_blank" rel="noopener">X</a>
+        <a class="share__btn" data-share="facebook" href="#" target="_blank" rel="noopener">Facebook</a>
+        <button class="share__btn" data-share="copy" type="button">Copia link</button>
+      </div>
+    </div>
+  </header>
+
+  <figure class="article__hero" style="background-image:url('../img/men_sfondo.webp')">
+    <img src="../img/men_sfondo.webp"
+         alt="Men (Alex Garland, 2022)" width="1280" height="720" fetchpriority="high" decoding="async">
+  </figure>
+
+  <!-- ---------- Corpo ---------- -->
+  <div class="container article__layout">
+
+    <div class="article__body">
+
+      <p>
+        Un uomo cade davanti a una finestra. Per una frazione di secondo il suo volto e quello della donna che sta dentro la stanza si incrociano attraverso il vetro, poi il corpo prosegue la caduta e va a infilzarsi sulla cancellata del cortile. Il tramonto, intanto, tinge tutto di un arancione innaturale, quasi da cartolina. È il ricordo che Harper si porta dietro per tutto Men, terzo lungometraggio di Alex Garland dopo Ex Machina e Annientamento, uscito nel 2022 con il marchio A24: un film che si presenta come un horror folk all&#x27;inglese, con il villaggio di campagna, il bosco, la chiesa normanna e gli abitanti sinistri, e che strada facendo si trasforma in qualcos&#x27;altro, una specie di allegoria in carne e ossa che non ha alcuna paura di risultare sgradevole, né di risultare esplicita. Garland, come al solito, scrive e dirige.
+      </p>
+
+      <p>
+        Harper (Jessie Buckley) ha appena perso il marito James (Paapa Essiedu). Lo vediamo nei flashback, che il film distribuisce con parsimonia: una lite furibonda in un appartamento londinese, lei che gli annuncia di volere il divorzio, lui che minaccia di uccidersi se lo lascerà, poi uno schiaffo, la porta chiusa a chiave, e infine quella caduta, che può essere stata un suicidio o un incidente nel tentativo di rientrare in casa dal piano di sopra. Per riprendersi, Harper affitta per due settimane una grande casa di campagna in un villaggio inglese. Ad accoglierla c&#x27;è il proprietario, Geoffrey (Rory Kinnear), un gentiluomo di campagna dai modi impacciati e dalle battute fuori luogo, che le mostra le stanze con una premura appena un po&#x27; troppo insistente. Il paese è piccolo, antico, silenzioso, e ha una chiesa di pietra che Harper esplora con la curiosità della turista.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/men_01.webp"
+             alt="Harper (Jessie Buckley) sola nella navata vuota della chiesa del villaggio, sotto una…" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>Harper (Jessie Buckley) è sola nella chiesa di pietra del villaggio, piccola sotto la grande vetrata gotica.</figcaption>
+      </figure>
+
+      <p>
+        Nel giardino della casa c&#x27;è un melo. Harper coglie un frutto e lo morde, e Geoffrey, con l&#x27;aria di chi fa una battuta di spirito, le fa notare che si tratta di un frutto proibito. Il riferimento all&#x27;Eden non potrebbe essere più chiaro, e Garland non fa niente per nasconderlo: la donna, la mela, il peccato originale, e un uomo che le ricorda, scherzando, che la colpa è sua. Poco dopo Harper fa una passeggiata nei boschi intorno al paese, arriva a un vecchio tunnel ferroviario e si diverte a giocare con l&#x27;eco, cantando e ascoltando la propria voce che le torna indietro moltiplicata, in una delle sequenze più belle del film. In fondo al tunnel, però, compare una sagoma. Harper scappa, e dalla collina vede un uomo nudo che la osserva da lontano.
+      </p>
+
+      <figure class="article__figure article__figure--wide">
+        <img src="../img/men_02.webp"
+             alt="Harper coglie una mela dall&#x27;albero del giardino" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>Harper coglie una mela dall&#x27;albero del giardino: Garland richiama l&#x27;Eden e il frutto proibito senza alcuna reticenza.</figcaption>
+      </figure>
+
+      <p>
+        Quella sera, mentre parla in videochiamata con l&#x27;amica Riley (Gayle Rankin), Harper vede l&#x27;uomo nudo, sporco, coperto di ferite, nel giardino della casa. Chiama la polizia; l&#x27;uomo viene arrestato. La questione sembrerebbe chiusa, e invece è appena cominciata, perché il villaggio è abitato da uomini che hanno tutti lo stesso volto, quello di Rory Kinnear: Geoffrey, l&#x27;agente di polizia, il vicario, l&#x27;oste del pub, i clienti al bancone, perfino un ragazzino che indossa una maschera di Marilyn Monroe e che, in un cimitero, la insulta con una volgarità sorprendente. Harper non sembra accorgersene, o comunque non lo dice, e il film non ci spiega mai se si tratti di una scelta di regia o di qualcosa che accade davvero nel mondo del racconto. È uno di quegli espedienti che funzionano meglio se non si spiegano, e Kinnear, che cambia voce, postura e dentatura da un personaggio all&#x27;altro, fa un lavoro di lima straordinario.
+      </p>
+
+      <p>
+        Nella chiesa, accanto al fonte battesimale scolpito con le figure arcaiche di un Uomo Verde e di una Sheela-na-gig, la donna che mostra il proprio sesso, Harper incontra il vicario. È un colloquio che parte con toni pastorali e scivola, a poco a poco, verso l&#x27;accusa: l&#x27;uomo le chiede che cosa abbia fatto per spingere il marito al gesto estremo, insinua che forse una moglie dovrebbe perdonare, e intanto le appoggia una mano sulla coscia. Al pub, poco dopo, il poliziotto le comunica che l&#x27;uomo nudo è stato rilasciato, perché in fondo non ha commesso nessun reato grave.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/men_03.webp"
+             alt="Il vicario (Rory Kinnear) seduto accanto a Harper sulla panca, davanti al muro di pietra" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>Il vicario (Rory Kinnear) siede accanto a Harper sulla panca, con uno sguardo sospeso tra comprensione e giudizio.</figcaption>
+      </figure>
+
+      <p>
+        Di notte, la casa viene assediata. L&#x27;uomo nudo ritorna, ma è cambiato: sulla fronte ha una ferita da cui spunta un rametto con una foglia, come se il bosco gli stesse crescendo dentro. Il ragazzino con la maschera si affaccia alle finestre, una mano si infila nella buca delle lettere e Harper la squarcia con un coltello, dalle dita fino al gomito, in un&#x27;immagine che rima con il braccio spezzato di James sulla cancellata. Arriva anche il vicario, che si introduce in casa e la aggredisce con un discorso sempre più delirante. Garland gestisce la sequenza come un crescendo da horror classico, con le porte, le finestre e i corridoi della grande casa che diventano un labirinto, ma la sensazione è che la logica stia cedendo e che il film si prepari a entrare in un territorio diverso.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/men_04.webp"
+             alt="L&#x27;uomo nudo guarda verso l&#x27;alto da una buca di cemento, il corpo segnato dai tagli e una…" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>Ripreso dall&#x27;alto in una buca di cemento, l&#x27;uomo nudo ha una foglia piantata in fronte: il bosco sembra crescergli dentro.</figcaption>
+      </figure>
+
+      <details class="spoiler">
+        <summary class="spoiler__summary">
+          <span class="spoiler__icon" aria-hidden="true">!</span>
+          <span class="spoiler__text">
+            <strong>La seconda parte contiene spoiler</strong>
+            <small>Da qui in avanti si rivela il finale. Tocca per continuare a leggere.</small>
+          </span>
+        </summary>
+        <div class="spoiler__body">
+
+      <p>
+        Harper fugge in macchina e investe una figura sulla strada; poco dopo finisce fuori strada e ritorna a piedi verso la casa. Qui si consuma l&#x27;ultimo atto, che è anche il più discusso. Gli uomini che l&#x27;hanno perseguitata cominciano a partorirsi l&#x27;uno dall&#x27;altro, in una sequenza di body horror lunga, insistita, deliberatamente ripugnante: dal corpo dell&#x27;uomo nudo nasce il ragazzino, dal ragazzino il vicario, dal vicario Geoffrey, e infine, dall&#x27;ultimo di questa catena di nascite, emerge James. Seduto sul divano accanto a Harper, il marito si sente chiedere, da una moglie ormai stremata, che cosa voglia ancora da lei. La risposta è la più semplice e la più terribile: il suo amore. La mattina dopo arriva Riley, incinta, e trova l&#x27;amica seduta all&#x27;aperto, sporca di sangue, con un sorriso enigmatico sul volto.
+      </p>
+
+      <figure class="article__figure article__figure--wide">
+        <img src="../img/men_05.webp"
+             alt="L&#x27;uomo nudo raccolto su se stesso, la testa china, in una volta di cemento tra steli…" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>Un fascio di luce isola l&#x27;uomo nudo, rannicchiato in una volta di cemento tra steli fioriti e foglie secche.</figcaption>
+      </figure>
+
+      <p>
+        A conti fatti, Men è un film che fa una cosa sola, e la fa con una coerenza quasi testarda: mettere in scena la mascolinità come una catena, un unico corpo che si riproduce da sé, cambiando abito e linguaggio (il padrone di casa paternalista, il poliziotto indifferente, il prete che colpevolizza, il bambino che insulta, lo stalker, il marito che ricatta) senza mai cambiare natura. Il punto è che Garland questa tesi non la suggerisce, la dichiara, e la dichiara fin dal titolo; e qui sta insieme la forza e il limite del film. La forza, perché l&#x27;impianto registico è di una bellezza rara: la campagna inglese fotografata come un paradiso terrestre sul punto di marcire, la sequenza del tunnel con la voce di Harper che rimbalza tra le pareti, l&#x27;uso del folklore pagano (l&#x27;Uomo Verde, la Sheela-na-gig) come genealogia nascosta del racconto, e la prova di Jessie Buckley, che dà a Harper una stanchezza e un&#x27;ironia che la sottraggono al ruolo di vittima designata. Il limite, perché il film a tesi è sempre in agguato, e nell&#x27;ultima mezz&#x27;ora Garland ci si abbandona senza rete: la catena dei parti, per quanto audace e memorabile nella sua grottesca letteralità, spiega quello che avevamo già capito, e lo spiega per dieci minuti. Per certi versi è come se il regista non si fidasse fino in fondo della propria allegoria e sentisse il bisogno di tradurla in un&#x27;unica immagine definitiva. Va detto, con grande rispetto, che il body horror di quella sequenza ha più a che fare con David Cronenberg che con la tradizione del folk horror britannico, e che l&#x27;innesto non è del tutto riuscito. Eppure, a chi scrive, il film resta addosso proprio per la sua ostinazione. In un panorama in cui l&#x27;horror &quot;elevato&quot; tende spesso a nascondere il proprio discorso dietro l&#x27;ambiguità, Men sceglie di dire le cose chiaramente, anche a costo di sembrare didascalico, e affida la sua unica vera ambiguità al sorriso finale di Harper, che non sappiamo se sia di vittoria, di sfinimento o di indifferenza. Torniamo allora a quella finestra dell&#x27;attacco, al volto di James che passa davanti al vetro e incrocia per un attimo lo sguardo della moglie: tutto il film è il tentativo di Harper di non sentirsi colpevole di quella caduta, contro un mondo intero che continua a ripeterle il contrario. Non è poco, anche se non è tutto.
+      </p>
+        </div>
+      </details>
+
+      <p class="article__signature">— P. M.</p>
+    </div>
+
+    <!-- ---------- Colonna laterale ---------- -->
+    <aside class="article__aside">
+
+      <figure class="aside-poster">
+        <img src="../img/men_poster.webp" alt="Locandina di Men" width="780" height="1170" decoding="async">
+        <figcaption>Locandina ufficiale</figcaption>
+      </figure>
+
+      <div class="article__aside-sticky">
+      <div class="filmcard">
+        <h2 class="filmcard__title">La scheda</h2>
+        <dl class="filmcard__list">
+          <dt>Titolo</dt><dd>Men</dd>
+          <dt>Regia</dt><dd>Alex Garland</dd>
+          <dt>Sceneggiatura</dt><dd>Alex Garland</dd>
+          <dt>Anno</dt><dd>2022</dd>
+          <dt>Durata</dt><dd><time datetime="PT100M">100 min</time></dd>
+          <dt>Genere</dt><dd>Horror, Folk horror</dd>
+          <dt>Paese</dt><dd>Regno Unito</dd>
+          <dt>Cast</dt><dd>Jessie Buckley, Rory Kinnear, Paapa Essiedu, Gayle Rankin, Sarah Twomey, Sonoya Mizuno</dd>
+          <dt>Musiche</dt><dd>Ben Salisbury, Geoff Barrow</dd>
+          <dt>Fotografia</dt><dd>Rob Hardy</dd>
+          <dt>Uscita</dt><dd><time datetime="2022-06-01">1 giugno 2022</time> (Regno Unito)</dd>
+        </dl>
+      </div>
+
+      <div class="authorcard">
+        <img class="authorcard__avatar" src="../img/autori/paolo-m.webp" alt="" width="58" height="58" loading="lazy" decoding="async">
+        <div>
+          <p class="authorcard__name">Paolo M.</p>
+          <p class="authorcard__bio">
+            Fondatore e unico autore de L'Antro. Appassionato di cinema horror, scrive per capire come funziona la paura e cosa racconta di noi.
+            <a href="../autori.html">Chi siamo</a>
+          </p>
+        </div>
+      </div>
+      </div>
+
+    </aside>
+  </div>
+
+  <!-- ---------- Precedente / successiva ---------- -->
+  <nav class="container postnav" aria-label="Recensioni vicine">
+    <a class="postnav__link postnav__link--prev" href="x.html">
+      <img src="../img/x_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>← Recensione precedente</small><strong>X</strong></span>
+    </a>
+    <a class="postnav__link postnav__link--next" href="crimes-of-the-future.html">
+      <img src="../img/crimes_of_the_future_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>Recensione successiva →</small><strong>Crimes of the Future</strong></span>
+    </a>
+  </nav>
+
+  <!-- ---------- Correlate ---------- -->
+  <section class="section" aria-labelledby="related-title">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="related-title">Continua a leggere</h2>
+          <p class="section__sub">Tre recensioni dall'archivio, a partire da quelle dello stesso regista.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="../recensioni.html">
+          Tutte le recensioni
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <div class="grid" id="relatedGrid">
+
+        <article class="card">
+          <a class="card__media" href="annihilation.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Fantascienza horror</span>
+            <img src="../img/annihilation_sfondo.webp" alt="Annihilation" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2021-12-31">31 dicembre 2021</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="annihilation.html">Annihilation</a></h3>
+          <p class="card__meta"><span>regia di Alex Garland</span><span class="dot" aria-hidden="true"></span><span>2018</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+        <article class="card">
+          <a class="card__media" href="alien-covenant.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Fantascienza horror</span>
+            <img src="../img/alien_covenant_sfondo.webp" alt="Alien: Covenant" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2021-07-31">31 luglio 2021</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="alien-covenant.html">Alien: Covenant</a></h3>
+          <p class="card__meta"><span>regia di Ridley Scott</span><span class="dot" aria-hidden="true"></span><span>2017</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+        <article class="card">
+          <a class="card__media" href="get-out.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Satira sociale</span>
+            <img src="../img/get_out_sfondo.webp" alt="Get Out" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2021-05-29">29 maggio 2021</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="get-out.html">Get Out</a></h3>
+          <p class="card__meta"><span>regia di Jordan Peele</span><span class="dot" aria-hidden="true"></span><span>2017</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</article>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+
+    <div class="site-footer__brand">
+      <a class="logo" href="../index.html" aria-label="L'Antro — home">
+        <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+        <span class="logo__text"><strong>L'</strong>Antro</span>
+      </a>
+      <p class="site-footer__about">
+        Recensioni di cinema scritte, senza fretta.
+        Un posto buio dove si parla di film per esteso.
+      </p>
+    </div>
+
+    <nav aria-labelledby="f-nav-1">
+      <h2 class="site-footer__title" id="f-nav-1">Esplora</h2>
+      <ul class="site-footer__list">
+        <li><a href="../index.html#home">Home</a></li>
+        <li><a href="../recensioni.html">Recensioni</a></li>
+        <li><a href="../archivio.html">Archivio</a></li>
+        <li><a href="../registi.html">Registi</a></li>
+        <li><a href="../gallery.html">Gallery</a></li>
+        <li><a href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <nav aria-labelledby="f-nav-2">
+      <h2 class="site-footer__title" id="f-nav-2">Ultime recensioni</h2>
+      <ul class="site-footer__list site-footer__list--latest" id="footerLatest">
+        <li><a href="../movies/resident-evil.html">Resident Evil <span>2026</span></a></li>
+        <li><a href="../movies/backrooms.html">Backrooms <span>2026</span></a></li>
+        <li><a href="../movies/hokum.html">Hokum <span>2026</span></a></li>
+        <li><a href="../movies/send-help.html">Send Help <span>2026</span></a></li>
+      </ul>
+    </nav>
+
+    <div>
+      <h2 class="site-footer__title">Resta aggiornato</h2>
+      <p class="site-footer__about">Una nuova recensione al mese, nell'ultima settimana del mese.</p>
+      <a class="btn btn--ghost btn--sm" href="../feed.xml">
+        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="2.2" fill="currentColor"/><path d="M3 10.5a10.5 10.5 0 0 1 10.5 10.5M3 3.5A17.5 17.5 0 0 1 20.5 21" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        Feed RSS
+      </a>
+    </div>
+
+  </div>
+  <div class="container site-footer__bottom">
+    <p>© <span id="year">2026</span> L'Antro. Testi di Paolo M., tutti i diritti riservati.</p>
+    <p class="site-footer__legal">Locandine e fotogrammi appartengono ai rispettivi aventi diritto e sono riprodotti a scopo di critica e discussione.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Torna in cima" hidden>
+  <svg width="20" height="20" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Men",
+  "description": "Recensione di Men (2022) di Alex Garland: Rimasta vedova, Harper si ritira in un villaggio inglese dove gli uomini sembrano avere tutti lo stesso volto. Alex Garland firma un folk horror visivamente…",
+  "inLanguage": "it-IT",
+  "datePublished": "2023-12-27",
+  "dateModified": "2023-12-27",
+  "image": "https://www.lantro.example/img/men_sfondo.webp",
+  "author": {
+    "@type": "Person",
+    "name": "Paolo M."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "L'Antro"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.lantro.example/movies/men.html"
+  },
+  "isPartOf": {
+    "@type": "Blog",
+    "@id": "https://www.lantro.example/#blog"
+  },
+  "about": {
+    "@type": "Movie",
+    "name": "Men",
+    "dateCreated": "2022",
+    "duration": "PT100M",
+    "genre": [
+      "Horror",
+      "Folk horror"
+    ],
+    "director": {
+      "@type": "Person",
+      "name": "Alex Garland"
+    },
+    "actor": [
+      {
+        "@type": "Person",
+        "name": "Jessie Buckley"
+      },
+      {
+        "@type": "Person",
+        "name": "Rory Kinnear"
+      },
+      {
+        "@type": "Person",
+        "name": "Paapa Essiedu"
+      }
+    ]
+  }
+}
+</script>
+
+<script src="../assets/js/catalog.js" defer></script>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+
+<title>Bones and All — L&#x27;Antro</title>
+<meta name="description" content="Recensione di Bones and All (2022) di Luca Guadagnino: America, anni Ottanta. Una diciottenne divorata da una fame cannibale parte in cerca della madre e incontra un ragazzo come lei. Luca Guadagnino fonde road…">
+<link rel="canonical" href="https://www.lantro.example/movies/bones-and-all.html">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="L'Antro">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Bones and All — L&#x27;Antro">
+<meta property="og:description" content="Recensione di Bones and All (2022) di Luca Guadagnino: America, anni Ottanta. Una diciottenne divorata da una fame cannibale parte in cerca della madre e incontra un ragazzo come lei. Luca Guadagnino fonde road…">
+<meta property="og:image" content="https://www.lantro.example/img/bones_and_all_sfondo.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="32x32" href="../img/logo/logo-32.png">
+<link rel="apple-touch-icon" href="../img/logo/logo-180.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="L&#x27;Antro — Recensioni" href="../feed.xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap">
+
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Salta al contenuto</a>
+
+<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-camera" viewBox="0 0 32 24">
+    <rect x="0" y="2" width="21" height="20" rx="3" fill="currentColor"/>
+    <path d="M23 10l9-6v16l-9-6z" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-close" viewBox="0 0 24 24">
+    <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24">
+    <path d="M4 20l1-4.5L15.5 5A2.1 2.1 0 0 1 18.5 8L8 18.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24">
+    <path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24">
+    <path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24">
+    <path d="M9 4H4v5M15 4h5v5M15 20h5v-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header is-solid" id="header">
+  <div class="container site-header__inner">
+
+    <a class="logo" href="../index.html" aria-label="L'Antro — home">
+      <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+      <span class="logo__text"><strong>L'</strong>Antro</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigazione principale">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="../index.html#home">Home</a></li>
+        <li><a class="nav__link is-active" href="../recensioni.html" aria-current="page">Recensioni</a></li>
+        <li><a class="nav__link" href="../archivio.html">Archivio</a></li>
+        <li><a class="nav__link" href="../registi.html">Registi</a></li>
+        <li><a class="nav__link" href="../gallery.html">Gallery</a></li>
+        <li><a class="nav__link" href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <button class="icon-btn" id="searchToggle" type="button"
+              aria-label="Apri la ricerca" aria-expanded="false" aria-controls="searchPanel">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"></use></svg>
+      </button>
+      <button class="burger" id="burger" type="button"
+              aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Pannello di ricerca -->
+  <div class="search-panel" id="searchPanel" hidden>
+    <div class="container search-panel__inner">
+      <form class="search-form" role="search" id="searchForm" method="get" action="../recensioni.html">
+        <svg class="search-form__icon" width="20" height="20" aria-hidden="true"><use href="#i-search"></use></svg>
+        <label class="visually-hidden" for="searchInput">Cerca una recensione</label>
+        <input class="search-form__input" id="searchInput" name="q" type="search"
+               placeholder="Cerca un film, un regista, un genere…" autocomplete="off">
+        <button class="icon-btn search-form__close" id="searchClose" type="button" aria-label="Chiudi la ricerca">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </form>
+      <p class="search-panel__hint" id="searchStatus" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</header>
+
+<div class="read-progress" id="readProgress" aria-hidden="true"><span></span></div>
+
+<main id="main">
+<article class="article">
+
+  <!-- ---------- Testata ---------- -->
+  <header class="article__head">
+    <div class="container article__head-inner">
+      <nav class="crumbs" aria-label="Percorso">
+        <a href="../index.html">Home</a> <span aria-hidden="true">/</span>
+        <a href="../recensioni.html">Recensioni</a> <span aria-hidden="true">/</span>
+        <span aria-current="page">Bones and All</span>
+      </nav>
+
+      <p class="badge badge--static">Cannibali</p>
+
+      <h1 class="article__title">Bones and All</h1>
+
+      <p class="article__standfirst">
+        America, anni Ottanta. Una diciottenne divorata da una fame cannibale parte in cerca della madre e incontra un ragazzo come lei. Luca Guadagnino fonde road movie, storia d&#x27;amore e horror in un film coerente e struggente, a tratti dispersivo.
+      </p>
+
+      <p class="article__meta">
+        <span class="meta-item">
+          <svg class="ico-red" width="18" height="18" aria-hidden="true"><use href="#i-pen"></use></svg>
+          di <strong>Paolo M.</strong>
+        </span>
+        <span class="dot" aria-hidden="true"></span>
+        <time datetime="2024-03-31">31 marzo 2024</time>
+        <span class="dot" aria-hidden="true"></span>
+        <span class="meta-item">7 min di lettura</span>
+      </p>
+      <div class="share" role="group" aria-label="Condividi la recensione">
+        <span class="share__label">Condividi</span>
+        <a class="share__btn" data-share="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="share__btn" data-share="x" href="#" target="_blank" rel="noopener">X</a>
+        <a class="share__btn" data-share="facebook" href="#" target="_blank" rel="noopener">Facebook</a>
+        <button class="share__btn" data-share="copy" type="button">Copia link</button>
+      </div>
+    </div>
+  </header>
+
+  <figure class="article__hero" style="background-image:url('../img/bones_and_all_sfondo.webp')">
+    <img src="../img/bones_and_all_sfondo.webp"
+         alt="Bones and All (Luca Guadagnino, 2022)" width="1280" height="720" fetchpriority="high" decoding="async">
+  </figure>
+
+  <!-- ---------- Corpo ---------- -->
+  <div class="container article__layout">
+
+    <div class="article__body">
+
+      <p>
+        Una ragazza nuova in città, una scuola di provincia, un invito a dormire da un&#x27;amica. Sul pavimento della cameretta le ragazze si dipingono le unghie, ridono, si confidano; poi Maren prende la mano della compagna, la guarda come si guarda una cosa preziosa, e le stacca un dito con un morso. Bones and All, che Luca Guadagnino ha diretto nel 2022 adattando con lo sceneggiatore David Kajganich (già suo collaboratore in A Bigger Splash e Suspiria) il romanzo omonimo di Camille DeAngelis, comincia con questo gesto: un atto di intimità che diventa, senza soluzione di continuità, un atto di violenza. Siamo nell&#x27;America degli anni Ottanta, quella di Reagan, delle cittadine di provincia e delle strade statali, e il film, presentato in concorso alla Mostra di Venezia, dove ha vinto il Leone d&#x27;argento per la regia e il premio Marcello Mastroianni per Taylor Russell, è insieme un road movie, un racconto di formazione, una storia d&#x27;amore e un horror cannibale. Messa così sembra una contraddizione. Vedremo che non lo è.
+      </p>
+
+      <p>
+        Maren Yearly (Taylor Russell) ha diciotto anni appena compiuti e vive in Virginia con il padre (André Holland), un uomo stanco che ha passato la vita a proteggerla e a coprirla, cambiando casa ogni volta che la figlia cedeva alla sua fame. Dopo l&#x27;episodio del pigiama party padre e figlia fuggono di nuovo, ma stavolta qualcosa si spezza: una mattina Maren si sveglia e il padre non c&#x27;è più. Le ha lasciato un po&#x27; di denaro, il certificato di nascita e una cassetta registrata in cui le racconta, con voce piana, la sua infanzia e i suoi delitti, e le confessa di non farcela più. Sul certificato c&#x27;è il nome di una madre che Maren non ha mai conosciuto, e un luogo di nascita nel Minnesota.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/bones_and_all_01.webp"
+             alt="Maren seduta sul cofano di un&#x27;auto in una strada di provincia, sotto lo sguardo di una…" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Maren Yearly (Taylor Russell) seduta sul cofano di un&#x27;auto in una strada di provincia, adolescente qualunque soltanto in apparenza.</figcaption>
+      </figure>
+
+      <p>
+        Comincia il viaggio. Maren sale su un autobus Greyhound con il walkman nelle orecchie e la voce del padre in cuffia, e attraversa un&#x27;America di stazioni di servizio, motel, supermarket e campi di granturco. La fotografia di Arseni Khachaturan lavora su una luce naturale, polverosa, mai patinata, e la musica di Trent Reznor e Atticus Ross accompagna il viaggio con chitarre acustiche e accordi sospesi più che con le tensioni dell&#x27;horror. È in una cittadina dell&#x27;Ohio che Maren fa il primo incontro decisivo: un uomo anziano dall&#x27;aria mite e un po&#x27; stralunata, che le si avvicina perché l&#x27;ha &quot;fiutata&quot;.
+      </p>
+
+      <figure class="article__figure article__figure--wide">
+        <img src="../img/bones_and_all_02.webp"
+             alt="Maren sull&#x27;autobus, le cuffie del walkman sulle orecchie e lo sguardo fisso fuori dal…" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>Maren sull&#x27;autobus con il walkman che le ripete la voce del padre: comincia il viaggio attraverso l&#x27;America.</figcaption>
+      </figure>
+
+      <p>
+        L&#x27;uomo si chiama Sully (Mark Rylance) ed è, come lei, un &quot;mangiatore&quot;. È lui a spiegarle le regole di un mondo di cui Maren non sapeva nulla: quelli come loro si riconoscono dall&#x27;odore, possono resistere alla fame per un po&#x27; ma non per sempre, e un vero mangiatore non mangia mai un altro mangiatore. Sully ha un codice morale tutto suo (dice di nutrirsi solo di persone che stanno già morendo) e una collezione di trecce di capelli, una per ogni vittima, che porta legate addosso come una reliquia. Mark Rylance lo interpreta con una mitezza che fa più paura di qualunque minaccia, un tono dolce e infantile, una solitudine così profonda da diventare pretesa. Maren capisce in fretta che quell&#x27;uomo vuole qualcosa da lei, e scappa.
+      </p>
+
+      <p>
+        In un supermercato dell&#x27;Indiana incontra Lee (Timothée Chalamet), un ragazzo magro dai capelli tinti di rosso che, sotto i suoi occhi, attira in un corridoio un cliente molesto e lo uccide. Anche Lee è un mangiatore, e anche lui vive per strada, ma a differenza di Sully è giovane, insolente, ferito. I due rubano un furgone e si mettono in viaggio insieme verso il Minnesota, prima con diffidenza, poi con una complicità sempre più tenera. Lee la porta in Kentucky a trovare la sorella minore Kayla (Anna Cobb), che lui protegge con una premura inaspettata; Maren intuisce che dietro la sua fuga da casa c&#x27;è una storia che il ragazzo non vuole raccontare.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/bones_and_all_03.webp"
+             alt="Lee (Timothée Chalamet) affacciato contro il cielo azzurro, i capelli rossi scompigliati…" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>Lee (Timothée Chalamet) si staglia contro il cielo azzurro, capelli rossi e camicia a fiori con le frange da vagabondo.</figcaption>
+      </figure>
+
+      <p>
+        Il viaggio si allunga, le tappe si fanno più cupe. Lungo il fiume, in una notte attorno al fuoco, Maren e Lee incontrano altri due mangiatori, Jake (Michael Stuhlbarg) e Brad (David Gordon Green), ed è Jake, in una scena di un disagio quasi insostenibile, a spiegare il significato del titolo: mangiare qualcuno &quot;con tutte le ossa&quot;, senza lasciare niente, è un&#x27;esperienza che cambia per sempre. Jake, viscido e cordiale, e il compagno che lo segue senza essere nato come loro, sono l&#x27;immagine di dove può portare quella fame quando diventa identità. Poco dopo, a una fiera di paese, Lee uccide un giovane giostraio; nel portafoglio del morto trovano la foto di una famiglia, e Lee, travolto dal rimorso, si chiude in un silenzio che Maren non sa come rompere.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/bones_and_all_04.webp"
+             alt="Lee e Maren seduti sull&#x27;erba di una collina, al tramonto, con la pianura che si stende…" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>La luce del tramonto scalda la pianura mentre Maren guarda Lee, assorto, con le mani ancora sporche.</figcaption>
+      </figure>
+
+      <p>
+        Nelle soste di quel viaggio, nel paesaggio aperto delle Grandi Pianure, Lee le racconta finalmente il suo segreto: il padre, un uomo violento, è stato la sua prima vittima, e lui ha fatto in modo che la sorella non sapesse mai la verità. Maren gli racconta del padre che l&#x27;ha abbandonata. In Minnesota, intanto, trova la nonna materna, che le consegna l&#x27;indirizzo di un istituto psichiatrico. Lì Maren incontra finalmente la madre, Janelle (Chloë Sevigny), che si è divorata le mani per smettere di nuocere agli altri, e che le ha lasciato una lettera: le dice che la sua natura è una condanna, e che dovrebbe uccidersi prima di diventare come lei. Maren fugge, sconvolta, e per un momento si separa anche da Lee, convinta che il loro amore sia solo un altro modo di alimentare la stessa fame. Poi lo ritrova, e i due tornano insieme.
+      </p>
+
+      <figure class="article__figure article__figure--wide">
+        <img src="../img/bones_and_all_05.webp"
+             alt="Fronte contro fronte, nella luce rosata della sera" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption>Fronte contro fronte nella luce rosata della sera, Maren e Lee sembrano trasformare la fame in tenerezza.</figcaption>
+      </figure>
+
+      <details class="spoiler">
+        <summary class="spoiler__summary">
+          <span class="spoiler__icon" aria-hidden="true">!</span>
+          <span class="spoiler__text">
+            <strong>La seconda parte contiene spoiler</strong>
+            <small>Da qui in avanti si rivela il finale. Tocca per continuare a leggere.</small>
+          </span>
+        </summary>
+        <div class="spoiler__body">
+
+      <p>
+        Maren e Lee si stabiliscono in un piccolo appartamento nel Michigan, cercano un lavoro, provano a vivere come una coppia normale senza mangiare nessuno. È una parentesi luminosa, quasi irreale, e dura poco: una sera Sully si fa trovare dentro casa, ad aspettare Maren, ossessionato dal rifiuto che lei gli ha opposto. Ne nasce una lotta furiosa; Lee arriva in tempo, i due uccidono Sully, ma Lee è ferito a morte. Sanguinante sul pavimento, chiede a Maren di mangiarlo &quot;con tutte le ossa&quot;, perché in quel modo resterà dentro di lei. Maren esita, piange, e alla fine lo fa. L&#x27;ultima immagine riporta i due ragazzi sulla collina, abbracciati nel vento, in un luogo che ormai esiste solo nella memoria di lei.
+      </p>
+
+      <p>
+        A conti fatti, Bones and All è un film costruito su un partito preso preciso: prendere il cannibalismo non come metafora da decifrare ma come condizione da abitare, e raccontarla con gli strumenti del melodramma e del road movie anziché con quelli dell&#x27;horror. La genealogia è evidente (La rabbia giovane di Terrence Malick è il primo titolo che viene in mente, e con esso tutta la tradizione degli amanti in fuga del cinema americano), così come è evidente la continuità con il Guadagnino di Chiamami col tuo nome: anche qui c&#x27;è un desiderio che non può dirsi, anche qui ci sono due giovani che cercano un luogo in cui esistere. Il merito del film sta nel tenere insieme questi registri senza ironia, credendo fino in fondo ai suoi personaggi, e nell&#x27;affidarsi a una Taylor Russell che regge il racconto con uno sguardo fermo, quasi impenetrabile, mentre Chalamet le sta accanto con la grazia nervosa di un divo che si concede volentieri un ruolo da sbandato. Il cannibalismo diventa così il nome di qualunque identità che il mondo considera mostruosa, di qualunque eredità familiare che sembra una condanna (il padre in fuga, la madre senza mani, il padre divorato da Lee), e la domanda del film è se sia possibile amare senza consumare l&#x27;altro. Attenzione, però. Proprio perché vuole essere tante cose insieme, Bones and All a tratti si disperde: alcune tappe del viaggio sono più belle da guardare che necessarie, la metafora resta volutamente aperta fino a sfiorare la vaghezza, e il finale, con quella richiesta di essere divorato, rischia di consegnare allo spettatore un&#x27;immagine più bella che vera, troppo compiaciuta della propria audacia. Resta però l&#x27;impressione di un film che sa che cosa vuole essere e lo persegue con coerenza. Si torna all&#x27;immagine iniziale, alla mano dell&#x27;amica e al morso: in Bones and All l&#x27;intimità e la ferita sono la stessa cosa, e l&#x27;unica salvezza possibile è trovare qualcuno con cui condividere la propria fame. Avercene, di storie d&#x27;amore così poco consolatorie.
+      </p>
+        </div>
+      </details>
+
+      <p class="article__signature">— P. M.</p>
+    </div>
+
+    <!-- ---------- Colonna laterale ---------- -->
+    <aside class="article__aside">
+
+      <figure class="aside-poster">
+        <img src="../img/bones_and_all_poster.webp" alt="Locandina di Bones and All" width="440" height="660" decoding="async">
+        <figcaption>Locandina ufficiale</figcaption>
+      </figure>
+
+      <div class="article__aside-sticky">
+      <div class="filmcard">
+        <h2 class="filmcard__title">La scheda</h2>
+        <dl class="filmcard__list">
+          <dt>Titolo</dt><dd>Bones and All</dd>
+          <dt>Regia</dt><dd>Luca Guadagnino</dd>
+          <dt>Sceneggiatura</dt><dd>David Kajganich</dd>
+          <dt>Anno</dt><dd>2022</dd>
+          <dt>Durata</dt><dd><time datetime="PT131M">131 min</time></dd>
+          <dt>Genere</dt><dd>Drammatico, Horror</dd>
+          <dt>Paese</dt><dd>Italia, Stati Uniti</dd>
+          <dt>Cast</dt><dd>Taylor Russell, Timothée Chalamet, Mark Rylance, Chloë Sevigny, Michael Stuhlbarg, André Holland, David Gordon Green, Jessica Harper</dd>
+          <dt>Musiche</dt><dd>Trent Reznor, Atticus Ross</dd>
+          <dt>Fotografia</dt><dd>Arseni Khachaturan</dd>
+          <dt>Uscita</dt><dd><time datetime="2022-11-23">23 novembre 2022</time> (Italia)</dd>
+        </dl>
+      </div>
+
+      <div class="authorcard">
+        <img class="authorcard__avatar" src="../img/autori/paolo-m.webp" alt="" width="58" height="58" loading="lazy" decoding="async">
+        <div>
+          <p class="authorcard__name">Paolo M.</p>
+          <p class="authorcard__bio">
+            Fondatore e unico autore de L'Antro. Appassionato di cinema horror, scrive per capire come funziona la paura e cosa racconta di noi.
+            <a href="../autori.html">Chi siamo</a>
+          </p>
+        </div>
+      </div>
+      </div>
+
+    </aside>
+  </div>
+
+  <!-- ---------- Precedente / successiva ---------- -->
+  <nav class="container postnav" aria-label="Recensioni vicine">
+    <a class="postnav__link postnav__link--prev" href="barbarian.html">
+      <img src="../img/barbarian_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>← Recensione precedente</small><strong>Barbarian</strong></span>
+    </a>
+    <a class="postnav__link postnav__link--next" href="pearl.html">
+      <img src="../img/pearl_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>Recensione successiva →</small><strong>Pearl</strong></span>
+    </a>
+  </nav>
+
+  <!-- ---------- Correlate ---------- -->
+  <section class="section" aria-labelledby="related-title">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="related-title">Continua a leggere</h2>
+          <p class="section__sub">Tre recensioni dall'archivio, a partire da quelle dello stesso regista.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="../recensioni.html">
+          Tutte le recensioni
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <div class="grid" id="relatedGrid">
+
+        <article class="card">
+          <a class="card__media" href="suspiria.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Possessione e occulto</span>
+            <img src="../img/suspiria_sfondo.webp" alt="Suspiria" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2022-03-31">31 marzo 2022</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="suspiria.html">Suspiria</a></h3>
+          <p class="card__meta"><span>regia di Luca Guadagnino</span><span class="dot" aria-hidden="true"></span><span>2018</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+        <article class="card">
+          <a class="card__media" href="mad-god.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Animazione</span>
+            <img src="../img/mad_god_sfondo.webp" alt="Mad God" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2023-03-28">28 marzo 2023</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="mad-god.html">Mad God</a></h3>
+          <p class="card__meta"><span>regia di Phil Tippett</span><span class="dot" aria-hidden="true"></span><span>2021</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+        <article class="card">
+          <a class="card__media" href="pearl.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Slasher</span>
+            <img src="../img/pearl_sfondo.webp" alt="Pearl" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2024-04-27">27 aprile 2024</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="pearl.html">Pearl</a></h3>
+          <p class="card__meta"><span>regia di Ti West</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</article>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+
+    <div class="site-footer__brand">
+      <a class="logo" href="../index.html" aria-label="L'Antro — home">
+        <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+        <span class="logo__text"><strong>L'</strong>Antro</span>
+      </a>
+      <p class="site-footer__about">
+        Recensioni di cinema scritte, senza fretta.
+        Un posto buio dove si parla di film per esteso.
+      </p>
+    </div>
+
+    <nav aria-labelledby="f-nav-1">
+      <h2 class="site-footer__title" id="f-nav-1">Esplora</h2>
+      <ul class="site-footer__list">
+        <li><a href="../index.html#home">Home</a></li>
+        <li><a href="../recensioni.html">Recensioni</a></li>
+        <li><a href="../archivio.html">Archivio</a></li>
+        <li><a href="../registi.html">Registi</a></li>
+        <li><a href="../gallery.html">Gallery</a></li>
+        <li><a href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <nav aria-labelledby="f-nav-2">
+      <h2 class="site-footer__title" id="f-nav-2">Ultime recensioni</h2>
+      <ul class="site-footer__list site-footer__list--latest" id="footerLatest">
+        <li><a href="../movies/resident-evil.html">Resident Evil <span>2026</span></a></li>
+        <li><a href="../movies/backrooms.html">Backrooms <span>2026</span></a></li>
+        <li><a href="../movies/hokum.html">Hokum <span>2026</span></a></li>
+        <li><a href="../movies/send-help.html">Send Help <span>2026</span></a></li>
+      </ul>
+    </nav>
+
+    <div>
+      <h2 class="site-footer__title">Resta aggiornato</h2>
+      <p class="site-footer__about">Una nuova recensione al mese, nell'ultima settimana del mese.</p>
+      <a class="btn btn--ghost btn--sm" href="../feed.xml">
+        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="2.2" fill="currentColor"/><path d="M3 10.5a10.5 10.5 0 0 1 10.5 10.5M3 3.5A17.5 17.5 0 0 1 20.5 21" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        Feed RSS
+      </a>
+    </div>
+
+  </div>
+  <div class="container site-footer__bottom">
+    <p>© <span id="year">2026</span> L'Antro. Testi di Paolo M., tutti i diritti riservati.</p>
+    <p class="site-footer__legal">Locandine e fotogrammi appartengono ai rispettivi aventi diritto e sono riprodotti a scopo di critica e discussione.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Torna in cima" hidden>
+  <svg width="20" height="20" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Bones and All",
+  "description": "Recensione di Bones and All (2022) di Luca Guadagnino: America, anni Ottanta. Una diciottenne divorata da una fame cannibale parte in cerca della madre e incontra un ragazzo come lei. Luca Guadagnino fonde road…",
+  "inLanguage": "it-IT",
+  "datePublished": "2024-03-31",
+  "dateModified": "2024-03-31",
+  "image": "https://www.lantro.example/img/bones_and_all_sfondo.webp",
+  "author": {
+    "@type": "Person",
+    "name": "Paolo M."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "L'Antro"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.lantro.example/movies/bones-and-all.html"
+  },
+  "isPartOf": {
+    "@type": "Blog",
+    "@id": "https://www.lantro.example/#blog"
+  },
+  "about": {
+    "@type": "Movie",
+    "name": "Bones and All",
+    "dateCreated": "2022",
+    "duration": "PT131M",
+    "genre": [
+      "Drammatico",
+      "Horror"
+    ],
+    "director": {
+      "@type": "Person",
+      "name": "Luca Guadagnino"
+    },
+    "actor": [
+      {
+        "@type": "Person",
+        "name": "Taylor Russell"
+      },
+      {
+        "@type": "Person",
+        "name": "Timothée Chalamet"
+      },
+      {
+        "@type": "Person",
+        "name": "Mark Rylance"
+      },
+      {
+        "@type": "Person",
+        "name": "Chloë Sevigny"
+      }
+    ]
+  }
+}
+</script>
+
+<script src="../assets/js/catalog.js" defer></script>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

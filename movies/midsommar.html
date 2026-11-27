@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+
+<title>Midsommar — L&#x27;Antro</title>
+<meta name="description" content="Recensione di Midsommar (2019) di Ari Aster: Dopo un lutto devastante, Dani segue il fidanzato in Svezia, a una festa di mezza estate che si celebra ogni novant&#x27;anni. Ari Aster traveste da folk horror la…">
+<link rel="canonical" href="https://www.lantro.example/movies/midsommar.html">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="L'Antro">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Midsommar — L&#x27;Antro">
+<meta property="og:description" content="Recensione di Midsommar (2019) di Ari Aster: Dopo un lutto devastante, Dani segue il fidanzato in Svezia, a una festa di mezza estate che si celebra ogni novant&#x27;anni. Ari Aster traveste da folk horror la…">
+<meta property="og:image" content="https://www.lantro.example/img/midsommar_sfondo.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="32x32" href="../img/logo/logo-32.png">
+<link rel="apple-touch-icon" href="../img/logo/logo-180.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="L&#x27;Antro — Recensioni" href="../feed.xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap">
+
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Salta al contenuto</a>
+
+<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-camera" viewBox="0 0 32 24">
+    <rect x="0" y="2" width="21" height="20" rx="3" fill="currentColor"/>
+    <path d="M23 10l9-6v16l-9-6z" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-close" viewBox="0 0 24 24">
+    <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24">
+    <path d="M4 20l1-4.5L15.5 5A2.1 2.1 0 0 1 18.5 8L8 18.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24">
+    <path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24">
+    <path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24">
+    <path d="M9 4H4v5M15 4h5v5M15 20h5v-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header is-solid" id="header">
+  <div class="container site-header__inner">
+
+    <a class="logo" href="../index.html" aria-label="L'Antro — home">
+      <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+      <span class="logo__text"><strong>L'</strong>Antro</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigazione principale">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="../index.html#home">Home</a></li>
+        <li><a class="nav__link is-active" href="../recensioni.html" aria-current="page">Recensioni</a></li>
+        <li><a class="nav__link" href="../archivio.html">Archivio</a></li>
+        <li><a class="nav__link" href="../registi.html">Registi</a></li>
+        <li><a class="nav__link" href="../gallery.html">Gallery</a></li>
+        <li><a class="nav__link" href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <button class="icon-btn" id="searchToggle" type="button"
+              aria-label="Apri la ricerca" aria-expanded="false" aria-controls="searchPanel">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"></use></svg>
+      </button>
+      <button class="burger" id="burger" type="button"
+              aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Pannello di ricerca -->
+  <div class="search-panel" id="searchPanel" hidden>
+    <div class="container search-panel__inner">
+      <form class="search-form" role="search" id="searchForm" method="get" action="../recensioni.html">
+        <svg class="search-form__icon" width="20" height="20" aria-hidden="true"><use href="#i-search"></use></svg>
+        <label class="visually-hidden" for="searchInput">Cerca una recensione</label>
+        <input class="search-form__input" id="searchInput" name="q" type="search"
+               placeholder="Cerca un film, un regista, un genere…" autocomplete="off">
+        <button class="icon-btn search-form__close" id="searchClose" type="button" aria-label="Chiudi la ricerca">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </form>
+      <p class="search-panel__hint" id="searchStatus" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</header>
+
+<div class="read-progress" id="readProgress" aria-hidden="true"><span></span></div>
+
+<main id="main">
+<article class="article">
+
+  <!-- ---------- Testata ---------- -->
+  <header class="article__head">
+    <div class="container article__head-inner">
+      <nav class="crumbs" aria-label="Percorso">
+        <a href="../index.html">Home</a> <span aria-hidden="true">/</span>
+        <a href="../recensioni.html">Recensioni</a> <span aria-hidden="true">/</span>
+        <span aria-current="page">Midsommar</span>
+      </nav>
+
+      <p class="badge badge--static">Folk horror</p>
+
+      <h1 class="article__title">Midsommar</h1>
+
+      <p class="article__standfirst">
+        Dopo un lutto devastante, Dani segue il fidanzato in Svezia, a una festa di mezza estate che si celebra ogni novant&#x27;anni. Ari Aster traveste da folk horror la fine di una relazione: lungo e programmatico, ma con una Florence Pugh straordinaria.
+      </p>
+
+      <p class="article__meta">
+        <span class="meta-item">
+          <svg class="ico-red" width="18" height="18" aria-hidden="true"><use href="#i-pen"></use></svg>
+          di <strong>Paolo M.</strong>
+        </span>
+        <span class="dot" aria-hidden="true"></span>
+        <time datetime="2022-06-27">27 giugno 2022</time>
+        <span class="dot" aria-hidden="true"></span>
+        <span class="meta-item">7 min di lettura</span>
+      </p>
+      <div class="share" role="group" aria-label="Condividi la recensione">
+        <span class="share__label">Condividi</span>
+        <a class="share__btn" data-share="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="share__btn" data-share="x" href="#" target="_blank" rel="noopener">X</a>
+        <a class="share__btn" data-share="facebook" href="#" target="_blank" rel="noopener">Facebook</a>
+        <button class="share__btn" data-share="copy" type="button">Copia link</button>
+      </div>
+    </div>
+  </header>
+
+  <figure class="article__hero" style="background-image:url('../img/midsommar_sfondo.webp')">
+    <img src="../img/midsommar_sfondo.webp"
+         alt="Midsommar (Ari Aster, 2019)" width="1000" height="563" fetchpriority="high" decoding="async">
+  </figure>
+
+  <!-- ---------- Corpo ---------- -->
+  <div class="container article__layout">
+
+    <div class="article__body">
+
+      <p>
+        Prima ancora che compaia un attore, prima di una battuta o di uno stacco di montaggio, Midsommar (2019) mostra un dipinto. Una lunga tela in stile naïf, aperta da un sipario, che racconta per quadri successivi la storia che stiamo per vedere: un inverno di lutto, un viaggio, una festa sotto il sole, un fuoco. Chi guarda con attenzione ha già tutto, fin dal primo minuto. È il secondo lungometraggio di Ari Aster, che l&#x27;anno precedente aveva scosso il pubblico dell&#x27;horror con Hereditary, e conferma un&#x27;idea di cinema in cui la sorpresa conta meno della necessità: le cose accadono perché erano scritte (e dipinte) fin dall&#x27;inizio. Prodotto da A24 e girato in Ungheria, il film trasloca il folk horror alla The Wicker Man nella luce bianca e ininterrotta dell&#x27;estate scandinava, dove il buio, semplicemente, non arriva.
+      </p>
+
+      <p>
+        Il prologo, però, è invernale e livido. Dani Ardor (Florence Pugh) è una studentessa americana divorata dall&#x27;ansia per la sorella Terri, che soffre di disturbo bipolare e le ha appena mandato un messaggio inquietante. Il fidanzato, Christian (Jack Reynor), la ascolta al telefono con la pazienza svogliata di chi sta già cercando l&#x27;uscita: gli amici Mark (Will Poulter) e Josh (William Jackson Harper) lo spingono da tempo a lasciarla. Poi arriva la notizia. Terri si è tolta la vita e ha ucciso i genitori saturando la casa con i gas di scarico dell&#x27;auto. Aster mette in scena la tragedia con una freddezza quasi documentaria, e l&#x27;urlo di Dani, soffocato tra le braccia di Christian, è il primo dei molti pianti su cui il film costruirà il proprio ingranaggio narrativo.
+      </p>
+
+      <p>
+        Qualche mese dopo, Christian non ha ancora trovato il coraggio di andarsene. Ha però dimenticato di dire a Dani che partirà per la Svezia con Mark, Josh e Pelle (Vilhelm Blomgren), un compagno di studi svedese che li ha invitati nella comunità in cui è cresciuto, l&#x27;Hårga, nella regione dello Hälsingland, per una festa di mezza estate che si celebra soltanto ogni novant&#x27;anni. Josh, che studia antropologia, ci vede l&#x27;argomento perfetto per la tesi; Mark ci vede soprattutto le ragazze svedesi. Scoperta la cosa, Dani si offende, Christian si scusa, e per senso di colpa la invita. Il viaggio comincia così, con un invito fatto controvoglia e accettato per disperazione.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/midsommar_01.webp"
+             alt="Dani, Christian e i compagni di viaggio, zaini in spalla, all&#x27;ingresso della comunità" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Dani (Florence Pugh) e Christian (Jack Reynor) arrivano zaino in spalla alla comunità svedese, lo sguardo in alto come turisti.</figcaption>
+      </figure>
+
+      <p>
+        L&#x27;arrivo è dolce e sbilenco. Nel prato che precede il villaggio i ragazzi assumono funghi allucinogeni, e per Dani l&#x27;esperienza si trasforma in un piccolo incubo: l&#x27;erba che le cresce tra le dita, il ricordo della sorella che riaffiora. Poi l&#x27;Hårga si apre davanti a loro, con le sue costruzioni di legno decorate di rune e pitture, le lunghe tavolate all&#x27;aperto, gli abitanti vestiti di bianco con ricami floreali. Con loro c&#x27;è anche una coppia di inglesi, Connie (Ellora Torchia) e Simon (Archie Madekwe), invitati da Ingemar, un &quot;fratello&quot; di Pelle. Sono le nove di sera e il sole è ancora alto. La macchina da presa di Aster e del direttore della fotografia Pawel Pogorzelski si muove lenta, simmetrica, spesso dall&#x27;alto, come se osservasse un plastico.
+      </p>
+
+      <figure class="article__figure article__figure--wide">
+        <img src="../img/midsommar_02.webp"
+             alt="La comunità dell&#x27;Hårga nei suoi abiti ricamati, le braccia aperte in un gesto di…" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Gli abiti ricamati e le braccia aperte dell&#x27;Hårga compongono un&#x27;accoglienza luminosa che somiglia già a un abbraccio senza via d&#x27;uscita.</figcaption>
+      </figure>
+
+      <p>
+        Il primo vero rito incrina la cartolina. Due anziani della comunità, arrivati al settantaduesimo anno, salgono su una rupe e si gettano nel vuoto, davanti a tutti: è l&#x27;ättestupa, spiegano, il modo in cui l&#x27;Hårga chiude il ciclo della vita. La donna muore sul colpo; l&#x27;uomo sopravvive con le gambe spezzate, e la comunità ne imita i lamenti finché qualcuno non lo finisce con un maglio. Connie e Simon vogliono andarsene, e poco dopo spariscono, prima lui, poi lei, ciascuno con una spiegazione rassicurante. I ragazzi americani restano, ognuno per la propria ragione: Josh per la tesi, Christian, che di argomenti non ne ha, per contendergliela, Dani perché non ha un altro posto dove stare. Josh si interessa al Rubi Radr, il libro sacro della comunità, scritto dall&#x27;oracolo Ruben, un ragazzo deforme nato, per scelta, da un incesto. Mark, che ha orinato distrattamente su un albero consacrato agli antenati, viene attirato altrove da una ragazza e non si vede più. Josh, sorpreso di notte a fotografare il libro, fa la stessa fine.
+      </p>
+
+      <p>
+        Intanto la giovane Maja (Isabelle Grill) ha messo gli occhi su Christian e lo corteggia secondo le regole della comunità: una runa d&#x27;amore nascosta sotto il letto, un pelo pubico cucinato in un dolce, una bevanda dal colore stranamente scuro. Dani, invece, viene trascinata nella danza attorno al palo di maggio, una gara di resistenza tra le ragazze dell&#x27;Hårga, e la vince. È incoronata Regina di Maggio, sommersa di fiori, portata in trionfo, celebrata come una di loro. Nello stesso momento Christian, drogato, viene condotto in una capanna dove si unisce a Maja in un accoppiamento rituale, circondato da donne nude che cantano e ansimano all&#x27;unisono.
+      </p>
+
+      <details class="spoiler">
+        <summary class="spoiler__summary">
+          <span class="spoiler__icon" aria-hidden="true">!</span>
+          <span class="spoiler__text">
+            <strong>La seconda parte contiene spoiler</strong>
+            <small>Da qui in avanti si rivela il finale. Tocca per continuare a leggere.</small>
+          </span>
+        </summary>
+        <div class="spoiler__body">
+
+      <p>
+        Dani scopre tutto guardando attraverso il buco della serratura. Corre via, crolla, e le ragazze della comunità la circondano e piangono con lei, urlano con lei, respirano con lei, amplificandone il dolore fino a trasformarlo in un coro. È la scena chiave del film, e Florence Pugh la attraversa con una disperazione animale che non ha nulla di recitato.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/midsommar_03.webp"
+             alt="Dani crolla e le donne dell&#x27;Hårga piangono insieme a lei" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Dani crolla e le donne dell&#x27;Hårga urlano insieme a lei: il suo dolore, finalmente, trova un&#x27;eco.</figcaption>
+      </figure>
+
+      <p>
+        Christian, nudo e stordito, fugge per il villaggio e trova i resti dei compagni scomparsi, finché qualcuno non gli soffia in faccia una polvere che lo paralizza. Il rituale ha bisogno di nove vittime: quattro offerte dalla comunità e quattro forestiere, già procurate. La nona spetta alla Regina di Maggio, che deve scegliere tra un membro dell&#x27;Hårga estratto a sorte e Christian.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/midsommar_04.webp"
+             alt="Un corpo nudo disteso sulle assi, in soggettiva, e una figura in tunica che lo osserva…" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>La soggettiva dal pavimento e la figura in tunica sulla soglia illuminata: all&#x27;Hårga nessuno resta mai davvero solo.</figcaption>
+      </figure>
+
+      <p>
+        Dani sceglie Christian. Il ragazzo, ancora paralizzato, viene cucito dentro la carcassa sventrata di un orso e collocato nel tempio giallo a forma di triangolo, accanto ai corpi delle altre vittime e ai due volontari dell&#x27;Hårga. Il tempio brucia. Gli abitanti, di fronte alle fiamme, imitano le urla dei loro fratelli che muoiono, come avevano fatto con l&#x27;anziano sulla rupe. Dani, avvolta nel suo enorme abito di fiori, guarda il fuoco piangendo; poi, lentamente, il pianto si scioglie in un sorriso.
+      </p>
+
+      <figure class="article__figure article__figure--wide">
+        <img src="../img/midsommar_05.webp"
+             alt="Dani, Regina di Maggio con la corona di fiori" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Incoronata di fiori, Dani sorride in un primo piano che lascia allo spettatore tutto il peso del giudizio.</figcaption>
+      </figure>
+
+      <p>
+        Lo ha detto più o meno chiunque, e per una volta la formula è giusta: Midsommar è un film sulla fine di una relazione travestito da folk horror, e il vero orrore non sta nei sacrifici ma in quello che Dani non riceve da Christian e riceve invece dall&#x27;Hårga, cioè l&#x27;essere ascoltata. Il pianto collettivo della terza parte è il rovescio esatto dell&#x27;urlo soffocato del prologo, e il film ruota tutto attorno a questa simmetria: il lutto non elaborato trova finalmente una comunità che lo accoglie, al prezzo di un&#x27;adesione totale. Qui sta l&#x27;intelligenza di Aster, che come in Hereditary parte da un trauma familiare e approda a una setta, ma questa volta rovescia il punto di vista: là la famiglia era la preda del culto, qui il culto è la famiglia che Dani non ha più. Rispetto a The Wicker Man (1973), che resta il modello dichiarato, il film sposta il baricentro dal poliziotto puritano messo alla berlina alla donna ferita che trova casa, e il finale diventa per questo profondamente ambiguo: liberazione o indottrinamento? Catarsi o cattura? Aster non scioglie il nodo, e fa bene. Detto questo, i limiti ci sono, e non sono piccoli. Il film è lungo (quasi due ore e mezza nella versione per le sale, ancora di più nel director&#x27;s cut), e la sua stessa programmaticità, il dipinto iniziale, i murales che anticipano ogni rito, toglie quasi del tutto la suspense, sostituendola con un&#x27;attesa estetizzante che a tratti si compiace di sé. I tre amici americani, poi, sono poco più che bersagli: lo sciocco, l&#x27;ambizioso, l&#x27;egoista, sacrificati sull&#x27;altare della tesi con un sarcasmo che li rende antipatici prima ancora che vittime. Resta però un impianto registico di rara coerenza, una fotografia che fa del sole una minaccia e una Florence Pugh straordinaria, che porta sulle spalle il film intero. E resta quel sorriso finale, che riporta al dipinto dell&#x27;inizio: sapevamo già tutto, eppure non eravamo pronti. Il punto è proprio questo.
+      </p>
+        </div>
+      </details>
+
+      <p class="article__signature">— P. M.</p>
+    </div>
+
+    <!-- ---------- Colonna laterale ---------- -->
+    <aside class="article__aside">
+
+      <figure class="aside-poster">
+        <img src="../img/midsommar_poster.webp" alt="Locandina di Midsommar" width="440" height="660" decoding="async">
+        <figcaption>Locandina ufficiale</figcaption>
+      </figure>
+
+      <div class="article__aside-sticky">
+      <div class="filmcard">
+        <h2 class="filmcard__title">La scheda</h2>
+        <dl class="filmcard__list">
+          <dt>Titolo</dt><dd>Midsommar</dd>
+          <dt>Regia</dt><dd>Ari Aster</dd>
+          <dt>Sceneggiatura</dt><dd>Ari Aster</dd>
+          <dt>Anno</dt><dd>2019</dd>
+          <dt>Durata</dt><dd><time datetime="PT148M">148 min</time></dd>
+          <dt>Genere</dt><dd>Folk horror, Drammatico</dd>
+          <dt>Paese</dt><dd>Stati Uniti, Svezia</dd>
+          <dt>Cast</dt><dd>Florence Pugh, Jack Reynor, William Jackson Harper, Will Poulter, Vilhelm Blomgren, Archie Madekwe, Ellora Torchia, Gunnel Fred</dd>
+          <dt>Musiche</dt><dd>Bobby Krlic</dd>
+          <dt>Fotografia</dt><dd>Pawel Pogorzelski</dd>
+          <dt>Uscita</dt><dd><time datetime="2019-07-03">3 luglio 2019</time> (USA)</dd>
+        </dl>
+      </div>
+
+      <div class="authorcard">
+        <img class="authorcard__avatar" src="../img/autori/paolo-m.webp" alt="" width="58" height="58" loading="lazy" decoding="async">
+        <div>
+          <p class="authorcard__name">Paolo M.</p>
+          <p class="authorcard__bio">
+            Fondatore e unico autore de L'Antro. Appassionato di cinema horror, scrive per capire come funziona la paura e cosa racconta di noi.
+            <a href="../autori.html">Chi siamo</a>
+          </p>
+        </div>
+      </div>
+      </div>
+
+    </aside>
+  </div>
+
+  <!-- ---------- Precedente / successiva ---------- -->
+  <nav class="container postnav" aria-label="Recensioni vicine">
+    <a class="postnav__link postnav__link--prev" href="the-lighthouse.html">
+      <img src="../img/the_lighthouse_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>← Recensione precedente</small><strong>The Lighthouse</strong></span>
+    </a>
+    <a class="postnav__link postnav__link--next" href="scary-stories-to-tell-in-the-dark.html">
+      <img src="../img/scary_stories_to_tell_in_the_dark_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>Recensione successiva →</small><strong>Scary Stories to Tell in the Dark</strong></span>
+    </a>
+  </nav>
+
+  <!-- ---------- Correlate ---------- -->
+  <section class="section" aria-labelledby="related-title">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="related-title">Continua a leggere</h2>
+          <p class="section__sub">Tre recensioni dall'archivio, a partire da quelle dello stesso regista.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="../recensioni.html">
+          Tutte le recensioni
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <div class="grid" id="relatedGrid">
+
+        <article class="card">
+          <a class="card__media" href="hereditary.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Possessione e occulto</span>
+            <img src="../img/hereditary_sfondo.webp" alt="Hereditary" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2021-11-29">29 novembre 2021</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="hereditary.html">Hereditary</a></h3>
+          <p class="card__meta"><span>regia di Ari Aster</span><span class="dot" aria-hidden="true"></span><span>2018</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+        <article class="card">
+          <a class="card__media" href="the-visit.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Psicologico</span>
+            <img src="../img/the_visit_sfondo.webp" alt="The Visit" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2020-10-29">29 ottobre 2020</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="the-visit.html">The Visit</a></h3>
+          <p class="card__meta"><span>regia di M. Night Shyamalan</span><span class="dot" aria-hidden="true"></span><span>2015</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+        <article class="card">
+          <a class="card__media" href="it-follows.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Soprannaturale</span>
+            <img src="../img/it_follows_sfondo.webp" alt="It Follows" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2020-07-25">25 luglio 2020</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="it-follows.html">It Follows</a></h3>
+          <p class="card__meta"><span>regia di David Robert Mitchell</span><span class="dot" aria-hidden="true"></span><span>2014</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</article>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+
+    <div class="site-footer__brand">
+      <a class="logo" href="../index.html" aria-label="L'Antro — home">
+        <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+        <span class="logo__text"><strong>L'</strong>Antro</span>
+      </a>
+      <p class="site-footer__about">
+        Recensioni di cinema scritte, senza fretta.
+        Un posto buio dove si parla di film per esteso.
+      </p>
+    </div>
+
+    <nav aria-labelledby="f-nav-1">
+      <h2 class="site-footer__title" id="f-nav-1">Esplora</h2>
+      <ul class="site-footer__list">
+        <li><a href="../index.html#home">Home</a></li>
+        <li><a href="../recensioni.html">Recensioni</a></li>
+        <li><a href="../archivio.html">Archivio</a></li>
+        <li><a href="../registi.html">Registi</a></li>
+        <li><a href="../gallery.html">Gallery</a></li>
+        <li><a href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <nav aria-labelledby="f-nav-2">
+      <h2 class="site-footer__title" id="f-nav-2">Ultime recensioni</h2>
+      <ul class="site-footer__list site-footer__list--latest" id="footerLatest">
+        <li><a href="../movies/resident-evil.html">Resident Evil <span>2026</span></a></li>
+        <li><a href="../movies/backrooms.html">Backrooms <span>2026</span></a></li>
+        <li><a href="../movies/hokum.html">Hokum <span>2026</span></a></li>
+        <li><a href="../movies/send-help.html">Send Help <span>2026</span></a></li>
+      </ul>
+    </nav>
+
+    <div>
+      <h2 class="site-footer__title">Resta aggiornato</h2>
+      <p class="site-footer__about">Una nuova recensione al mese, nell'ultima settimana del mese.</p>
+      <a class="btn btn--ghost btn--sm" href="../feed.xml">
+        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="2.2" fill="currentColor"/><path d="M3 10.5a10.5 10.5 0 0 1 10.5 10.5M3 3.5A17.5 17.5 0 0 1 20.5 21" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        Feed RSS
+      </a>
+    </div>
+
+  </div>
+  <div class="container site-footer__bottom">
+    <p>© <span id="year">2026</span> L'Antro. Testi di Paolo M., tutti i diritti riservati.</p>
+    <p class="site-footer__legal">Locandine e fotogrammi appartengono ai rispettivi aventi diritto e sono riprodotti a scopo di critica e discussione.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Torna in cima" hidden>
+  <svg width="20" height="20" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Midsommar",
+  "description": "Recensione di Midsommar (2019) di Ari Aster: Dopo un lutto devastante, Dani segue il fidanzato in Svezia, a una festa di mezza estate che si celebra ogni novant'anni. Ari Aster traveste da folk horror la…",
+  "inLanguage": "it-IT",
+  "datePublished": "2022-06-27",
+  "dateModified": "2022-06-27",
+  "image": "https://www.lantro.example/img/midsommar_sfondo.webp",
+  "author": {
+    "@type": "Person",
+    "name": "Paolo M."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "L'Antro"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.lantro.example/movies/midsommar.html"
+  },
+  "isPartOf": {
+    "@type": "Blog",
+    "@id": "https://www.lantro.example/#blog"
+  },
+  "about": {
+    "@type": "Movie",
+    "name": "Midsommar",
+    "dateCreated": "2019",
+    "duration": "PT148M",
+    "genre": [
+      "Folk horror",
+      "Drammatico"
+    ],
+    "director": {
+      "@type": "Person",
+      "name": "Ari Aster"
+    },
+    "actor": [
+      {
+        "@type": "Person",
+        "name": "Florence Pugh"
+      },
+      {
+        "@type": "Person",
+        "name": "Jack Reynor"
+      },
+      {
+        "@type": "Person",
+        "name": "William Jackson Harper"
+      },
+      {
+        "@type": "Person",
+        "name": "Will Poulter"
+      }
+    ]
+  }
+}
+</script>
+
+<script src="../assets/js/catalog.js" defer></script>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

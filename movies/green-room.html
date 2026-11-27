@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+
+<title>Green Room — L&#x27;Antro</title>
+<meta name="description" content="Recensione di Green Room (2015) di Jeremy Saulnier: Una band punk squattrinata suona davanti a un pubblico di skinhead e assiste a un omicidio di troppo. Jeremy Saulnier ne ricava un assedio secco e…">
+<link rel="canonical" href="https://www.lantro.example/movies/green-room.html">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="L'Antro">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Green Room — L&#x27;Antro">
+<meta property="og:description" content="Recensione di Green Room (2015) di Jeremy Saulnier: Una band punk squattrinata suona davanti a un pubblico di skinhead e assiste a un omicidio di troppo. Jeremy Saulnier ne ricava un assedio secco e…">
+<meta property="og:image" content="https://www.lantro.example/img/green_room_sfondo.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="32x32" href="../img/logo/logo-32.png">
+<link rel="apple-touch-icon" href="../img/logo/logo-180.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="L&#x27;Antro — Recensioni" href="../feed.xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap">
+
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Salta al contenuto</a>
+
+<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-camera" viewBox="0 0 32 24">
+    <rect x="0" y="2" width="21" height="20" rx="3" fill="currentColor"/>
+    <path d="M23 10l9-6v16l-9-6z" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-close" viewBox="0 0 24 24">
+    <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24">
+    <path d="M4 20l1-4.5L15.5 5A2.1 2.1 0 0 1 18.5 8L8 18.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24">
+    <path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24">
+    <path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24">
+    <path d="M9 4H4v5M15 4h5v5M15 20h5v-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header is-solid" id="header">
+  <div class="container site-header__inner">
+
+    <a class="logo" href="../index.html" aria-label="L'Antro — home">
+      <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+      <span class="logo__text"><strong>L'</strong>Antro</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigazione principale">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="../index.html#home">Home</a></li>
+        <li><a class="nav__link is-active" href="../recensioni.html" aria-current="page">Recensioni</a></li>
+        <li><a class="nav__link" href="../archivio.html">Archivio</a></li>
+        <li><a class="nav__link" href="../registi.html">Registi</a></li>
+        <li><a class="nav__link" href="../gallery.html">Gallery</a></li>
+        <li><a class="nav__link" href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <button class="icon-btn" id="searchToggle" type="button"
+              aria-label="Apri la ricerca" aria-expanded="false" aria-controls="searchPanel">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"></use></svg>
+      </button>
+      <button class="burger" id="burger" type="button"
+              aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Pannello di ricerca -->
+  <div class="search-panel" id="searchPanel" hidden>
+    <div class="container search-panel__inner">
+      <form class="search-form" role="search" id="searchForm" method="get" action="../recensioni.html">
+        <svg class="search-form__icon" width="20" height="20" aria-hidden="true"><use href="#i-search"></use></svg>
+        <label class="visually-hidden" for="searchInput">Cerca una recensione</label>
+        <input class="search-form__input" id="searchInput" name="q" type="search"
+               placeholder="Cerca un film, un regista, un genere…" autocomplete="off">
+        <button class="icon-btn search-form__close" id="searchClose" type="button" aria-label="Chiudi la ricerca">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </form>
+      <p class="search-panel__hint" id="searchStatus" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</header>
+
+<div class="read-progress" id="readProgress" aria-hidden="true"><span></span></div>
+
+<main id="main">
+<article class="article">
+
+  <!-- ---------- Testata ---------- -->
+  <header class="article__head">
+    <div class="container article__head-inner">
+      <nav class="crumbs" aria-label="Percorso">
+        <a href="../index.html">Home</a> <span aria-hidden="true">/</span>
+        <a href="../recensioni.html">Recensioni</a> <span aria-hidden="true">/</span>
+        <span aria-current="page">Green Room</span>
+      </nav>
+
+      <p class="badge badge--static">Sopravvivenza</p>
+
+      <h1 class="article__title">Green Room</h1>
+
+      <p class="article__standfirst">
+        Una band punk squattrinata suona davanti a un pubblico di skinhead e assiste a un omicidio di troppo. Jeremy Saulnier ne ricava un assedio secco e cattivissimo, con un Patrick Stewart glaciale.
+      </p>
+
+      <p class="article__meta">
+        <span class="meta-item">
+          <svg class="ico-red" width="18" height="18" aria-hidden="true"><use href="#i-pen"></use></svg>
+          di <strong>Paolo M.</strong>
+        </span>
+        <span class="dot" aria-hidden="true"></span>
+        <time datetime="2020-09-28">28 settembre 2020</time>
+        <span class="dot" aria-hidden="true"></span>
+        <span class="meta-item">6 min di lettura</span>
+      </p>
+      <div class="share" role="group" aria-label="Condividi la recensione">
+        <span class="share__label">Condividi</span>
+        <a class="share__btn" data-share="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="share__btn" data-share="x" href="#" target="_blank" rel="noopener">X</a>
+        <a class="share__btn" data-share="facebook" href="#" target="_blank" rel="noopener">Facebook</a>
+        <button class="share__btn" data-share="copy" type="button">Copia link</button>
+      </div>
+    </div>
+  </header>
+
+  <figure class="article__hero" style="background-image:url('../img/green_room_sfondo.webp')">
+    <img src="../img/green_room_sfondo.webp"
+         alt="Green Room (Jeremy Saulnier, 2015)" width="1000" height="563" fetchpriority="high" decoding="async">
+  </figure>
+
+  <!-- ---------- Corpo ---------- -->
+  <div class="container article__layout">
+
+    <div class="article__body">
+
+      <p>
+        Domanda: qual è il gruppo che ti porteresti sull&#x27;isola deserta? Non quello che dichiari in giro per fare bella figura, quello vero, quello che ascolti di nascosto in macchina quando nessuno ti sente. In Green Room la domanda arriva all&#x27;inizio, durante un&#x27;intervista improvvisata con un giovane appassionato della scena, e i quattro musicisti interpellati rispondono con la serietà che si riserva alle grandi questioni dell&#x27;esistenza: qualcuno butta lì un nome di culto della scena hardcore, qualcuno fa il vago, nessuno ammette niente. Sono punk, che diamine, hanno una reputazione da difendere. Jeremy Saulnier, al terzo lungometraggio, nel 2015 parte da qui, da una posa adolescenziale, per costruire uno degli assedi più asciutti del cinema americano recente. È lo stesso regista che un paio d&#x27;anni prima aveva tirato fuori dal nulla Blue Ruin, revenge movie piccolo e cattivissimo finanziato anche con una raccolta su Kickstarter, e che qui ritrova l&#x27;amico d&#x27;infanzia e protagonista di quel film, Macon Blair.
+      </p>
+
+      <p>
+        La band si chiama Ain&#x27;t Rights ed è in tour per il nord-ovest degli Stati Uniti a bordo di un furgone sgangherato, con il serbatoio sempre a secco e la benzina rubata col tubicino dalle auto parcheggiate. Ci sono Pat (Anton Yelchin) al basso, Sam (Alia Shawkat) alla chitarra, Reece (Joe Cole) alla batteria e Tiger (Callum Turner) alla voce. Il concerto per cui hanno attraversato mezzo stato frutta pochi spiccioli. Il ragazzo che li ha intervistati, Tad, per farsi perdonare propone loro una data sicura e pagata, in un locale sperduto nei boschi dell&#x27;Oregon. Il pubblico, avverte, è un po&#x27; particolare: skinhead, gente di estrema destra. Si suona, si incassa, si riparte.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/green_room_01.webp"
+             alt="Sam, Pat e Tiger accanto al furgone della band nella luce grigia del parcheggio" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Sam (Alia Shawkat), Pat (Anton Yelchin) e Tiger (Callum Turner) aspettano accanto al furgone sgangherato degli Ain&#x27;t Rights.</figcaption>
+      </figure>
+
+      <p>
+        Arrivati al locale, gli Ain&#x27;t Rights fanno la cosa più punk che si possa fare: aprono il concerto con una cover di Nazi Punks Fuck Off dei Dead Kennedys, davanti a una sala piena di teste rasate. Volano sputi e bottiglie, poi la serata prosegue quasi normalmente. Il guaio arriva dopo, per caso. Pat torna nel camerino, la green room del titolo, per recuperare il telefono di Sam e apre la porta su una scena che non avrebbe dovuto vedere: una ragazza a terra con un coltello piantato nella testa, alcuni uomini del locale attorno a lei e un&#x27;altra ragazza, Amber (Imogen Poots), amica della vittima. Qualcuno chiude la porta, i quattro restano dentro con Amber e con un energumeno del personale, Big Justin, a cui riescono a strappare il revolver. Fuori, Gabe (Macon Blair), il gestore, prende il telefono e chiama il capo.
+      </p>
+
+      <figure class="article__figure article__figure--wide">
+        <img src="../img/green_room_02.webp"
+             alt="Darcy al bancone, giacca scura e occhiali, tra i suoi uomini" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Darcy (Patrick Stewart) arriva al bancone senza alcuna enfasi: ascolta i suoi uomini, valuta le opzioni, decide.</figcaption>
+      </figure>
+
+      <p>
+        Il capo è Darcy (Patrick Stewart), proprietario del locale e figura di riferimento del gruppo. Saulnier lo fa entrare senza alcuna enfasi: non urla, non fa comizi, non si concede slogan. Ascolta i rapporti dei suoi, valuta le opzioni, decide. Il locale è un&#x27;attività, dietro c&#x27;è un giro di droga, c&#x27;è un cadavere che non deve uscire da lì e ci sono dei testimoni chiusi in una stanza. Attraverso la porta Darcy parla ai ragazzi con il tono di un funzionario che comunica una pratica respinta, e intanto mette a punto la messinscena che dovrà spiegare alla polizia, se mai arriverà, come mai quei punk sono morti. L&#x27;ideologia, per lui e per i suoi, è soprattutto una divisa che tiene insieme la manovalanza.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/green_room_03.webp"
+             alt="Amber con il fucile in pugno e la giacca coperta di polvere" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>La polvere sulla giacca e il fucile stretto in pugno fanno di Amber (Imogen Poots) un&#x27;improvvisata combattente.</figcaption>
+      </figure>
+
+      <p>
+        Dentro la green room, intanto, i ragazzi devono imparare in tempo zero a ragionare come chi li vuole morti, e non sono attrezzati per farlo. Hanno un revolver con pochi colpi, un ostaggio, una stanza piena di graffiti e una porta che prima o poi qualcuno sfonderà. Una trattativa per restituire l&#x27;arma finisce con il braccio di Pat, allungato oltre lo spiraglio della porta, ridotto a brandelli. I tentativi di uscita si susseguono e falliscono, mentre dall&#x27;altra parte del muro Darcy schiera uomini armati di machete, coltelli e cani da combattimento addestrati ad azzannare alla gola. Saulnier gira quasi tutto in due o tre stanze e un corridoio, senza musica enfatica e senza ralenti: le aggressioni arrivano all&#x27;improvviso, sono goffe, sporche, durano pochi secondi e lasciano conseguenze.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/green_room_04.webp"
+             alt="Pat nella green room, tra i graffiti e l&#x27;adesivo White Power sulla porta" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Graffiti, una lampada da salotto e l&#x27;adesivo White Power sulla porta: la green room del titolo diventa una trappola.</figcaption>
+      </figure>
+
+      <details class="spoiler">
+        <summary class="spoiler__summary">
+          <span class="spoiler__icon" aria-hidden="true">!</span>
+          <span class="spoiler__text">
+            <strong>La seconda parte contiene spoiler</strong>
+            <small>Da qui in avanti si rivela il finale. Tocca per continuare a leggere.</small>
+          </span>
+        </summary>
+        <div class="spoiler__body">
+
+      <p>
+        Il film non fa sconti a nessuno. Uno dopo l&#x27;altro i membri della band cadono, ciascuno nel giro di un&#x27;inquadratura e senza ultime parole: Reece, Tiger, Sam. Anche tra gli uomini di Darcy c&#x27;è chi paga, e Gabe, lo scagnozzo più umano e disgraziato della compagnia, comincia a capire che quella notte non finirà come il capo ha previsto. Pat e Amber, rimasti soli, si dipingono il volto di nero, prendono le armi che riescono a recuperare ed escono dal locale, verso il bosco dove Darcy e i suoi stanno ripulendo le tracce della serata.
+      </p>
+
+      <figure class="article__figure article__figure--wide">
+        <img src="../img/green_room_05.webp"
+             alt="Pat con la pistola e il volto segnato di nero, Amber alle sue spalle" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Il volto dipinto di nero mimetizza Pat nel verde dell&#x27;Oregon, dove preda e cacciatore cominciano a scambiarsi i ruoli.</figcaption>
+      </figure>
+
+      <p>
+        Nel bosco i ruoli si rovesciano. Pat e Amber raggiungono Darcy e chiudono i conti con lui, senza retorica, con la stessa sbrigatività con cui lui aveva liquidato i loro amici. Poi si siedono, sporchi di sangue, e torna la domanda dell&#x27;inizio: il gruppo dell&#x27;isola deserta. Questa volta Pat risponde, e la risposta non è affatto punk.
+      </p>
+
+      <p>
+        Il punto, a mio parere, è proprio quella risposta. Green Room mette in scena lo scontro tra due mondi che parlano lingue diverse: da una parte i punk, convinti che la musica, l&#x27;atteggiamento e le magliette giuste siano un&#x27;arma, che suonare Nazi Punks Fuck Off ai nazisti sia una forma di lotta, che il simbolo conti; dall&#x27;altra gente a cui del simbolo non importa nulla, perché ha un&#x27;attività da proteggere e dei testimoni da eliminare. Lo confesso, quel gesto iniziale lo capisco benissimo: è bellissimo, è esattamente quello che avrei voluto fare io a diciannove anni se avessi avuto il coraggio, una chitarra e la capacità di suonarla, ed è anche, se ci si pensa due secondi, una sciocchezza colossale. Il casting di Patrick Stewart, la voce più autorevole e rassicurante che il cinema possa offrire, è geniale non per la sorpresa ma per l&#x27;uso che se ne fa: il suo Darcy tratta l&#x27;omicidio come una procedura di gestione del rischio e fa più paura così, con la calma di un amministratore delegato, che tutte le svastiche tatuate della sala messe insieme. E l&#x27;assedio è cattivo, secco, senza un grammo di grasso: Saulnier non ha la minima intenzione di farci divertire con la violenza, non ci sono coreografie né eroi, nessuno scopre all&#x27;improvviso di essere un ex marine, il ritmo non cala mai in un&#x27;ora e mezza scarsa e il film ha la cattiveria di farci affezionare ai personaggi giusto il tempo necessario per toglierceli di mezzo quando meno ce lo aspettiamo. Quando la domanda dell&#x27;isola deserta torna, non c&#x27;è più nessuna posa da difendere, il pubblico è sparito e nessuno ha più niente da dimostrare: è il momento in cui il punk smette di recitare e resta soltanto un ragazzo vivo per miracolo, la cosa più bella e più triste del film. Green Room è uno degli assedi più tesi e onesti degli ultimi anni, e la sua lezione è parecchio scomoda: l&#x27;arte e lo spirito punk forse non ti salveranno, ma ti permettono di stare dalla parte giusta. Non è poco.
+      </p>
+        </div>
+      </details>
+
+      <p class="article__signature">— P. M.</p>
+    </div>
+
+    <!-- ---------- Colonna laterale ---------- -->
+    <aside class="article__aside">
+
+      <figure class="aside-poster">
+        <img src="../img/green_room_poster.webp" alt="Locandina di Green Room" width="440" height="660" decoding="async">
+        <figcaption>Locandina ufficiale</figcaption>
+      </figure>
+
+      <div class="article__aside-sticky">
+      <div class="filmcard">
+        <h2 class="filmcard__title">La scheda</h2>
+        <dl class="filmcard__list">
+          <dt>Titolo</dt><dd>Green Room</dd>
+          <dt>Regia</dt><dd>Jeremy Saulnier</dd>
+          <dt>Sceneggiatura</dt><dd>Jeremy Saulnier</dd>
+          <dt>Anno</dt><dd>2015</dd>
+          <dt>Durata</dt><dd><time datetime="PT95M">95 min</time></dd>
+          <dt>Genere</dt><dd>Thriller, Horror</dd>
+          <dt>Paese</dt><dd>Stati Uniti</dd>
+          <dt>Cast</dt><dd>Anton Yelchin, Imogen Poots, Alia Shawkat, Joe Cole, Macon Blair, Patrick Stewart, Callum Turner, Mark Webber</dd>
+          <dt>Musiche</dt><dd>Brooke Blair, Will Blair</dd>
+          <dt>Fotografia</dt><dd>Sean Porter</dd>
+          <dt>Uscita</dt><dd><time datetime="2016-04-15">15 aprile 2016</time> (USA)</dd>
+        </dl>
+      </div>
+
+      <div class="authorcard">
+        <img class="authorcard__avatar" src="../img/autori/paolo-m.webp" alt="" width="58" height="58" loading="lazy" decoding="async">
+        <div>
+          <p class="authorcard__name">Paolo M.</p>
+          <p class="authorcard__bio">
+            Fondatore e unico autore de L'Antro. Appassionato di cinema horror, scrive per capire come funziona la paura e cosa racconta di noi.
+            <a href="../autori.html">Chi siamo</a>
+          </p>
+        </div>
+      </div>
+      </div>
+
+    </aside>
+  </div>
+
+  <!-- ---------- Precedente / successiva ---------- -->
+  <nav class="container postnav" aria-label="Recensioni vicine">
+    <a class="postnav__link postnav__link--prev" href="the-vvitch.html">
+      <img src="../img/the_vvitch_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>← Recensione precedente</small><strong>The VVitch</strong></span>
+    </a>
+    <a class="postnav__link postnav__link--next" href="the-visit.html">
+      <img src="../img/the_visit_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>Recensione successiva →</small><strong>The Visit</strong></span>
+    </a>
+  </nav>
+
+  <!-- ---------- Correlate ---------- -->
+  <section class="section" aria-labelledby="related-title">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="related-title">Continua a leggere</h2>
+          <p class="section__sub">Tre recensioni dall'archivio, a partire da quelle dello stesso regista.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="../recensioni.html">
+          Tutte le recensioni
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <div class="grid" id="relatedGrid">
+
+        <article class="card">
+          <a class="card__media" href="us.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Satira sociale</span>
+            <img src="../img/us_sfondo.webp" alt="Us" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2022-04-30">30 aprile 2022</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="us.html">Us</a></h3>
+          <p class="card__meta"><span>regia di Jordan Peele</span><span class="dot" aria-hidden="true"></span><span>2019</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+        <article class="card">
+          <a class="card__media" href="talk-to-me.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Possessione e occulto</span>
+            <img src="../img/talk_to_me_sfondo.webp" alt="Talk to Me" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2024-07-30">30 luglio 2024</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="talk-to-me.html">Talk to Me</a></h3>
+          <p class="card__meta"><span>regia di Danny e Michael Philippou</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+        <article class="card">
+          <a class="card__media" href="bone-tomahawk.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Sopravvivenza</span>
+            <img src="../img/bone_tomahawk_sfondo.webp" alt="Bone Tomahawk" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2020-11-29">29 novembre 2020</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="bone-tomahawk.html">Bone Tomahawk</a></h3>
+          <p class="card__meta"><span>regia di S. Craig Zahler</span><span class="dot" aria-hidden="true"></span><span>2015</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</article>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+
+    <div class="site-footer__brand">
+      <a class="logo" href="../index.html" aria-label="L'Antro — home">
+        <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+        <span class="logo__text"><strong>L'</strong>Antro</span>
+      </a>
+      <p class="site-footer__about">
+        Recensioni di cinema scritte, senza fretta.
+        Un posto buio dove si parla di film per esteso.
+      </p>
+    </div>
+
+    <nav aria-labelledby="f-nav-1">
+      <h2 class="site-footer__title" id="f-nav-1">Esplora</h2>
+      <ul class="site-footer__list">
+        <li><a href="../index.html#home">Home</a></li>
+        <li><a href="../recensioni.html">Recensioni</a></li>
+        <li><a href="../archivio.html">Archivio</a></li>
+        <li><a href="../registi.html">Registi</a></li>
+        <li><a href="../gallery.html">Gallery</a></li>
+        <li><a href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <nav aria-labelledby="f-nav-2">
+      <h2 class="site-footer__title" id="f-nav-2">Ultime recensioni</h2>
+      <ul class="site-footer__list site-footer__list--latest" id="footerLatest">
+        <li><a href="../movies/resident-evil.html">Resident Evil <span>2026</span></a></li>
+        <li><a href="../movies/backrooms.html">Backrooms <span>2026</span></a></li>
+        <li><a href="../movies/hokum.html">Hokum <span>2026</span></a></li>
+        <li><a href="../movies/send-help.html">Send Help <span>2026</span></a></li>
+      </ul>
+    </nav>
+
+    <div>
+      <h2 class="site-footer__title">Resta aggiornato</h2>
+      <p class="site-footer__about">Una nuova recensione al mese, nell'ultima settimana del mese.</p>
+      <a class="btn btn--ghost btn--sm" href="../feed.xml">
+        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="2.2" fill="currentColor"/><path d="M3 10.5a10.5 10.5 0 0 1 10.5 10.5M3 3.5A17.5 17.5 0 0 1 20.5 21" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        Feed RSS
+      </a>
+    </div>
+
+  </div>
+  <div class="container site-footer__bottom">
+    <p>© <span id="year">2026</span> L'Antro. Testi di Paolo M., tutti i diritti riservati.</p>
+    <p class="site-footer__legal">Locandine e fotogrammi appartengono ai rispettivi aventi diritto e sono riprodotti a scopo di critica e discussione.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Torna in cima" hidden>
+  <svg width="20" height="20" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Green Room",
+  "description": "Recensione di Green Room (2015) di Jeremy Saulnier: Una band punk squattrinata suona davanti a un pubblico di skinhead e assiste a un omicidio di troppo. Jeremy Saulnier ne ricava un assedio secco e…",
+  "inLanguage": "it-IT",
+  "datePublished": "2020-09-28",
+  "dateModified": "2020-09-28",
+  "image": "https://www.lantro.example/img/green_room_sfondo.webp",
+  "author": {
+    "@type": "Person",
+    "name": "Paolo M."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "L'Antro"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.lantro.example/movies/green-room.html"
+  },
+  "isPartOf": {
+    "@type": "Blog",
+    "@id": "https://www.lantro.example/#blog"
+  },
+  "about": {
+    "@type": "Movie",
+    "name": "Green Room",
+    "dateCreated": "2015",
+    "duration": "PT95M",
+    "genre": [
+      "Thriller",
+      "Horror"
+    ],
+    "director": {
+      "@type": "Person",
+      "name": "Jeremy Saulnier"
+    },
+    "actor": [
+      {
+        "@type": "Person",
+        "name": "Anton Yelchin"
+      },
+      {
+        "@type": "Person",
+        "name": "Imogen Poots"
+      },
+      {
+        "@type": "Person",
+        "name": "Alia Shawkat"
+      },
+      {
+        "@type": "Person",
+        "name": "Joe Cole"
+      }
+    ]
+  }
+}
+</script>
+
+<script src="../assets/js/catalog.js" defer></script>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

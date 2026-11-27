@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+
+<title>Hereditary — L&#x27;Antro</title>
+<meta name="description" content="Recensione di Hereditary (2018) di Ari Aster: Morta la nonna, una donna piena di segreti, la famiglia Graham comincia a sgretolarsi sotto il peso del lutto. Ari Aster esordisce con un horror rigoroso e…">
+<link rel="canonical" href="https://www.lantro.example/movies/hereditary.html">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="L'Antro">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Hereditary — L&#x27;Antro">
+<meta property="og:description" content="Recensione di Hereditary (2018) di Ari Aster: Morta la nonna, una donna piena di segreti, la famiglia Graham comincia a sgretolarsi sotto il peso del lutto. Ari Aster esordisce con un horror rigoroso e…">
+<meta property="og:image" content="https://www.lantro.example/img/hereditary_sfondo.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="32x32" href="../img/logo/logo-32.png">
+<link rel="apple-touch-icon" href="../img/logo/logo-180.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="L&#x27;Antro — Recensioni" href="../feed.xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap">
+
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Salta al contenuto</a>
+
+<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-camera" viewBox="0 0 32 24">
+    <rect x="0" y="2" width="21" height="20" rx="3" fill="currentColor"/>
+    <path d="M23 10l9-6v16l-9-6z" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-close" viewBox="0 0 24 24">
+    <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24">
+    <path d="M4 20l1-4.5L15.5 5A2.1 2.1 0 0 1 18.5 8L8 18.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24">
+    <path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24">
+    <path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24">
+    <path d="M9 4H4v5M15 4h5v5M15 20h5v-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header is-solid" id="header">
+  <div class="container site-header__inner">
+
+    <a class="logo" href="../index.html" aria-label="L'Antro — home">
+      <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+      <span class="logo__text"><strong>L'</strong>Antro</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigazione principale">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="../index.html#home">Home</a></li>
+        <li><a class="nav__link is-active" href="../recensioni.html" aria-current="page">Recensioni</a></li>
+        <li><a class="nav__link" href="../archivio.html">Archivio</a></li>
+        <li><a class="nav__link" href="../registi.html">Registi</a></li>
+        <li><a class="nav__link" href="../gallery.html">Gallery</a></li>
+        <li><a class="nav__link" href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <button class="icon-btn" id="searchToggle" type="button"
+              aria-label="Apri la ricerca" aria-expanded="false" aria-controls="searchPanel">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"></use></svg>
+      </button>
+      <button class="burger" id="burger" type="button"
+              aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Pannello di ricerca -->
+  <div class="search-panel" id="searchPanel" hidden>
+    <div class="container search-panel__inner">
+      <form class="search-form" role="search" id="searchForm" method="get" action="../recensioni.html">
+        <svg class="search-form__icon" width="20" height="20" aria-hidden="true"><use href="#i-search"></use></svg>
+        <label class="visually-hidden" for="searchInput">Cerca una recensione</label>
+        <input class="search-form__input" id="searchInput" name="q" type="search"
+               placeholder="Cerca un film, un regista, un genere…" autocomplete="off">
+        <button class="icon-btn search-form__close" id="searchClose" type="button" aria-label="Chiudi la ricerca">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </form>
+      <p class="search-panel__hint" id="searchStatus" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</header>
+
+<div class="read-progress" id="readProgress" aria-hidden="true"><span></span></div>
+
+<main id="main">
+<article class="article">
+
+  <!-- ---------- Testata ---------- -->
+  <header class="article__head">
+    <div class="container article__head-inner">
+      <nav class="crumbs" aria-label="Percorso">
+        <a href="../index.html">Home</a> <span aria-hidden="true">/</span>
+        <a href="../recensioni.html">Recensioni</a> <span aria-hidden="true">/</span>
+        <span aria-current="page">Hereditary</span>
+      </nav>
+
+      <p class="badge badge--static">Possessione e occulto</p>
+
+      <h1 class="article__title">Hereditary</h1>
+
+      <p class="article__standfirst">
+        Morta la nonna, una donna piena di segreti, la famiglia Graham comincia a sgretolarsi sotto il peso del lutto. Ari Aster esordisce con un horror rigoroso e implacabile, una Toni Collette impressionante e un terzo atto che spiega troppo.
+      </p>
+
+      <p class="article__meta">
+        <span class="meta-item">
+          <svg class="ico-red" width="18" height="18" aria-hidden="true"><use href="#i-pen"></use></svg>
+          di <strong>Paolo M.</strong>
+        </span>
+        <span class="dot" aria-hidden="true"></span>
+        <time datetime="2021-11-29">29 novembre 2021</time>
+        <span class="dot" aria-hidden="true"></span>
+        <span class="meta-item">6 min di lettura</span>
+      </p>
+      <div class="share" role="group" aria-label="Condividi la recensione">
+        <span class="share__label">Condividi</span>
+        <a class="share__btn" data-share="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="share__btn" data-share="x" href="#" target="_blank" rel="noopener">X</a>
+        <a class="share__btn" data-share="facebook" href="#" target="_blank" rel="noopener">Facebook</a>
+        <button class="share__btn" data-share="copy" type="button">Copia link</button>
+      </div>
+    </div>
+  </header>
+
+  <figure class="article__hero" style="background-image:url('../img/hereditary_sfondo.webp')">
+    <img src="../img/hereditary_sfondo.webp"
+         alt="Hereditary (Ari Aster, 2018)" width="1000" height="563" fetchpriority="high" decoding="async">
+  </figure>
+
+  <!-- ---------- Corpo ---------- -->
+  <div class="container article__layout">
+
+    <div class="article__body">
+
+      <p>
+        La macchina da presa scivola lentamente lungo le pareti di uno studio pieno di attrezzi, si ferma davanti a una casa in miniatura, si avvicina a una delle sue stanzette e ci entra, finché il modellino diventa, senza stacco apparente, una camera da letto vera, dove un padre sveglia il figlio per andare a un funerale. È la prima inquadratura di Hereditary (2018), esordio nel lungometraggio di Ari Aster, distribuito negli Stati Uniti da A24, e contiene già, a saperla leggere, l&#x27;intero film: una famiglia osservata come un diorama, da qualcuno che sta fuori e guarda dentro. Il resto, per un&#x27;ora abbondante, sembra un dramma sul lutto girato con il rigore di un film da camera. Poi diventa un&#x27;altra cosa.
+      </p>
+
+      <p>
+        La nonna, Ellen, è morta. Al funerale la figlia, Annie Graham (Toni Collette), pronuncia un elogio funebre imbarazzato, in cui ammette senza troppi giri di parole di aver avuto con la madre un rapporto difficile: una donna riservata, piena di segreti, con amici e rituali privati che nessuno in famiglia conosceva davvero. Accanto ad Annie ci sono il marito Steve (Gabriel Byrne), uomo paziente e un po&#x27; spento che fa da cuscinetto tra tutti, e i due figli: Peter (Alex Wolff), adolescente svogliato che pensa soprattutto alle ragazze e agli spinelli, e Charlie (Milly Shapiro), tredici anni, una bambina strana, silenziosa, che schiocca la lingua contro il palato con un suono secco e disegna in continuazione su un quaderno. Era la nipote prediletta della nonna, che l&#x27;aveva praticamente sottratta alla madre fin dalla nascita.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/hereditary_01.webp"
+             alt="La famiglia Graham a tavola" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Luce fioca e sguardi che non si incrociano: a tavola, i Graham sono già una famiglia che si sfalda.</figcaption>
+      </figure>
+
+      <p>
+        Annie è un&#x27;artista che costruisce miniature: case, stanze, scene di vita domestica riprodotte con una precisione maniacale, per una mostra che sta preparando con una galleria. Le sue miniature, a ben guardare, non sono innocue: riproducono momenti della sua stessa vita, compresi quelli che sarebbe meglio dimenticare. Di nascosto dal marito, Annie frequenta un gruppo di sostegno per l&#x27;elaborazione del lutto, dove racconta la storia della sua famiglia d&#x27;origine: una madre affetta da un disturbo dissociativo, un padre morto di fame in preda alla depressione psicotica, un fratello schizofrenico che si è tolto la vita accusando la madre di voler &quot;mettere delle persone&quot; dentro di lui. È un&#x27;eredità pesante, ed è chiaro fin da subito che il titolo del film non allude soltanto ai beni lasciati in testamento. Intanto, nella penombra del laboratorio, Annie crede di vedere la figura della madre morta.
+      </p>
+
+      <figure class="article__figure article__figure--wide">
+        <img src="../img/hereditary_02.webp"
+             alt="Annie al lavoro sulle sue miniature, nella luce filtrata dalle veneziane" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Annie Graham (Toni Collette) lavora alle sue miniature, scene di vita domestica riprodotte con precisione maniacale.</figcaption>
+      </figure>
+
+      <p>
+        Charlie, dal canto suo, continua a comportarsi in modo inquietante. Taglia con le forbici la testa di un piccione morto e se la porta via, chiede alla madre chi si prenderà cura di lei ora che la nonna non c&#x27;è più, vede luci e presenze che gli altri non vedono. La regia di Aster la inquadra spesso a distanza, isolata nel paesaggio o in un angolo della stanza, come un corpo estraneo che la famiglia non sa dove collocare. Il film, a questo punto, sembra avviato verso il racconto di una bambina &quot;posseduta&quot; o comunque segnata dalla nonna; ed è esattamente l&#x27;aspettativa che Aster ha intenzione di frantumare.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/hereditary_03.webp"
+             alt="Charlie, lo sguardo fisso e un&#x27;espressione indecifrabile" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Charlie (Milly Shapiro), tredici anni, fissa l&#x27;obiettivo con un&#x27;espressione indecifrabile contro il verde sfocato del fogliame.</figcaption>
+      </figure>
+
+      <details class="spoiler">
+        <summary class="spoiler__summary">
+          <span class="spoiler__icon" aria-hidden="true">!</span>
+          <span class="spoiler__text">
+            <strong>La seconda parte contiene spoiler</strong>
+            <small>Da qui in avanti si rivelano i principali colpi di scena e il finale. Tocca per continuare a leggere.</small>
+          </span>
+        </summary>
+        <div class="spoiler__body">
+
+      <p>
+        Annie costringe Peter a portare con sé la sorella a una festa. Lì Charlie, allergica alla frutta secca, mangia una fetta di torta alle noci e va in shock anafilattico. Peter la carica in macchina e corre verso l&#x27;ospedale a tutta velocità; Charlie, senza fiato, sporge la testa dal finestrino; Peter sterza per evitare la carcassa di un animale sulla strada e la bambina viene decapitata da un palo della luce. Il ragazzo, sotto shock, torna a casa e va a letto senza dire niente; sarà la madre, la mattina dopo, a scoprire il corpo. Da qui il film diventa il ritratto di una famiglia che si sfalda: una cena in cui Annie riversa sul figlio tutto il proprio rancore in un crescendo di violenza verbale (Toni Collette, qui, è semplicemente impressionante), il silenzio impotente di Steve, il senso di colpa che divora Peter.
+      </p>
+
+      <p>
+        Al gruppo di sostegno Annie conosce Joan (Ann Dowd), una donna affabile che dice di aver perso il figlio e il nipote, e che le insegna a evocare i morti con una seduta spiritica. Annie ripete il rito a casa e la presenza di Charlie si manifesta, ma qualcosa sfugge al controllo: il quaderno della bambina si riempie di disegni nuovi, Peter è vittima di fenomeni sempre più violenti, a scuola come in camera sua. Annie si convince che bruciare il quaderno possa interrompere tutto, ma quando prova a farlo è lei a prendere fuoco. Frugando tra le cose della madre scopre un album di fotografie in cui Ellen compare accanto a Joan, insieme a libri sull&#x27;invocazione dei demoni e a riferimenti a Paimon, uno dei re dell&#x27;inferno; e in soffitta, coperto di mosche, trova il corpo decapitato di Ellen, trafugato dalla tomba. Esasperata, chiede a Steve di gettare il quaderno nel camino. Steve, che la crede ormai preda della follia, si rifiuta; Annie lo getta da sé, e a prendere fuoco è il marito.
+      </p>
+
+      <figure class="article__figure">
+        <img src="../img/hereditary_04.webp"
+             alt="Annie assiste immobile mentre Steve brucia in mezzo al soggiorno" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>Fiamme nel camino e in mezzo al soggiorno: l&#x27;orrore divampa tra le pareti di casa, sotto gli occhi di Annie.</figcaption>
+      </figure>
+
+      <p>
+        L&#x27;ultima parte è un incubo che procede per apparizioni. Peter torna a casa e trova la madre ormai posseduta, che lo insegue per le stanze; figure nude e sorridenti lo osservano dagli angoli bui; Annie, sospesa sotto il soffitto della soffitta, si recide la testa con un filo metallico. Peter si getta dalla finestra, e il suo corpo viene occupato da un&#x27;altra presenza. Si rialza, cammina nel bosco, sale nella casetta sull&#x27;albero, dove i seguaci del culto, Joan in testa, si inginocchiano davanti a lui, accanto al corpo decapitato della madre e a una figura incoronata con la testa di Charlie. Viene incoronato: Paimon, che il culto aveva atteso per generazioni, ha finalmente il corpo maschile che cercava.
+      </p>
+
+      <figure class="article__figure article__figure--wide">
+        <img src="../img/hereditary_05.webp"
+             alt="La casetta sull&#x27;albero nel buio, con la finestra accesa" width="1000" height="563" loading="lazy" decoding="async">
+        <figcaption>La casetta sull&#x27;albero, unica finestra accesa nel buio del bosco, sembra l&#x27;ennesima miniatura di Annie.</figcaption>
+      </figure>
+
+      <p>
+        Ripercorso dall&#x27;inizio, Hereditary appare costruito su una tesi molto chiara, e a mio parere molto solida: l&#x27;orrore vero non viene dall&#x27;aldilà, ma dalla famiglia, da ciò che i genitori trasmettono ai figli senza volerlo e senza poterlo evitare. Il soprannaturale funziona a lungo come una lente d&#x27;ingrandimento sul lutto, sul senso di colpa, sul rancore materno che Annie non riesce a confessare (in una sequenza di sogno arriva a dire al figlio di non averlo mai voluto), e la genealogia è quella giusta: Rosemary&#x27;s Baby di Polanski per la cospirazione che si stringe intorno a una famiglia ignara, A Venezia... un dicembre rosso shocking di Roeg per il lutto che si fa percezione alterata, e perfino il dramma borghese alla Gente comune per la casa come luogo di accuse non dette. Il film di Aster ha uno stile già maturo: l&#x27;impianto registico calcolato al millimetro, i movimenti di macchina lenti e implacabili, il sonoro che lavora sul fuori campo, il terribile schiocco di lingua usato come una firma. Tutto bene, quindi? Fino a un certo punto. Il terzo atto, con la sua mitologia di culti, sigilli e demoni con un nome e un cognome, scioglie un&#x27;ambiguità che fino a quel momento era la forza del film, e trasforma una tragedia del lutto in un ingranaggio della predestinazione, spiegato nei minimi particolari; non a caso il film divide il pubblico proprio lì, e qualche inciampo nel grottesco, più cercato che riuscito, non aiuta. Detto questo, c&#x27;è una coerenza profonda anche in quella scelta, e la si capisce tornando all&#x27;attacco: le miniature di Annie, la macchina da presa che entra nel modellino. I Graham non sono mai stati liberi; erano pupazzi in una casa di bambole, mossi da qualcuno che stava fuori e guardava dentro. L&#x27;ultima inquadratura lo dichiara apertamente, facendo della casetta sull&#x27;albero l&#x27;ennesima scena in scala ridotta. Il libero arbitrio, in Hereditary, è un&#x27;illusione ottica. Un esordio di questa forza, con questi limiti, resta raro. Avercene.
+      </p>
+        </div>
+      </details>
+
+      <p class="article__signature">— P. M.</p>
+    </div>
+
+    <!-- ---------- Colonna laterale ---------- -->
+    <aside class="article__aside">
+
+      <figure class="aside-poster">
+        <img src="../img/hereditary_poster.webp" alt="Locandina di Hereditary" width="440" height="660" decoding="async">
+        <figcaption>Locandina ufficiale</figcaption>
+      </figure>
+
+      <div class="article__aside-sticky">
+      <div class="filmcard">
+        <h2 class="filmcard__title">La scheda</h2>
+        <dl class="filmcard__list">
+          <dt>Titolo</dt><dd>Hereditary</dd>
+          <dt>Regia</dt><dd>Ari Aster</dd>
+          <dt>Sceneggiatura</dt><dd>Ari Aster</dd>
+          <dt>Anno</dt><dd>2018</dd>
+          <dt>Durata</dt><dd><time datetime="PT127M">127 min</time></dd>
+          <dt>Genere</dt><dd>Horror, Drammatico</dd>
+          <dt>Paese</dt><dd>Stati Uniti</dd>
+          <dt>Cast</dt><dd>Toni Collette, Alex Wolff, Milly Shapiro, Gabriel Byrne, Ann Dowd, Mallory Bechtel</dd>
+          <dt>Musiche</dt><dd>Colin Stetson</dd>
+          <dt>Fotografia</dt><dd>Pawel Pogorzelski</dd>
+          <dt>Uscita</dt><dd><time datetime="2018-06-08">8 giugno 2018</time> (USA)</dd>
+        </dl>
+      </div>
+
+      <div class="authorcard">
+        <img class="authorcard__avatar" src="../img/autori/paolo-m.webp" alt="" width="58" height="58" loading="lazy" decoding="async">
+        <div>
+          <p class="authorcard__name">Paolo M.</p>
+          <p class="authorcard__bio">
+            Fondatore e unico autore de L'Antro. Appassionato di cinema horror, scrive per capire come funziona la paura e cosa racconta di noi.
+            <a href="../autori.html">Chi siamo</a>
+          </p>
+        </div>
+      </div>
+      </div>
+
+    </aside>
+  </div>
+
+  <!-- ---------- Precedente / successiva ---------- -->
+  <nav class="container postnav" aria-label="Recensioni vicine">
+    <a class="postnav__link postnav__link--prev" href="one-cut-of-the-dead.html">
+      <img src="../img/one_cut_of_the_dead_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>← Recensione precedente</small><strong>One Cut of the Dead</strong></span>
+    </a>
+    <a class="postnav__link postnav__link--next" href="annihilation.html">
+      <img src="../img/annihilation_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>Recensione successiva →</small><strong>Annihilation</strong></span>
+    </a>
+  </nav>
+
+  <!-- ---------- Correlate ---------- -->
+  <section class="section" aria-labelledby="related-title">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="related-title">Continua a leggere</h2>
+          <p class="section__sub">Tre recensioni dall'archivio, a partire da quelle dello stesso regista.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="../recensioni.html">
+          Tutte le recensioni
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <div class="grid" id="relatedGrid">
+
+        <article class="card">
+          <a class="card__media" href="midsommar.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Folk horror</span>
+            <img src="../img/midsommar_sfondo.webp" alt="Midsommar" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2022-06-27">27 giugno 2022</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="midsommar.html">Midsommar</a></h3>
+          <p class="card__meta"><span>regia di Ari Aster</span><span class="dot" aria-hidden="true"></span><span>2019</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+        <article class="card">
+          <a class="card__media" href="the-sadness.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Infetti</span>
+            <img src="../img/the_sadness_sfondo.webp" alt="The Sadness" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2023-01-31">31 gennaio 2023</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="the-sadness.html">The Sadness</a></h3>
+          <p class="card__meta"><span>regia di Rob Jabbaz</span><span class="dot" aria-hidden="true"></span><span>2021</span><span class="dot" aria-hidden="true"></span><span>5 min di lettura</span></p>
+        </article>
+
+        <article class="card">
+          <a class="card__media" href="the-visit.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Psicologico</span>
+            <img src="../img/the_visit_sfondo.webp" alt="The Visit" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2020-10-29">29 ottobre 2020</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="the-visit.html">The Visit</a></h3>
+          <p class="card__meta"><span>regia di M. Night Shyamalan</span><span class="dot" aria-hidden="true"></span><span>2015</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</article>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+
+    <div class="site-footer__brand">
+      <a class="logo" href="../index.html" aria-label="L'Antro — home">
+        <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+        <span class="logo__text"><strong>L'</strong>Antro</span>
+      </a>
+      <p class="site-footer__about">
+        Recensioni di cinema scritte, senza fretta.
+        Un posto buio dove si parla di film per esteso.
+      </p>
+    </div>
+
+    <nav aria-labelledby="f-nav-1">
+      <h2 class="site-footer__title" id="f-nav-1">Esplora</h2>
+      <ul class="site-footer__list">
+        <li><a href="../index.html#home">Home</a></li>
+        <li><a href="../recensioni.html">Recensioni</a></li>
+        <li><a href="../archivio.html">Archivio</a></li>
+        <li><a href="../registi.html">Registi</a></li>
+        <li><a href="../gallery.html">Gallery</a></li>
+        <li><a href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <nav aria-labelledby="f-nav-2">
+      <h2 class="site-footer__title" id="f-nav-2">Ultime recensioni</h2>
+      <ul class="site-footer__list site-footer__list--latest" id="footerLatest">
+        <li><a href="../movies/resident-evil.html">Resident Evil <span>2026</span></a></li>
+        <li><a href="../movies/backrooms.html">Backrooms <span>2026</span></a></li>
+        <li><a href="../movies/hokum.html">Hokum <span>2026</span></a></li>
+        <li><a href="../movies/send-help.html">Send Help <span>2026</span></a></li>
+      </ul>
+    </nav>
+
+    <div>
+      <h2 class="site-footer__title">Resta aggiornato</h2>
+      <p class="site-footer__about">Una nuova recensione al mese, nell'ultima settimana del mese.</p>
+      <a class="btn btn--ghost btn--sm" href="../feed.xml">
+        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="2.2" fill="currentColor"/><path d="M3 10.5a10.5 10.5 0 0 1 10.5 10.5M3 3.5A17.5 17.5 0 0 1 20.5 21" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        Feed RSS
+      </a>
+    </div>
+
+  </div>
+  <div class="container site-footer__bottom">
+    <p>© <span id="year">2026</span> L'Antro. Testi di Paolo M., tutti i diritti riservati.</p>
+    <p class="site-footer__legal">Locandine e fotogrammi appartengono ai rispettivi aventi diritto e sono riprodotti a scopo di critica e discussione.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Torna in cima" hidden>
+  <svg width="20" height="20" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Hereditary",
+  "description": "Recensione di Hereditary (2018) di Ari Aster: Morta la nonna, una donna piena di segreti, la famiglia Graham comincia a sgretolarsi sotto il peso del lutto. Ari Aster esordisce con un horror rigoroso e…",
+  "inLanguage": "it-IT",
+  "datePublished": "2021-11-29",
+  "dateModified": "2021-11-29",
+  "image": "https://www.lantro.example/img/hereditary_sfondo.webp",
+  "author": {
+    "@type": "Person",
+    "name": "Paolo M."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "L'Antro"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.lantro.example/movies/hereditary.html"
+  },
+  "isPartOf": {
+    "@type": "Blog",
+    "@id": "https://www.lantro.example/#blog"
+  },
+  "about": {
+    "@type": "Movie",
+    "name": "Hereditary",
+    "dateCreated": "2018",
+    "duration": "PT127M",
+    "genre": [
+      "Horror",
+      "Drammatico"
+    ],
+    "director": {
+      "@type": "Person",
+      "name": "Ari Aster"
+    },
+    "actor": [
+      {
+        "@type": "Person",
+        "name": "Toni Collette"
+      },
+      {
+        "@type": "Person",
+        "name": "Alex Wolff"
+      },
+      {
+        "@type": "Person",
+        "name": "Milly Shapiro"
+      },
+      {
+        "@type": "Person",
+        "name": "Gabriel Byrne"
+      }
+    ]
+  }
+}
+</script>
+
+<script src="../assets/js/catalog.js" defer></script>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>
