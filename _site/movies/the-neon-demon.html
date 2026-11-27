@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+
+<title>The Neon Demon — L&#x27;Antro</title>
+<meta name="description" content="Recensione di The Neon Demon (2016) di Nicolas Winding Refn: Sedici anni, appena arrivata a Los Angeles, Jesse vuole fare la modella e la sua bellezza accende invidie feroci. Nicolas Winding Refn firma un incubo ipnotico…">
+<link rel="canonical" href="https://www.lantro.example/movies/the-neon-demon.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="L'Antro">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="The Neon Demon — L&#x27;Antro">
+<meta property="og:description" content="Recensione di The Neon Demon (2016) di Nicolas Winding Refn: Sedici anni, appena arrivata a Los Angeles, Jesse vuole fare la modella e la sua bellezza accende invidie feroci. Nicolas Winding Refn firma un incubo ipnotico…">
+<meta property="og:image" content="https://www.lantro.example/img/the_neon_demon_sfondo.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="32x32" href="../img/logo/logo-32.png">
+<link rel="apple-touch-icon" href="../img/logo/logo-180.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="L&#x27;Antro — Recensioni" href="../feed.xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap">
+
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Salta al contenuto</a>
+
+<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-camera" viewBox="0 0 32 24">
+    <rect x="0" y="2" width="21" height="20" rx="3" fill="currentColor"/>
+    <path d="M23 10l9-6v16l-9-6z" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-close" viewBox="0 0 24 24">
+    <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24">
+    <path d="M4 20l1-4.5L15.5 5A2.1 2.1 0 0 1 18.5 8L8 18.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24">
+    <path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24">
+    <path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24">
+    <path d="M9 4H4v5M15 4h5v5M15 20h5v-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+
+<!-- ============ HEADER ============ -->
+<header class="site-header is-solid" id="header">
+  <div class="container site-header__inner">
+
+    <a class="logo" href="../index.html" aria-label="L'Antro — home">
+      <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+      <span class="logo__text"><strong>L'</strong>Antro</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigazione principale">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="../index.html#home">Home</a></li>
+        <li><a class="nav__link is-active" href="../recensioni.html" aria-current="page">Recensioni</a></li>
+        <li><a class="nav__link" href="../archivio.html">Archivio</a></li>
+        <li><a class="nav__link" href="../registi.html">Registi</a></li>
+        <li><a class="nav__link" href="../gallery.html">Gallery</a></li>
+        <li><a class="nav__link" href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <button class="icon-btn" id="searchToggle" type="button"
+              aria-label="Apri la ricerca" aria-expanded="false" aria-controls="searchPanel">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"></use></svg>
+      </button>
+      <button class="burger" id="burger" type="button"
+              aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Pannello di ricerca -->
+  <div class="search-panel" id="searchPanel" hidden>
+    <div class="container search-panel__inner">
+      <form class="search-form" role="search" id="searchForm" method="get" action="../recensioni.html">
+        <svg class="search-form__icon" width="20" height="20" aria-hidden="true"><use href="#i-search"></use></svg>
+        <label class="visually-hidden" for="searchInput">Cerca una recensione</label>
+        <input class="search-form__input" id="searchInput" name="q" type="search"
+               placeholder="Cerca un film, un regista, un genere…" autocomplete="off">
+        <button class="icon-btn search-form__close" id="searchClose" type="button" aria-label="Chiudi la ricerca">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </form>
+      <p class="search-panel__hint" id="searchStatus" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</header>
+<div class="read-progress" id="readProgress" aria-hidden="true"><span></span></div>
+
+<main id="main">
+<article class="article">
+
+  <!-- ---------- Testata ---------- -->
+  <header class="article__head">
+    <div class="container article__head-inner">
+      <nav class="crumbs" aria-label="Percorso">
+        <a href="../index.html">Home</a> <span aria-hidden="true">/</span>
+        <a href="../recensioni.html">Recensioni</a> <span aria-hidden="true">/</span>
+        <span aria-current="page">The Neon Demon</span>
+      </nav>
+      <p class="badge badge--static">Psicologico</p>
+      <h1 class="article__title">The Neon Demon</h1>
+      <p class="article__standfirst">
+        Sedici anni, appena arrivata a Los Angeles, Jesse vuole fare la modella e la sua bellezza accende invidie feroci. Nicolas Winding Refn firma un incubo ipnotico sul culto della superficie: pazzo nel modo giusto, ma stanco quando si irrigidisce nello stile.
+      </p>
+      <p class="article__meta">
+        <span class="meta-item">
+          <svg class="ico-red" width="18" height="18" aria-hidden="true"><use href="#i-pen"></use></svg>
+          di <strong>Paolo M.</strong>
+        </span>
+        <span class="dot" aria-hidden="true"></span>
+        <time datetime="2021-03-29">29 marzo 2021</time>
+        <span class="dot" aria-hidden="true"></span>
+        <span class="meta-item">6 min di lettura</span>
+      </p>
+      <div class="share" role="group" aria-label="Condividi la recensione">
+        <span class="share__label">Condividi</span>
+        <a class="share__btn" data-share="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="share__btn" data-share="x" href="#" target="_blank" rel="noopener">X</a>
+        <a class="share__btn" data-share="facebook" href="#" target="_blank" rel="noopener">Facebook</a>
+        <button class="share__btn" data-share="copy" type="button">Copia link</button>
+      </div>
+    </div>
+  </header>
+  <figure class="article__hero" style="background-image:url('../img/the_neon_demon_sfondo.webp')">
+    <img src="../img/the_neon_demon_sfondo.webp"
+         alt="The Neon Demon (Nicolas Winding Refn, 2016)" width="1000" height="563" fetchpriority="high" decoding="async">
+  </figure>
+
+  <!-- ---------- Corpo ---------- -->
+  <div class="container article__layout">
+
+    <div class="article__body">
+<p>La prima immagine è una ragazza bionda abbandonata su un divano d'argento, un abito di lamé blu elettrico, la gola squarciata e il braccio colato di sangue fino al pavimento lucido. Sembra la scena di un delitto; è invece un servizio fotografico, e il sangue è finto. Basterebbe questa inquadratura, con il suo cortocircuito tra cadavere e copertina, a riassumere The Neon Demon, il film che Nicolas Winding Refn ha portato in concorso a Cannes nel 2016, scritto insieme a Mary Laws e Polly Stenham. Dopo il noir stilizzato di Drive e la violenza ieratica di Solo Dio perdona, il regista danese si trasferisce nel mondo della moda di Los Angeles, come se si fosse chiesto perché un ambiente fatto di contratti, fotografi, casting e corpi misurati al centimetro non fosse già abbastanza terrificante da solo. Spoiler: lo è, ma Refn decide comunque di togliere la pelle.</p>
+<p>La ragazza sul divano è Jesse (Elle Fanning), sedici anni, appena arrivata in città da sola, senza genitori e senza contatti, con l'idea di fare la modella. Il servizio del prologo l'ha scattato Dean (Karl Glusman), un aspirante fotografo conosciuto online, che la tratta con una gentilezza un po' impacciata. Sul set c'è anche Ruby (Jena Malone), truccatrice, che prende subito Jesse sotto la sua ala e la presenta a due amiche modelle, Gigi (Bella Heathcote) e Sarah (Abbey Lee). Nel bagno di un locale le tre la squadrano come si squadra una merce appena arrivata: Gigi elenca con orgoglio i ritocchi chirurgici che si è fatta, Sarah le chiede senza giri di parole che cosa si provi a essere così. Poi tutte insieme vanno a una festa.</p>
+<figure class="article__figure">
+<img src="../img/the_neon_demon_01.webp" alt="Jesse si affaccia oltre una tenda di fili, in una luce rossa da night club" width="1000" height="563" loading="lazy" decoding="async">
+<figcaption>Tenda di fili e luce rossa: Refn presenta Jesse (Elle Fanning) come se stesse per aprirsi un sipario.</figcaption>
+</figure>
+<p>La festa è il primo assaggio dello stile di Refn: luci stroboscopiche, una performance che è insieme danza e sacrificio, la musica elettronica di Cliff Martinez che pulsa come un battito. Jesse guarda tutto con gli occhi spalancati. Nel frattempo si presenta all'agenzia di Roberta Hoffman (Christina Hendricks), che sfoglia le sue fotografie, la ingaggia sul momento e le dà un solo consiglio pratico: dire a tutti che ha diciannove anni. A sedici, spiega, nessuno la prenderebbe sul serio; a diciannove è credibile. Il ritratto di un'industria in una battuta.</p>
+<figure class="article__figure article__figure--wide">
+<img src="../img/the_neon_demon_02.webp" alt="Lo scatto del prologo, sangue finto e divano d&#x27;argento" width="1000" height="563" loading="lazy" decoding="async">
+<figcaption>Divano d&#x27;argento, lamé blu e sangue finto: il servizio del prologo fonde la scena del delitto con la copertina.</figcaption>
+</figure>
+<p>La carriera di Jesse parte a una velocità che nessuno, intorno a lei, riesce a digerire. Vive in un motel squallido di Pasadena gestito da Hank (Keanu Reeves), un uomo sgradevole e minaccioso; una notte trova un puma nella sua stanza, entrato chissà come, in una delle immagini più surreali del film. Intanto il fotografo più richiesto del momento, Jack (Desmond Harrington), la vuole per un servizio a set chiuso: fa uscire tutti, la fa spogliare e la ricopre di vernice d'oro, mentre Ruby attende fuori. Poi arriva il casting per lo stilista Sarno (Alessandro Nivola), che passa in rassegna una fila di ragazze senza degnarle di uno sguardo, finché non si ferma davanti a Jesse.</p>
+<figure class="article__figure">
+<img src="../img/the_neon_demon_03.webp" alt="Il casting di Sarno" width="1000" height="563" loading="lazy" decoding="async">
+<figcaption>Al casting per lo stilista Sarno, le modelle in biancheria attendono su sedie pieghevoli in uno spazio bianco.</figcaption>
+</figure>
+<p>Sarno sceglie Jesse e scarta Sarah. Nel bagno, subito dopo, la rivalità esplode: Sarah, umiliata, si confida con Jesse, che risponde con una franchezza quasi crudele; lo specchio va in frantumi, Jesse si taglia una mano e Sarah si avventa sulla ferita per succhiarne il sangue. La sfilata segna la metamorfosi. In una sequenza astratta, tutta triangoli di neon e riflessi, Jesse bacia la propria immagine moltiplicata: non è più la ragazzina spaesata dell'inizio, ha capito che la bellezza è potere e ha deciso di usarlo. Dean, che prova a ricordarle chi era, viene liquidato. Nel frattempo il motel diventa un incubo, letterale e non: dopo un sogno in cui Hank la aggredisce con un coltello, Jesse sente attraverso la parete l'uomo violentare una ragazzina nella stanza accanto, e fugge da Ruby.</p>
+<details class="spoiler">
+<summary class="spoiler__summary">
+<span class="spoiler__icon" aria-hidden="true">!</span>
+<span class="spoiler__text">
+<strong>La seconda parte contiene spoiler</strong>
+<small>Da qui in avanti si rivela il finale. Tocca per continuare a leggere.</small>
+</span>
+</summary>
+<div class="spoiler__body">
+<p>Ruby la ospita nella villa in cui fa da custode e, quella notte, cerca di sedurla; Jesse la respinge. Ruby, che oltre a truccare le modelle trucca anche i morti all'obitorio, sfoga il desiderio frustrato su un cadavere, in una scena che Refn non addolcisce in alcun modo. Il giorno dopo Jesse, truccata e vestita come per un servizio, sale sul trampolino di una piscina vuota e recita una specie di monologo sulla propria bellezza. Ruby, Gigi e Sarah la inseguono per la casa; Ruby la spinge giù nella vasca, dove le tre la finiscono a coltellate. Poi la mangiano. Le vediamo lavarsi del suo sangue, Ruby in una vasca da bagno, Gigi e Sarah sotto la doccia.</p>
+<figure class="article__figure">
+<img src="../img/the_neon_demon_04.webp" alt="Gigi e Sarah in posa davanti all&#x27;oceano, fra due riflettori rossi" width="1000" height="563" loading="lazy" decoding="async">
+<figcaption>Gigi (Bella Heathcote) e Sarah (Abbey Lee) posano davanti all&#x27;oceano, incorniciate da due riflettori rossi in perfetta simmetria.</figcaption>
+</figure>
+<p>L'epilogo è un altro servizio fotografico, in una villa affacciata sul mare. Jack licenzia una modella e prende al suo posto Sarah, che appare più splendente che mai; Gigi, invece, comincia a stare male. Corre in disparte, vomita un occhio, quello di Jesse, e grida che deve tirarla fuori da sé; poi si squarcia il ventre con un paio di forbici e muore. Sarah si avvicina, raccoglie l'occhio, lo inghiotte e torna sul set come se nulla fosse. L'ultima immagine la segue mentre si allontana, sola, nel deserto.</p>
+<figure class="article__figure article__figure--wide">
+<img src="../img/the_neon_demon_05.webp" alt="Jesse allo specchio del camerino, accanto a uno schema di trucco da maschera" width="1000" height="563" loading="lazy" decoding="async">
+<figcaption>Lo schema di trucco accanto allo specchio fa del volto di Jesse una superficie da dipingere, come una maschera.</figcaption>
+</figure>
+<p>Tirando le somme, chi scrive considera The Neon Demon un film pazzo nel modo giusto e stanco nel modo sbagliato. Il punto è che Refn non mette sotto accusa la superficialità delle modelle, ma un sistema che ha trasformato la superficie nell'unica moneta: Jesse viene lodata non per un talento ma per un fenomeno, il modo in cui la macchina da presa la rende diversa dagli altri, e proprio questo, anziché renderla carismatica, la rende commestibile. Se sei ammirata solo come oggetto, un oggetto può essere rubato, tagliato, digerito; in questa logica il cannibalismo finale è un gesto letterale ma non un'esagerazione. La forza della pellicola sta nell'accettare il proprio eccesso: ci sono scene che sembrano uno spot girato sotto acido e altre che sembrano morte travestita da videoclip, e non per caso, perché Refn vuole che lo spettatore provi attrazione e repulsione nello stesso momento, senza un moralismo comodo a fare da paraocchi. Appena diciamo che Jesse merita ammirazione la stiamo già guardando come la guardano quelle che vogliono prenderle il posto: non esiste innocenza nello sguardo. Attenzione, però. Il limite è che Refn non scende mai nel mondo umano che sostiene questa ossessione: la sua Los Angeles è un museo di egoismo e vanità quasi privo di contraddizioni quotidiane, i personaggi a volte sembrano oggetti e la struttura procede per ipnosi anziché per spiegazione. Il film può permetterselo, perché vuole essere una parabola visiva e non un reportage; ma quando si irrigidisce nella stilizzazione il pubblico resta fuori dalla pelle dei personaggi. Resta quel divano d'argento del prologo, che a fine visione non sembra più una posa: Refn ci ha fatti guardare proprio mentre il sistema ci spiegava come si mangia. Non è poco.</p>
+</div>
+</details>
+
+      <p class="article__signature">— P. M.</p>
+    </div>
+
+    <!-- ---------- Colonna laterale ---------- -->
+    <aside class="article__aside">
+      <figure class="aside-poster">
+        <img src="../img/the_neon_demon_poster.webp" alt="Locandina di The Neon Demon" width="440" height="660" decoding="async">
+        <figcaption>Locandina ufficiale</figcaption>
+      </figure>
+      <div class="article__aside-sticky">
+      <div class="filmcard">
+        <h2 class="filmcard__title">La scheda</h2>
+        <dl class="filmcard__list">
+          <dt>Titolo</dt><dd>The Neon Demon</dd>
+          <dt>Regia</dt><dd>Nicolas Winding Refn</dd>
+          <dt>Sceneggiatura</dt><dd>Nicolas Winding Refn, Mary Laws, Polly Stenham</dd>
+          <dt>Anno</dt><dd>2016</dd>
+          <dt>Durata</dt><dd><time datetime="PT117M">117 min</time></dd>
+          <dt>Genere</dt><dd>Horror, Thriller</dd>
+          <dt>Paese</dt><dd>Stati Uniti, Danimarca, Francia</dd>
+          <dt>Cast</dt><dd>Elle Fanning, Jena Malone, Bella Heathcote, Abbey Lee, Karl Glusman, Keanu Reeves, Christina Hendricks, Desmond Harrington</dd>
+          <dt>Musiche</dt><dd>Cliff Martinez</dd>
+          <dt>Fotografia</dt><dd>Natasha Braier</dd>
+          <dt>Uscita</dt><dd><time datetime="2016-06-24">24 giugno 2016</time> (USA)</dd>
+        </dl>
+      </div>
+
+      <div class="authorcard">
+        <img class="authorcard__avatar" src="../img/autori/paolo-m.webp" alt="" width="58" height="58" loading="lazy" decoding="async">
+        <div>
+          <p class="authorcard__name">Paolo M.</p>
+          <p class="authorcard__bio">
+            Fondatore e unico autore de L'Antro. Appassionato di cinema horror, scrive per capire come funziona la paura e cosa racconta di noi.
+            <a href="../autori.html">Chi siamo</a>
+          </p>
+        </div>
+      </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ---------- Precedente / successiva ---------- -->
+  <nav class="container postnav" aria-label="Recensioni vicine">
+    <a class="postnav__link postnav__link--prev" href="raw.html">
+      <img src="../img/raw_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>← Recensione precedente</small><strong>Raw</strong></span>
+    </a>
+    <a class="postnav__link postnav__link--next" href="a-cure-for-wellness.html">
+      <img src="../img/a_cure_for_wellness_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>Recensione successiva →</small><strong>A Cure for Wellness</strong></span>
+    </a>
+  </nav>
+
+  <!-- ---------- Correlate ---------- -->
+  <section class="section" aria-labelledby="related-title">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="related-title">Continua a leggere</h2>
+          <p class="section__sub">Tre recensioni dall'archivio, a partire da quelle dello stesso regista.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="../recensioni.html">
+          Tutte le recensioni
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <div class="grid" id="relatedGrid">
+<article class="card">
+          <a class="card__media" href="the-visit.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Psicologico</span>
+            <img src="../img/the_visit_sfondo.webp" alt="The Visit" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2020-10-29">29 ottobre 2020</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="the-visit.html">The Visit</a></h3>
+          <p class="card__meta"><span>regia di M. Night Shyamalan</span><span class="dot" aria-hidden="true"></span><span>2015</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card">
+          <a class="card__media" href="the-babadook.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Psicologico</span>
+            <img src="../img/the_babadook_sfondo.webp" alt="The Babadook" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2020-06-27">27 giugno 2020</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="the-babadook.html">The Babadook</a></h3>
+          <p class="card__meta"><span>regia di Jennifer Kent</span><span class="dot" aria-hidden="true"></span><span>2014</span><span class="dot" aria-hidden="true"></span><span>5 min di lettura</span></p>
+        </article>
+
+<article class="card">
+          <a class="card__media" href="climax.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Psicologico</span>
+            <img src="../img/climax_sfondo.webp" alt="Climax" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2022-02-25">25 febbraio 2022</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="climax.html">Climax</a></h3>
+          <p class="card__meta"><span>regia di Gaspar Noé</span><span class="dot" aria-hidden="true"></span><span>2018</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</article>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+
+    <div class="site-footer__brand">
+      <a class="logo" href="../index.html" aria-label="L'Antro — home">
+        <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+        <span class="logo__text"><strong>L'</strong>Antro</span>
+      </a>
+      <p class="site-footer__about">
+        Recensioni di cinema scritte, senza fretta.
+        Un posto buio dove si parla di film per esteso.
+      </p>
+    </div>
+
+    <nav aria-labelledby="f-nav-1">
+      <h2 class="site-footer__title" id="f-nav-1">Esplora</h2>
+      <ul class="site-footer__list">
+        <li><a href="../index.html#home">Home</a></li>
+        <li><a href="../recensioni.html">Recensioni</a></li>
+        <li><a href="../archivio.html">Archivio</a></li>
+        <li><a href="../registi.html">Registi</a></li>
+        <li><a href="../gallery.html">Gallery</a></li>
+        <li><a href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <nav aria-labelledby="f-nav-2">
+      <h2 class="site-footer__title" id="f-nav-2">Ultime recensioni</h2>
+      <ul class="site-footer__list site-footer__list--latest" id="footerLatest">
+        <li><a href="../movies/resident-evil.html">Resident Evil <span>2026</span></a></li>
+        <li><a href="../movies/backrooms.html">Backrooms <span>2026</span></a></li>
+        <li><a href="../movies/hokum.html">Hokum <span>2026</span></a></li>
+        <li><a href="../movies/send-help.html">Send Help <span>2026</span></a></li>
+      </ul>
+    </nav>
+
+    <div>
+      <h2 class="site-footer__title">Resta aggiornato</h2>
+      <p class="site-footer__about">Una nuova recensione al mese, nell'ultima settimana del mese.</p>
+      <a class="btn btn--ghost btn--sm" href="../feed.xml">
+        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="2.2" fill="currentColor"/><path d="M3 10.5a10.5 10.5 0 0 1 10.5 10.5M3 3.5A17.5 17.5 0 0 1 20.5 21" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        Feed RSS
+      </a>
+    </div>
+
+  </div>
+  <div class="container site-footer__bottom">
+    <p>© <span id="year">2026</span> L'Antro. Testi di Paolo M., tutti i diritti riservati.</p>
+    <p class="site-footer__legal">Locandine e fotogrammi appartengono ai rispettivi aventi diritto e sono riprodotti a scopo di critica e discussione.</p>
+  </div>
+</footer>
+
+
+<button class="to-top" id="toTop" type="button" aria-label="Torna in cima" hidden>
+  <svg width="20" height="20" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "The Neon Demon",
+  "description": "Recensione di The Neon Demon (2016) di Nicolas Winding Refn: Sedici anni, appena arrivata a Los Angeles, Jesse vuole fare la modella e la sua bellezza accende invidie feroci. Nicolas Winding Refn firma un incubo ipnotico…",
+  "inLanguage": "it-IT",
+  "datePublished": "2021-03-29",
+  "dateModified": "2021-03-29",
+  "image": "https://www.lantro.example/img/the_neon_demon_sfondo.webp",
+  "author": {
+    "@type": "Person",
+    "name": "Paolo M."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "L'Antro"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.lantro.example/movies/the-neon-demon.html"
+  },
+  "isPartOf": {
+    "@type": "Blog",
+    "@id": "https://www.lantro.example/#blog"
+  },
+  "about": {
+    "@type": "Movie",
+    "name": "The Neon Demon",
+    "dateCreated": "2016",
+    "duration": "PT117M",
+    "genre": [
+      "Horror",
+      "Thriller"
+    ],
+    "director": {
+      "@type": "Person",
+      "name": "Nicolas Winding Refn"
+    },
+    "actor": [
+      {
+        "@type": "Person",
+        "name": "Elle Fanning"
+      },
+      {
+        "@type": "Person",
+        "name": "Jena Malone"
+      },
+      {
+        "@type": "Person",
+        "name": "Bella Heathcote"
+      },
+      {
+        "@type": "Person",
+        "name": "Abbey Lee"
+      }
+    ]
+  }
+}
+</script>
+
+
+<script src="../assets/js/catalog.js" defer></script>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

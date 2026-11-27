@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+
+<title>Scream — L&#x27;Antro</title>
+<meta name="description" content="Recensione di Scream (2022) di Matt Bettinelli-Olpin, Tyler Gillett: A Woodsboro squilla di nuovo il telefono: Ghostface torna, e i vecchi eroi fanno da padrini a una nuova generazione. Bettinelli-Olpin e Gillett firmano un…">
+<link rel="canonical" href="https://www.lantro.example/movies/scream.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="L'Antro">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Scream — L&#x27;Antro">
+<meta property="og:description" content="Recensione di Scream (2022) di Matt Bettinelli-Olpin, Tyler Gillett: A Woodsboro squilla di nuovo il telefono: Ghostface torna, e i vecchi eroi fanno da padrini a una nuova generazione. Bettinelli-Olpin e Gillett firmano un…">
+<meta property="og:image" content="https://www.lantro.example/img/scream_sfondo.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="32x32" href="../img/logo/logo-32.png">
+<link rel="apple-touch-icon" href="../img/logo/logo-180.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="L&#x27;Antro — Recensioni" href="../feed.xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap">
+
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Salta al contenuto</a>
+
+<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-camera" viewBox="0 0 32 24">
+    <rect x="0" y="2" width="21" height="20" rx="3" fill="currentColor"/>
+    <path d="M23 10l9-6v16l-9-6z" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-close" viewBox="0 0 24 24">
+    <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24">
+    <path d="M4 20l1-4.5L15.5 5A2.1 2.1 0 0 1 18.5 8L8 18.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24">
+    <path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24">
+    <path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24">
+    <path d="M9 4H4v5M15 4h5v5M15 20h5v-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+
+<!-- ============ HEADER ============ -->
+<header class="site-header is-solid" id="header">
+  <div class="container site-header__inner">
+
+    <a class="logo" href="../index.html" aria-label="L'Antro — home">
+      <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+      <span class="logo__text"><strong>L'</strong>Antro</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigazione principale">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="../index.html#home">Home</a></li>
+        <li><a class="nav__link is-active" href="../recensioni.html" aria-current="page">Recensioni</a></li>
+        <li><a class="nav__link" href="../archivio.html">Archivio</a></li>
+        <li><a class="nav__link" href="../registi.html">Registi</a></li>
+        <li><a class="nav__link" href="../gallery.html">Gallery</a></li>
+        <li><a class="nav__link" href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <button class="icon-btn" id="searchToggle" type="button"
+              aria-label="Apri la ricerca" aria-expanded="false" aria-controls="searchPanel">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"></use></svg>
+      </button>
+      <button class="burger" id="burger" type="button"
+              aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Pannello di ricerca -->
+  <div class="search-panel" id="searchPanel" hidden>
+    <div class="container search-panel__inner">
+      <form class="search-form" role="search" id="searchForm" method="get" action="../recensioni.html">
+        <svg class="search-form__icon" width="20" height="20" aria-hidden="true"><use href="#i-search"></use></svg>
+        <label class="visually-hidden" for="searchInput">Cerca una recensione</label>
+        <input class="search-form__input" id="searchInput" name="q" type="search"
+               placeholder="Cerca un film, un regista, un genere…" autocomplete="off">
+        <button class="icon-btn search-form__close" id="searchClose" type="button" aria-label="Chiudi la ricerca">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </form>
+      <p class="search-panel__hint" id="searchStatus" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</header>
+<div class="read-progress" id="readProgress" aria-hidden="true"><span></span></div>
+
+<main id="main">
+<article class="article">
+
+  <!-- ---------- Testata ---------- -->
+  <header class="article__head">
+    <div class="container article__head-inner">
+      <nav class="crumbs" aria-label="Percorso">
+        <a href="../index.html">Home</a> <span aria-hidden="true">/</span>
+        <a href="../recensioni.html">Recensioni</a> <span aria-hidden="true">/</span>
+        <span aria-current="page">Scream</span>
+      </nav>
+      <p class="badge badge--static">Slasher</p>
+      <h1 class="article__title">Scream</h1>
+      <p class="article__standfirst">
+        A Woodsboro squilla di nuovo il telefono: Ghostface torna, e i vecchi eroi fanno da padrini a una nuova generazione. Bettinelli-Olpin e Gillett firmano un requel ben diretto, che critica la nostalgia mentre la serve a piene mani.
+      </p>
+      <p class="article__meta">
+        <span class="meta-item">
+          <svg class="ico-red" width="18" height="18" aria-hidden="true"><use href="#i-pen"></use></svg>
+          di <strong>Paolo M.</strong>
+        </span>
+        <span class="dot" aria-hidden="true"></span>
+        <time datetime="2023-06-29">29 giugno 2023</time>
+        <span class="dot" aria-hidden="true"></span>
+        <span class="meta-item">7 min di lettura</span>
+      </p>
+      <div class="share" role="group" aria-label="Condividi la recensione">
+        <span class="share__label">Condividi</span>
+        <a class="share__btn" data-share="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="share__btn" data-share="x" href="#" target="_blank" rel="noopener">X</a>
+        <a class="share__btn" data-share="facebook" href="#" target="_blank" rel="noopener">Facebook</a>
+        <button class="share__btn" data-share="copy" type="button">Copia link</button>
+      </div>
+    </div>
+  </header>
+  <figure class="article__hero" style="background-image:url('../img/scream_sfondo.webp')">
+    <img src="../img/scream_sfondo.webp"
+         alt="Scream (Matt Bettinelli-Olpin, Tyler Gillett, 2022)" width="1280" height="720" fetchpriority="high" decoding="async">
+  </figure>
+
+  <!-- ---------- Corpo ---------- -->
+  <div class="container article__layout">
+
+    <div class="article__body">
+<p>Squilla un telefono fisso in una casa di periferia, e già questo, nel 2022, è un piccolo anacronismo. Chi ha ancora una linea fissa? Lo chiede, non a caso, anche la ragazza che risponde, mentre la voce dall'altra parte le domanda quale sia il suo film dell'orrore preferito. Il quinto Scream comincia esattamente come il primo, con la stessa scena e quasi con le stesse parole, e fa di quella ripetizione il proprio programma: è il primo capitolo della saga senza Wes Craven, scomparso nel 2015, ed è affidato a Matt Bettinelli-Olpin e Tyler Gillett, il duo che con il collettivo Radio Silence aveva firmato Finché morte non ci separi. La sceneggiatura è di James Vanderbilt e Guy Busick, e il titolo, spogliato del numero, dichiara già l'ambizione: non un seguito, ma un ritorno al punto di partenza. O, come dirà uno dei personaggi, un &quot;requel&quot;.</p>
+<figure class="article__figure">
+<img src="../img/scream_01.webp" alt="Tara, un telefono all&#x27;orecchio e uno smartphone in mano" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>Tara Carpenter (Jenna Ortega), sola in casa, stringe cordless e smartphone: il prologo rifà quello del primo film, aggiornato.</figcaption>
+</figure>
+<p>La ragazza è Tara Carpenter (Jenna Ortega), adolescente di Woodsboro, sola in casa. Lo sconosciuto al telefono non le chiede di Halloween o di Venerdì 13, ma di Stab, la saga cinematografica che nel mondo di Scream ha trasformato in film i delitti degli episodi precedenti. Tara confessa di preferire un horror più &quot;elevato&quot;, Babadook per esempio, e il gioco si fa crudele: la voce le mostra, attraverso l'applicazione del telefono, che la sua amica Amber (Mikey Madison) è sotto tiro, e le impone un quiz sulla saga da cui dipende la vita di entrambe. La domotica di casa, le serrature che si aprono da sole, la luce dello schermo sul volto: tutto è aggiornato, e tutto è identico a ventisei anni prima. Tranne un dettaglio. Tara sopravvive.</p>
+<figure class="article__figure article__figure--wide">
+<img src="../img/scream_02.webp" alt="La porta che dovrebbe proteggerla e la maschera che spunta dallo spiraglio con il…" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>Ghostface spunta dalla porta con il coltello alzato mentre Tara armeggia con la serratura, in un prologo da manuale.</figcaption>
+</figure>
+<p>La notizia raggiunge a Modesto la sorella maggiore di Tara, Sam (Melissa Barrera), che anni prima ha lasciato Woodsboro e la famiglia. Sam torna in città insieme al fidanzato Richie (Jack Quaid), un ragazzo affabile che di horror non sa niente e che proprio per questo, nella logica del film, funziona da controcampo dello spettatore. Al capezzale di Tara si raccoglie il gruppo di amici della ragazza: Wes Hicks (Dylan Minnette), figlio della sceriffa Judy (Marley Shelton); i gemelli Chad (Mason Gooding) e Mindy Meeks-Martin (Jasmin Savoy Brown), nipoti di quel Randy che nel primo film enunciava le regole del genere; la fidanzata di Chad, Liv (Sonia Ben Ammar), e la stessa Amber. Il film li presenta tutti, uno dopo l'altro, come sospettati in potenza: la regola numero uno di Scream, del resto, è che chiunque può essere l'assassino.</p>
+<p>Sam, però, si porta dietro un segreto, e lo rivela alla sorella in una scena che è il vero motore del racconto: da ragazza ha scoperto di essere la figlia illegittima di Billy Loomis (Skeet Ulrich), uno dei due assassini del 1996. Da allora Billy le compare in visioni improvvise, nello specchio o alle spalle, come una presenza paterna che la invita a fare i conti con il proprio sangue. Mentre a Woodsboro arriva un primo cadavere, quello di Vince (Kyle Gallner), nipote dell'altro assassino originale, Stu Macher, Sam fa ciò che nella saga è diventato un rito: va a cercare Dewey Riley (David Arquette). L'ex sceriffo vive da solo in una roulotte, separato da Gale Weathers (Courteney Cox), invecchiato e disilluso, e accetta di aiutarla con la stanchezza di chi sa già come va a finire.</p>
+<figure class="article__figure">
+<img src="../img/scream_03.webp" alt="Ghostface in fondo a un corridoio d&#x27;ospedale, la testa appena inclinata" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>La geometria dei corridoi d&#x27;ospedale, con le loro luci radenti, isola Ghostface in attesa nella penombra.</figcaption>
+</figure>
+<p>L'assassino torna a colpire proprio in ospedale, dove Tara è ricoverata, e la sequenza è tra le più riuscite del film, giocata sulla geometria dei corridoi, sulle porte a vetri e sui tempi morti che precedono lo scatto. È qui che Mindy, la cinefila del gruppo, enuncia la teoria che regge l'intero meta-racconto: quello in corso non è un remake né un sequel, ma un &quot;requel&quot;, il seguito che finge di ricominciare, con nuovi protagonisti legati per sangue a quelli vecchi e i personaggi storici chiamati a fare da padrini. E in un requel, aggiunge, nessuno dei veterani è al sicuro. Dewey, intanto, telefona a Gale e a Sidney Prescott (Neve Campbell) per avvertirle; la prima arriva in città, la seconda, per il momento, preferisce restare lontana.</p>
+<figure class="article__figure">
+<img src="../img/scream_04.webp" alt="Judy Hicks sulla soglia di casa, nella luce dorata di un pomeriggio qualunque" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>Judy Hicks (Marley Shelton), sceriffa di Woodsboro, si affaccia sulla soglia in una luce dorata che non rassicura.</figcaption>
+</figure>
+<p>Le morti si susseguono senza riguardo per i sopravvissuti illustri. Judy e Wes vengono uccisi nella loro casa, in una sequenza costruita sul gioco dei falsi allarmi (sportelli che si chiudono, porte socchiuse, inquadrature che si allargano e ci obbligano a cercare la maschera nello sfondo), e il gruppo degli amici si riunisce a casa di Amber per una veglia improvvisata che ha l'aria di una festa. Sam decide di portare via Tara dalla città, e quando torna in ospedale a prenderla, insieme a Richie e a Dewey, Ghostface li aspetta. Dewey lo colpisce, lo crede a terra, gli volta le spalle. È l'errore che il genere non perdona, e il film lo sa: la morte di Dewey è il momento in cui il requel dichiara di fare sul serio, e quella che spinge finalmente Sidney a tornare a Woodsboro.</p>
+<details class="spoiler">
+<summary class="spoiler__summary">
+<span class="spoiler__icon" aria-hidden="true">!</span>
+<span class="spoiler__text">
+<strong>La seconda parte contiene spoiler</strong>
+<small>Da qui in avanti si rivela il finale. Tocca per continuare a leggere.</small>
+</span>
+</summary>
+<div class="spoiler__body">
+<p>La resa dei conti avviene nella casa di Amber, che è poi la vecchia casa di Stu Macher, la stessa del finale del 1996, con la stessa cucina e lo stesso divano davanti al televisore su cui ora scorre Stab. Mindy viene ferita, Chad viene accoltellato, Liv viene uccisa davanti agli occhi di tutti. Gli assassini si rivelano: sono Amber e Richie, due fan della saga di Stab che non hanno digerito l'ottavo capitolo e che hanno deciso di fornire materiale &quot;autentico&quot; a un nuovo film, con la figlia di Billy Loomis nel ruolo perfetto della colpevole. Richie si è avvicinato a Sam proprio per questo. Sidney e Gale arrivano a dar man forte, le donne del vecchio e del nuovo corso combattono insieme, e Sam, guidata un'ultima volta dalla visione del padre, uccide Richie con il coltello, assicurandosi che sia morto davvero. Amber, ustionata e ferita, si rialza come da tradizione, e a finirla con un colpo di pistola è Tara. Gale, alla fine, annuncia che scriverà un libro su quanto accaduto, ma senza concedere ai due assassini la fama che cercavano.</p>
+<figure class="article__figure article__figure--wide">
+<img src="../img/scream_05.webp" alt="La maschera in primo piano e la lama insanguinata alzata nella luce blu della cucina" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>Il blu freddo della cucina fa risaltare la maschera e la lama insanguinata, icona immutata della saga.</figcaption>
+</figure>
+<p>A conti fatti, il quinto Scream è un film più intelligente di quanto il suo titolo-fotocopia lasci intendere, e meno coraggioso di quanto il suo discorso pretenda. Provo a spiegarmi. Il bersaglio dichiarato è il fandom tossico, quello che rivendica il possesso di una saga e si sente tradito da ogni deviazione: Richie e Amber uccidono letteralmente per riportare Stab alle origini, e il film li smaschera con una certa ferocia, facendo di loro lo specchio deformato di un pubblico che chiede ai sequel di essere sempre lo stesso film. È un'idea forte, perfettamente in linea con il dispositivo inventato da Craven e Kevin Williamson nel 1996, quando Scream era già una riflessione sul genere fatta dall'interno del genere. Attenzione, però. Per mettere alla berlina chi vuole il ritorno all'identico, Bettinelli-Olpin e Gillett confezionano un film che di quel ritorno vive: la telefonata d'apertura, la casa di Stu Macher, i vecchi eroi, il padre assassino che appare come un fantasma benevolo. Il film tiene il piede in due scarpe, critica la nostalgia e intanto la serve in porzioni abbondanti, e la consapevolezza ironica con cui lo fa (i personaggi che ce lo spiegano mentre accade) non basta a scioglierne del tutto la contraddizione. Detto questo, i meriti sono concreti. La regia ha un senso del tempo e dello spazio che molti slasher recenti si sognano, gioca con il fuori campo e con i falsi spaventi come uno strumento musicale, e la violenza ha un peso fisico che la saga, negli ultimi capitoli, aveva un po' smarrito. Jenna Ortega e Melissa Barrera reggono il passaggio di consegne senza sfigurare accanto a Campbell e Cox, e la morte di Dewey, scritta con l'amarezza di un congedo, è forse il momento in cui il film smette di citare e trova un'emozione sua. Resta l'impressione di un'opera che sa benissimo che cosa sta facendo, e che proprio per questo fatica a sorprendere: le regole del requel enunciate da Mindy sono anche le regole che il film rispetta alla lettera. Torniamo a bomba, al telefono fisso del prologo. È un oggetto fuori tempo che il film rimette in scena sapendo che è fuori tempo, ed è l'immagine perfetta di questo Scream: un rito celebrato con mestiere e affetto, in memoria di chi lo aveva inventato, da registi che conoscono a memoria la liturgia. Non è poco. Ma il primo Scream, quella liturgia, la stava inventando.</p>
+</div>
+</details>
+
+      <p class="article__signature">— P. M.</p>
+    </div>
+
+    <!-- ---------- Colonna laterale ---------- -->
+    <aside class="article__aside">
+      <figure class="aside-poster">
+        <img src="../img/scream_poster.webp" alt="Locandina di Scream" width="780" height="1170" decoding="async">
+        <figcaption>Locandina ufficiale</figcaption>
+      </figure>
+      <div class="article__aside-sticky">
+      <div class="filmcard">
+        <h2 class="filmcard__title">La scheda</h2>
+        <dl class="filmcard__list">
+          <dt>Titolo</dt><dd>Scream</dd>
+          <dt>Regia</dt><dd>Matt Bettinelli-Olpin, Tyler Gillett</dd>
+          <dt>Sceneggiatura</dt><dd>James Vanderbilt, Guy Busick</dd>
+          <dt>Anno</dt><dd>2022</dd>
+          <dt>Durata</dt><dd><time datetime="PT114M">114 min</time></dd>
+          <dt>Genere</dt><dd>Horror, Slasher</dd>
+          <dt>Paese</dt><dd>Stati Uniti</dd>
+          <dt>Cast</dt><dd>Melissa Barrera, Jenna Ortega, Jack Quaid, Mason Gooding, Neve Campbell, Courteney Cox, David Arquette, Marley Shelton</dd>
+          <dt>Musiche</dt><dd>Brian Tyler</dd>
+          <dt>Fotografia</dt><dd>Brett Jutkiewicz</dd>
+          <dt>Uscita</dt><dd><time datetime="2022-01-14">14 gennaio 2022</time> (USA)</dd>
+        </dl>
+      </div>
+
+      <div class="authorcard">
+        <img class="authorcard__avatar" src="../img/autori/paolo-m.webp" alt="" width="58" height="58" loading="lazy" decoding="async">
+        <div>
+          <p class="authorcard__name">Paolo M.</p>
+          <p class="authorcard__bio">
+            Fondatore e unico autore de L'Antro. Appassionato di cinema horror, scrive per capire come funziona la paura e cosa racconta di noi.
+            <a href="../autori.html">Chi siamo</a>
+          </p>
+        </div>
+      </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ---------- Precedente / successiva ---------- -->
+  <nav class="container postnav" aria-label="Recensioni vicine">
+    <a class="postnav__link postnav__link--prev" href="last-night-in-soho.html">
+      <img src="../img/last_night_in_soho_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>← Recensione precedente</small><strong>Last Night in Soho</strong></span>
+    </a>
+    <a class="postnav__link postnav__link--next" href="the-house.html">
+      <img src="../img/the_house_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>Recensione successiva →</small><strong>The House</strong></span>
+    </a>
+  </nav>
+
+  <!-- ---------- Correlate ---------- -->
+  <section class="section" aria-labelledby="related-title">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="related-title">Continua a leggere</h2>
+          <p class="section__sub">Tre recensioni dall'archivio, a partire da quelle dello stesso regista.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="../recensioni.html">
+          Tutte le recensioni
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <div class="grid" id="relatedGrid">
+<article class="card">
+          <a class="card__media" href="x.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Slasher</span>
+            <img src="../img/x_sfondo.webp" alt="X" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2023-11-27">27 novembre 2023</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="x.html">X</a></h3>
+          <p class="card__meta"><span>regia di Ti West</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card">
+          <a class="card__media" href="pearl.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Slasher</span>
+            <img src="../img/pearl_sfondo.webp" alt="Pearl" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2024-04-27">27 aprile 2024</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="pearl.html">Pearl</a></h3>
+          <p class="card__meta"><span>regia di Ti West</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+<article class="card">
+          <a class="card__media" href="strange-darling.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Slasher</span>
+            <img src="../img/strange_darling_sfondo.webp" alt="Strange Darling" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2024-12-29">29 dicembre 2024</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="strange-darling.html">Strange Darling</a></h3>
+          <p class="card__meta"><span>regia di JT Mollner</span><span class="dot" aria-hidden="true"></span><span>2023</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</article>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+
+    <div class="site-footer__brand">
+      <a class="logo" href="../index.html" aria-label="L'Antro — home">
+        <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+        <span class="logo__text"><strong>L'</strong>Antro</span>
+      </a>
+      <p class="site-footer__about">
+        Recensioni di cinema scritte, senza fretta.
+        Un posto buio dove si parla di film per esteso.
+      </p>
+    </div>
+
+    <nav aria-labelledby="f-nav-1">
+      <h2 class="site-footer__title" id="f-nav-1">Esplora</h2>
+      <ul class="site-footer__list">
+        <li><a href="../index.html#home">Home</a></li>
+        <li><a href="../recensioni.html">Recensioni</a></li>
+        <li><a href="../archivio.html">Archivio</a></li>
+        <li><a href="../registi.html">Registi</a></li>
+        <li><a href="../gallery.html">Gallery</a></li>
+        <li><a href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <nav aria-labelledby="f-nav-2">
+      <h2 class="site-footer__title" id="f-nav-2">Ultime recensioni</h2>
+      <ul class="site-footer__list site-footer__list--latest" id="footerLatest">
+        <li><a href="../movies/resident-evil.html">Resident Evil <span>2026</span></a></li>
+        <li><a href="../movies/backrooms.html">Backrooms <span>2026</span></a></li>
+        <li><a href="../movies/hokum.html">Hokum <span>2026</span></a></li>
+        <li><a href="../movies/send-help.html">Send Help <span>2026</span></a></li>
+      </ul>
+    </nav>
+
+    <div>
+      <h2 class="site-footer__title">Resta aggiornato</h2>
+      <p class="site-footer__about">Una nuova recensione al mese, nell'ultima settimana del mese.</p>
+      <a class="btn btn--ghost btn--sm" href="../feed.xml">
+        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="2.2" fill="currentColor"/><path d="M3 10.5a10.5 10.5 0 0 1 10.5 10.5M3 3.5A17.5 17.5 0 0 1 20.5 21" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        Feed RSS
+      </a>
+    </div>
+
+  </div>
+  <div class="container site-footer__bottom">
+    <p>© <span id="year">2026</span> L'Antro. Testi di Paolo M., tutti i diritti riservati.</p>
+    <p class="site-footer__legal">Locandine e fotogrammi appartengono ai rispettivi aventi diritto e sono riprodotti a scopo di critica e discussione.</p>
+  </div>
+</footer>
+
+
+<button class="to-top" id="toTop" type="button" aria-label="Torna in cima" hidden>
+  <svg width="20" height="20" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Scream",
+  "description": "Recensione di Scream (2022) di Matt Bettinelli-Olpin, Tyler Gillett: A Woodsboro squilla di nuovo il telefono: Ghostface torna, e i vecchi eroi fanno da padrini a una nuova generazione. Bettinelli-Olpin e Gillett firmano un…",
+  "inLanguage": "it-IT",
+  "datePublished": "2023-06-29",
+  "dateModified": "2023-06-29",
+  "image": "https://www.lantro.example/img/scream_sfondo.webp",
+  "author": {
+    "@type": "Person",
+    "name": "Paolo M."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "L'Antro"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.lantro.example/movies/scream.html"
+  },
+  "isPartOf": {
+    "@type": "Blog",
+    "@id": "https://www.lantro.example/#blog"
+  },
+  "about": {
+    "@type": "Movie",
+    "name": "Scream",
+    "dateCreated": "2022",
+    "duration": "PT114M",
+    "genre": [
+      "Horror",
+      "Slasher"
+    ],
+    "director": {
+      "@type": "Person",
+      "name": "Matt Bettinelli-Olpin, Tyler Gillett"
+    },
+    "actor": [
+      {
+        "@type": "Person",
+        "name": "Melissa Barrera"
+      },
+      {
+        "@type": "Person",
+        "name": "Jenna Ortega"
+      },
+      {
+        "@type": "Person",
+        "name": "Jack Quaid"
+      },
+      {
+        "@type": "Person",
+        "name": "Mason Gooding"
+      }
+    ]
+  }
+}
+</script>
+
+
+<script src="../assets/js/catalog.js" defer></script>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

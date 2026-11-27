@@ -1,0 +1,20 @@
+{#- Scheda di un regista (da src/_data/registi.json). Prima di includerla: g = il regista -#}
+        <article class="dir" data-tags="{{ g.parole | esc }}">
+          <img class="dir__photo" src="{{ b }}img/{{ g.foto }}"
+               alt="Ritratto di {{ g.nome | esc }}" width="300" height="450" loading="lazy" decoding="async">
+          <div class="dir__body">
+            <p class="dir__kicker">{{ g.generi | esc }}</p>
+            <h3 class="dir__name"><a class="dir__all" href="{{ b }}recensioni.html?regista={{ g.nome | urlencode }}">{{ g.nome | esc }}</a></h3>
+            <p class="dir__bio">
+              {{ g.bio | safe }}
+            </p>
+            <p class="dir__link">
+              {%- for s in g.film %}{% set f = collections.recensioni | perSlug(s) %}{% if f %}
+              <a href="{{ b }}movies/{{ s }}.html">
+                {{ f.data.title | esc }}
+                <svg width="15" height="15" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+              {%- endif %}{% endfor %}
+            </p>
+          </div>
+        </article>

@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+
+<title>Fresh — L&#x27;Antro</title>
+<meta name="description" content="Recensione di Fresh (2022) di Mimi Cave: Stanca di appuntamenti disastrosi, Noa conosce al supermercato un uomo gentile e fuori dal comune, e accetta un weekend fuori città con lui. Mimi Cave…">
+<link rel="canonical" href="https://www.lantro.example/movies/fresh.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="L'Antro">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Fresh — L&#x27;Antro">
+<meta property="og:description" content="Recensione di Fresh (2022) di Mimi Cave: Stanca di appuntamenti disastrosi, Noa conosce al supermercato un uomo gentile e fuori dal comune, e accetta un weekend fuori città con lui. Mimi Cave…">
+<meta property="og:image" content="https://www.lantro.example/img/fresh_sfondo.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="32x32" href="../img/logo/logo-32.png">
+<link rel="apple-touch-icon" href="../img/logo/logo-180.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="L&#x27;Antro — Recensioni" href="../feed.xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap">
+
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Salta al contenuto</a>
+
+<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-camera" viewBox="0 0 32 24">
+    <rect x="0" y="2" width="21" height="20" rx="3" fill="currentColor"/>
+    <path d="M23 10l9-6v16l-9-6z" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-close" viewBox="0 0 24 24">
+    <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24">
+    <path d="M4 20l1-4.5L15.5 5A2.1 2.1 0 0 1 18.5 8L8 18.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24">
+    <path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24">
+    <path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24">
+    <path d="M9 4H4v5M15 4h5v5M15 20h5v-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+
+<!-- ============ HEADER ============ -->
+<header class="site-header is-solid" id="header">
+  <div class="container site-header__inner">
+
+    <a class="logo" href="../index.html" aria-label="L'Antro — home">
+      <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+      <span class="logo__text"><strong>L'</strong>Antro</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigazione principale">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="../index.html#home">Home</a></li>
+        <li><a class="nav__link is-active" href="../recensioni.html" aria-current="page">Recensioni</a></li>
+        <li><a class="nav__link" href="../archivio.html">Archivio</a></li>
+        <li><a class="nav__link" href="../registi.html">Registi</a></li>
+        <li><a class="nav__link" href="../gallery.html">Gallery</a></li>
+        <li><a class="nav__link" href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <button class="icon-btn" id="searchToggle" type="button"
+              aria-label="Apri la ricerca" aria-expanded="false" aria-controls="searchPanel">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"></use></svg>
+      </button>
+      <button class="burger" id="burger" type="button"
+              aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Pannello di ricerca -->
+  <div class="search-panel" id="searchPanel" hidden>
+    <div class="container search-panel__inner">
+      <form class="search-form" role="search" id="searchForm" method="get" action="../recensioni.html">
+        <svg class="search-form__icon" width="20" height="20" aria-hidden="true"><use href="#i-search"></use></svg>
+        <label class="visually-hidden" for="searchInput">Cerca una recensione</label>
+        <input class="search-form__input" id="searchInput" name="q" type="search"
+               placeholder="Cerca un film, un regista, un genere…" autocomplete="off">
+        <button class="icon-btn search-form__close" id="searchClose" type="button" aria-label="Chiudi la ricerca">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </form>
+      <p class="search-panel__hint" id="searchStatus" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</header>
+<div class="read-progress" id="readProgress" aria-hidden="true"><span></span></div>
+
+<main id="main">
+<article class="article">
+
+  <!-- ---------- Testata ---------- -->
+  <header class="article__head">
+    <div class="container article__head-inner">
+      <nav class="crumbs" aria-label="Percorso">
+        <a href="../index.html">Home</a> <span aria-hidden="true">/</span>
+        <a href="../recensioni.html">Recensioni</a> <span aria-hidden="true">/</span>
+        <span aria-current="page">Fresh</span>
+      </nav>
+      <p class="badge badge--static">Cannibali</p>
+      <h1 class="article__title">Fresh</h1>
+      <p class="article__standfirst">
+        Stanca di appuntamenti disastrosi, Noa conosce al supermercato un uomo gentile e fuori dal comune, e accetta un weekend fuori città con lui. Mimi Cave esordisce con un horror travestito da commedia romantica: Sebastian Stan magnifico, finale sbrigativo.
+      </p>
+      <p class="article__meta">
+        <span class="meta-item">
+          <svg class="ico-red" width="18" height="18" aria-hidden="true"><use href="#i-pen"></use></svg>
+          di <strong>Paolo M.</strong>
+        </span>
+        <span class="dot" aria-hidden="true"></span>
+        <time datetime="2023-08-30">30 agosto 2023</time>
+        <span class="dot" aria-hidden="true"></span>
+        <span class="meta-item">6 min di lettura</span>
+      </p>
+      <div class="share" role="group" aria-label="Condividi la recensione">
+        <span class="share__label">Condividi</span>
+        <a class="share__btn" data-share="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="share__btn" data-share="x" href="#" target="_blank" rel="noopener">X</a>
+        <a class="share__btn" data-share="facebook" href="#" target="_blank" rel="noopener">Facebook</a>
+        <button class="share__btn" data-share="copy" type="button">Copia link</button>
+      </div>
+    </div>
+  </header>
+  <figure class="article__hero" style="background-image:url('../img/fresh_sfondo.webp')">
+    <img src="../img/fresh_sfondo.webp"
+         alt="Fresh (Mimi Cave, 2022)" width="1280" height="720" fetchpriority="high" decoding="async">
+  </figure>
+
+  <!-- ---------- Corpo ---------- -->
+  <div class="container article__layout">
+
+    <div class="article__body">
+<p>Un uomo e una donna si incontrano al reparto frutta di un supermercato, davanti a un cestino di uva dal gusto di zucchero filato. Lui la invita ad assaggiarla, lei ride, lui le chiede il numero. È un incontro carino, quasi da commedia romantica, e Fresh, esordio nel lungometraggio di Mimi Cave presentato al Sundance nel gennaio del 2022 e distribuito negli Stati Uniti da Hulu, per una buona mezz'ora fa di tutto per sembrare proprio questo: una commedia romantica sulle difficoltà di trovare l'amore nell'epoca delle app di incontri. Poi, dopo una trentina di minuti, compaiono i titoli di testa. È l'espediente narrativo che dà forma all'intero film, scritto da Lauryn Kahn: il vero racconto comincia esattamente dove quello che credevamo di vedere finisce.</p>
+<figure class="article__figure">
+<img src="../img/fresh_01.webp" alt="Steve davanti alla bilancia del reparto frutta, un sacchetto d&#x27;uva in mano e un sorriso…" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>Steve (Sebastian Stan) al reparto frutta del supermercato, dove l&#x27;incontro con Noa ha l&#x27;aria di una commedia romantica.</figcaption>
+</figure>
+<p>La protagonista è Noa (Daisy Edgar-Jones), una giovane donna che vive da sola in città e che il prologo ci mostra alle prese con un appuntamento disastroso: un uomo maleducato, avaro e permaloso, che al momento del conto la insulta. Noa racconta tutto alla migliore amica Mollie (Jojo T. Gibbs), con la quale condivide una complicità ironica e affettuosa, e si rassegna all'idea che gli uomini decenti, là fuori, siano una specie estinta. Poi arriva Steve (Sebastian Stan), l'uomo del supermercato: un chirurgo plastico, dice, divertente, gentile, un po' goffo, che non usa le app e che si comporta come un ragazzo d'altri tempi.</p>
+<figure class="article__figure article__figure--wide">
+<img src="../img/fresh_02.webp" alt="Il primo appuntamento al bar, tra lampadari, legno lucido e luce soffusa" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>Noa (Daisy Edgar-Jones) e Steve al primo appuntamento, tra luci calde e legno lucido da pubblicità sentimentale.</figcaption>
+</figure>
+<p>Il primo appuntamento va bene, il secondo anche meglio. Steve è attento, ascolta, fa domande, ricorda i dettagli; Noa, che non si fidava più di nessuno, si lascia andare. Mimi Cave gira questa prima parte con una leggerezza quasi pubblicitaria, fatta di colori caldi, musica pop e primi piani luminosi, ma dissemina lungo la strada piccoli segnali d'allarme: Steve non ha social network, non ha amici in comune, preferisce non parlare della propria famiglia. Mollie lo nota e lo fa notare. Noa, innamorata, non vuole sentire, e la notte la passano insieme. Quando lui le propone un weekend fuori città, una piccola fuga romantica, lei accetta senza esitare.</p>
+<figure class="article__figure">
+<img src="../img/fresh_03.webp" alt="Steve addormentato tra i cuscini, la luce ambrata del mattino sul viso" width="1279" height="720" loading="lazy" decoding="async">
+<figcaption>La luce ambrata e i tessuti caldi avvolgono Steve addormentato: Mimi Cave gira l&#x27;intimità come una promessa.</figcaption>
+</figure>
+<p>Il weekend comincia a casa di lui, una villa isolata nel bosco, elegante e un po' fuori dal tempo, dove Steve le prepara un cocktail. Noa beve, si sente strana, perde i sensi. Si risveglia incatenata in una stanza spoglia, nel seminterrato. Solo a questo punto, con un colpo di teatro che è al tempo stesso uno scherzo crudele e una dichiarazione di poetica, il film ci mostra il suo titolo. Steve le spiega, con la stessa cortesia di prima, quale sarà il suo destino: lui non uccide le donne per piacere, ma per affari. Le tiene prigioniere, ne preleva la carne un pezzo alla volta e la rivende a una clientela di uomini ricchissimi che pagano somme enormi per mangiare carne umana. Noa, per adesso, è soltanto un magazzino. Il registro del film cambia senza cambiare davvero: la fotografia resta calda, la musica resta pop, Steve continua a ballare in cucina mentre prepara i pacchetti sottovuoto per i suoi clienti, e l'orrore nasce proprio dal fatto che la commedia romantica non si interrompe, ma prosegue con gli stessi colori dentro un seminterrato. Mimi Cave sceglie di mostrare pochissimo della macelleria vera e propria: ci bastano un frigorifero, un'etichetta, una vaschetta di plastica, perché il resto lo fa la nostra immaginazione, e il fuori campo, qui, è più eloquente di qualunque effetto speciale.</p>
+<figure class="article__figure">
+<img src="../img/fresh_04.webp" alt="Steve e Noa ballano nel salotto rosso fuoco della villa, tra divani anni Settanta e una…" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>Il salotto rosso fuoco, tra divani anni Settanta, fa del ballo di Steve e Noa una messinscena calcolata.</figcaption>
+</figure>
+<p>La seconda parte del film è un gioco di sopravvivenza giocato sul filo dell'ambiguità. Noa capisce che l'unica possibilità di salvezza è conquistare la fiducia del suo carceriere, e comincia a recitare la parte della donna che lo comprende, che lo trova affascinante, perfino che condivide le sue passioni. Accetta di cenare con lui, assaggia la carne che lui le serve, balla con lui nel salotto al suono di vecchie canzoni. Nelle stanze accanto ci sono altre prigioniere, tra cui Penny (Andrea Bang), con cui Noa riesce a comunicare attraverso le pareti. Intanto Mollie, preoccupata dal silenzio dell'amica, comincia a indagare: scopre che Steve ha usato un nome falso, ne rintraccia la vera identità e arriva fino alla moglie di lui, Ann (Charlotte Le Bon), che sembra non sapere nulla e che invece, come si scoprirà, è sua complice.</p>
+<figure class="article__figure article__figure--wide">
+<img src="../img/fresh_05.webp" alt="Steve stringe il volto di Noa con una mano, in una stanza in penombra" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>Steve stringe il volto di Noa nella penombra: un gesto quasi tenero che l&#x27;inquadratura trasforma in controllo.</figcaption>
+</figure>
+<details class="spoiler">
+<summary class="spoiler__summary">
+<span class="spoiler__icon" aria-hidden="true">!</span>
+<span class="spoiler__text">
+<strong>La seconda parte contiene spoiler</strong>
+<small>Da qui in avanti si rivela il finale. Tocca per continuare a leggere.</small>
+</span>
+</summary>
+<div class="spoiler__body">
+<p>La tensione cresce, Steve comincia a sospettare che la complicità di Noa sia soltanto una strategia, e il film si avvia verso un terzo atto violentissimo. Noa approfitta di un momento di intimità per aggredire Steve nel modo più brutale possibile, mordendogli i genitali, e riesce a liberarsi. Mollie, arrivata alla villa, viene sorpresa e catturata, ma la situazione si ribalta: le donne prigioniere si liberano a vicenda, combattono contro i loro carcerieri e riescono ad avere la meglio sia su Ann sia su Steve. L'ultima scena le ritrova insieme, sopravvissute, mentre la villa nel bosco resta alle loro spalle e la vita, malgrado tutto, ricomincia.</p>
+<p>A conti fatti, Fresh è un film che si regge su un'idea forte e su due attori in stato di grazia, ma che non sempre sa amministrare i pesi e le misure del proprio ingranaggio narrativo. L'idea forte è quella dell'inizio: la commedia romantica che si trasforma in horror, il ragazzo perfetto che diventa il mostro, il titolo che arriva dopo mezz'ora come un sipario che si apre su un altro palcoscenico. Non è soltanto un trucco; è il modo in cui il film costruisce la sua tesi, ovvero che il mercato degli incontri contemporaneo sia già una forma di consumo dei corpi, e che il cannibalismo di Steve non faccia che portare alle estreme conseguenze una logica che gli uomini del prologo condividono in forma più blanda. Da questo punto di vista il film è chiarissimo, perfino troppo: è un film a tesi, che dissemina i propri simboli con una certa insistenza (la carne, il cibo, il gusto, il &quot;fresco&quot; del titolo) e non sempre si fida dell'intelligenza dello spettatore. Sebastian Stan, però, è magnifico: il suo Steve è affascinante e repellente nello stesso movimento, un uomo che balla e cucina con la stessa grazia con cui seziona i corpi, e la sua normalità è la cosa più spaventosa del film. Daisy Edgar-Jones gli tiene testa con un'interpretazione fatta di sguardi e di pause, e la parte centrale, quella del gioco di seduzione tra prigioniera e carceriere, è la più riuscita e la più inquietante. Il terzo atto, invece, butta un po' la cosa in caciara: la violenza esplode in una sequenza di aggressioni e ribaltamenti che segue le regole dello slasher più convenzionale, e la sorellanza finale, per quanto giusta nelle intenzioni, arriva troppo in fretta per pesare davvero. Torniamo a bomba, al supermercato del prologo. L'uva dal gusto di zucchero filato è un'immagine perfetta: un frutto modificato per sembrare un dolce, qualcosa di naturale travestito da qualcosa di artificiale, o viceversa. Steve è esattamente questo, un predatore travestito da principe azzurro, e il film, per un'ora abbondante, riesce a farci provare il disagio di aver creduto al travestimento. Peccato per il finale, che quel disagio lo scioglie in uno sfogo liberatorio più rassicurante del necessario.</p>
+</div>
+</details>
+
+      <p class="article__signature">— P. M.</p>
+    </div>
+
+    <!-- ---------- Colonna laterale ---------- -->
+    <aside class="article__aside">
+      <figure class="aside-poster">
+        <img src="../img/fresh_poster.webp" alt="Locandina di Fresh" width="780" height="1170" decoding="async">
+        <figcaption>Locandina ufficiale</figcaption>
+      </figure>
+      <div class="article__aside-sticky">
+      <div class="filmcard">
+        <h2 class="filmcard__title">La scheda</h2>
+        <dl class="filmcard__list">
+          <dt>Titolo</dt><dd>Fresh</dd>
+          <dt>Regia</dt><dd>Mimi Cave</dd>
+          <dt>Sceneggiatura</dt><dd>Lauryn Kahn</dd>
+          <dt>Anno</dt><dd>2022</dd>
+          <dt>Durata</dt><dd><time datetime="PT114M">114 min</time></dd>
+          <dt>Genere</dt><dd>Horror, Thriller</dd>
+          <dt>Paese</dt><dd>Stati Uniti</dd>
+          <dt>Cast</dt><dd>Daisy Edgar-Jones, Sebastian Stan, Jojo T. Gibbs, Charlotte Le Bon, Andrea Bang, Dayo Okeniyi, Brett Dier</dd>
+          <dt>Musiche</dt><dd>Alex Somers</dd>
+          <dt>Fotografia</dt><dd>Pawel Pogorzelski</dd>
+          <dt>Uscita</dt><dd><time datetime="2022-03-04">4 marzo 2022</time> (USA, Hulu)</dd>
+        </dl>
+      </div>
+
+      <div class="authorcard">
+        <img class="authorcard__avatar" src="../img/autori/paolo-m.webp" alt="" width="58" height="58" loading="lazy" decoding="async">
+        <div>
+          <p class="authorcard__name">Paolo M.</p>
+          <p class="authorcard__bio">
+            Fondatore e unico autore de L'Antro. Appassionato di cinema horror, scrive per capire come funziona la paura e cosa racconta di noi.
+            <a href="../autori.html">Chi siamo</a>
+          </p>
+        </div>
+      </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ---------- Precedente / successiva ---------- -->
+  <nav class="container postnav" aria-label="Recensioni vicine">
+    <a class="postnav__link postnav__link--prev" href="the-house.html">
+      <img src="../img/the_house_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>← Recensione precedente</small><strong>The House</strong></span>
+    </a>
+    <a class="postnav__link postnav__link--next" href="watcher.html">
+      <img src="../img/watcher_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>Recensione successiva →</small><strong>Watcher</strong></span>
+    </a>
+  </nav>
+
+  <!-- ---------- Correlate ---------- -->
+  <section class="section" aria-labelledby="related-title">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="related-title">Continua a leggere</h2>
+          <p class="section__sub">Tre recensioni dall'archivio, a partire da quelle dello stesso regista.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="../recensioni.html">
+          Tutte le recensioni
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <div class="grid" id="relatedGrid">
+<article class="card">
+          <a class="card__media" href="bones-and-all.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Cannibali</span>
+            <img src="../img/bones_and_all_sfondo.webp" alt="Bones and All" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2024-03-31">31 marzo 2024</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="bones-and-all.html">Bones and All</a></h3>
+          <p class="card__meta"><span>regia di Luca Guadagnino</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+<article class="card">
+          <a class="card__media" href="raw.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Cannibali</span>
+            <img src="../img/raw_sfondo.webp" alt="Raw" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2021-02-23">23 febbraio 2021</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="raw.html">Raw</a></h3>
+          <p class="card__meta"><span>regia di Julia Ducournau</span><span class="dot" aria-hidden="true"></span><span>2016</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card">
+          <a class="card__media" href="watcher.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Psicologico</span>
+            <img src="../img/watcher_sfondo.webp" alt="Watcher" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2023-09-26">26 settembre 2023</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="watcher.html">Watcher</a></h3>
+          <p class="card__meta"><span>regia di Chloe Okuno</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</article>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+
+    <div class="site-footer__brand">
+      <a class="logo" href="../index.html" aria-label="L'Antro — home">
+        <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+        <span class="logo__text"><strong>L'</strong>Antro</span>
+      </a>
+      <p class="site-footer__about">
+        Recensioni di cinema scritte, senza fretta.
+        Un posto buio dove si parla di film per esteso.
+      </p>
+    </div>
+
+    <nav aria-labelledby="f-nav-1">
+      <h2 class="site-footer__title" id="f-nav-1">Esplora</h2>
+      <ul class="site-footer__list">
+        <li><a href="../index.html#home">Home</a></li>
+        <li><a href="../recensioni.html">Recensioni</a></li>
+        <li><a href="../archivio.html">Archivio</a></li>
+        <li><a href="../registi.html">Registi</a></li>
+        <li><a href="../gallery.html">Gallery</a></li>
+        <li><a href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <nav aria-labelledby="f-nav-2">
+      <h2 class="site-footer__title" id="f-nav-2">Ultime recensioni</h2>
+      <ul class="site-footer__list site-footer__list--latest" id="footerLatest">
+        <li><a href="../movies/resident-evil.html">Resident Evil <span>2026</span></a></li>
+        <li><a href="../movies/backrooms.html">Backrooms <span>2026</span></a></li>
+        <li><a href="../movies/hokum.html">Hokum <span>2026</span></a></li>
+        <li><a href="../movies/send-help.html">Send Help <span>2026</span></a></li>
+      </ul>
+    </nav>
+
+    <div>
+      <h2 class="site-footer__title">Resta aggiornato</h2>
+      <p class="site-footer__about">Una nuova recensione al mese, nell'ultima settimana del mese.</p>
+      <a class="btn btn--ghost btn--sm" href="../feed.xml">
+        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="2.2" fill="currentColor"/><path d="M3 10.5a10.5 10.5 0 0 1 10.5 10.5M3 3.5A17.5 17.5 0 0 1 20.5 21" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        Feed RSS
+      </a>
+    </div>
+
+  </div>
+  <div class="container site-footer__bottom">
+    <p>© <span id="year">2026</span> L'Antro. Testi di Paolo M., tutti i diritti riservati.</p>
+    <p class="site-footer__legal">Locandine e fotogrammi appartengono ai rispettivi aventi diritto e sono riprodotti a scopo di critica e discussione.</p>
+  </div>
+</footer>
+
+
+<button class="to-top" id="toTop" type="button" aria-label="Torna in cima" hidden>
+  <svg width="20" height="20" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Fresh",
+  "description": "Recensione di Fresh (2022) di Mimi Cave: Stanca di appuntamenti disastrosi, Noa conosce al supermercato un uomo gentile e fuori dal comune, e accetta un weekend fuori città con lui. Mimi Cave…",
+  "inLanguage": "it-IT",
+  "datePublished": "2023-08-30",
+  "dateModified": "2023-08-30",
+  "image": "https://www.lantro.example/img/fresh_sfondo.webp",
+  "author": {
+    "@type": "Person",
+    "name": "Paolo M."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "L'Antro"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.lantro.example/movies/fresh.html"
+  },
+  "isPartOf": {
+    "@type": "Blog",
+    "@id": "https://www.lantro.example/#blog"
+  },
+  "about": {
+    "@type": "Movie",
+    "name": "Fresh",
+    "dateCreated": "2022",
+    "duration": "PT114M",
+    "genre": [
+      "Horror",
+      "Thriller"
+    ],
+    "director": {
+      "@type": "Person",
+      "name": "Mimi Cave"
+    },
+    "actor": [
+      {
+        "@type": "Person",
+        "name": "Daisy Edgar-Jones"
+      },
+      {
+        "@type": "Person",
+        "name": "Sebastian Stan"
+      },
+      {
+        "@type": "Person",
+        "name": "Jojo T. Gibbs"
+      }
+    ]
+  }
+}
+</script>
+
+
+<script src="../assets/js/catalog.js" defer></script>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

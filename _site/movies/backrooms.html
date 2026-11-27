@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+
+<title>Backrooms — L&#x27;Antro</title>
+<meta name="description" content="Recensione di Backrooms (2026) di Kane Parsons: Un venditore di mobili in crisi nota una fessura nel muro del negozio e cade in un labirinto infinito di corridoi gialli. Kane Parsons porta al cinema la…">
+<link rel="canonical" href="https://www.lantro.example/movies/backrooms.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="L'Antro">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Backrooms — L&#x27;Antro">
+<meta property="og:description" content="Recensione di Backrooms (2026) di Kane Parsons: Un venditore di mobili in crisi nota una fessura nel muro del negozio e cade in un labirinto infinito di corridoi gialli. Kane Parsons porta al cinema la…">
+<meta property="og:image" content="https://www.lantro.example/img/backrooms_sfondo.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="32x32" href="../img/logo/logo-32.png">
+<link rel="apple-touch-icon" href="../img/logo/logo-180.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="L&#x27;Antro — Recensioni" href="../feed.xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap">
+
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Salta al contenuto</a>
+
+<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-camera" viewBox="0 0 32 24">
+    <rect x="0" y="2" width="21" height="20" rx="3" fill="currentColor"/>
+    <path d="M23 10l9-6v16l-9-6z" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-close" viewBox="0 0 24 24">
+    <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24">
+    <path d="M4 20l1-4.5L15.5 5A2.1 2.1 0 0 1 18.5 8L8 18.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24">
+    <path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24">
+    <path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24">
+    <path d="M9 4H4v5M15 4h5v5M15 20h5v-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+
+<!-- ============ HEADER ============ -->
+<header class="site-header is-solid" id="header">
+  <div class="container site-header__inner">
+
+    <a class="logo" href="../index.html" aria-label="L'Antro — home">
+      <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+      <span class="logo__text"><strong>L'</strong>Antro</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigazione principale">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="../index.html#home">Home</a></li>
+        <li><a class="nav__link is-active" href="../recensioni.html" aria-current="page">Recensioni</a></li>
+        <li><a class="nav__link" href="../archivio.html">Archivio</a></li>
+        <li><a class="nav__link" href="../registi.html">Registi</a></li>
+        <li><a class="nav__link" href="../gallery.html">Gallery</a></li>
+        <li><a class="nav__link" href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <button class="icon-btn" id="searchToggle" type="button"
+              aria-label="Apri la ricerca" aria-expanded="false" aria-controls="searchPanel">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"></use></svg>
+      </button>
+      <button class="burger" id="burger" type="button"
+              aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Pannello di ricerca -->
+  <div class="search-panel" id="searchPanel" hidden>
+    <div class="container search-panel__inner">
+      <form class="search-form" role="search" id="searchForm" method="get" action="../recensioni.html">
+        <svg class="search-form__icon" width="20" height="20" aria-hidden="true"><use href="#i-search"></use></svg>
+        <label class="visually-hidden" for="searchInput">Cerca una recensione</label>
+        <input class="search-form__input" id="searchInput" name="q" type="search"
+               placeholder="Cerca un film, un regista, un genere…" autocomplete="off">
+        <button class="icon-btn search-form__close" id="searchClose" type="button" aria-label="Chiudi la ricerca">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </form>
+      <p class="search-panel__hint" id="searchStatus" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</header>
+<div class="read-progress" id="readProgress" aria-hidden="true"><span></span></div>
+
+<main id="main">
+<article class="article">
+
+  <!-- ---------- Testata ---------- -->
+  <header class="article__head">
+    <div class="container article__head-inner">
+      <nav class="crumbs" aria-label="Percorso">
+        <a href="../index.html">Home</a> <span aria-hidden="true">/</span>
+        <a href="../recensioni.html">Recensioni</a> <span aria-hidden="true">/</span>
+        <span aria-current="page">Backrooms</span>
+      </nav>
+      <p class="badge badge--static">Fantascienza horror</p>
+      <h1 class="article__title">Backrooms</h1>
+      <p class="article__standfirst">
+        Un venditore di mobili in crisi nota una fessura nel muro del negozio e cade in un labirinto infinito di corridoi gialli. Kane Parsons porta al cinema la leggenda del web: messa in scena impressionante, sceneggiatura ancora acerba.
+      </p>
+      <p class="article__meta">
+        <span class="meta-item">
+          <svg class="ico-red" width="18" height="18" aria-hidden="true"><use href="#i-pen"></use></svg>
+          di <strong>Paolo M.</strong>
+        </span>
+        <span class="dot" aria-hidden="true"></span>
+        <time datetime="2026-10-28">28 ottobre 2026</time>
+        <span class="dot" aria-hidden="true"></span>
+        <span class="meta-item">7 min di lettura</span>
+      </p>
+      <div class="share" role="group" aria-label="Condividi la recensione">
+        <span class="share__label">Condividi</span>
+        <a class="share__btn" data-share="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="share__btn" data-share="x" href="#" target="_blank" rel="noopener">X</a>
+        <a class="share__btn" data-share="facebook" href="#" target="_blank" rel="noopener">Facebook</a>
+        <button class="share__btn" data-share="copy" type="button">Copia link</button>
+      </div>
+    </div>
+  </header>
+  <figure class="article__hero" style="background-image:url('../img/backrooms_sfondo.webp')">
+    <img src="../img/backrooms_sfondo.webp"
+         alt="Backrooms (Kane Parsons, 2026)" width="1280" height="720" fetchpriority="high" decoding="async">
+  </figure>
+
+  <!-- ---------- Corpo ---------- -->
+  <div class="container article__layout">
+
+    <div class="article__body">
+<p>Tutto è cominciato con una fotografia. Una stanza vuota, la moquette umida, la carta da parati giallastra, i neon a soffitto: nessuna figura, nessun mostro, soltanto la sensazione di essere finiti in un posto in cui non si dovrebbe essere. Nel 2019 quell'immagine anonima è diventata su internet una leggenda collettiva, le Backrooms, uno spazio infinito dietro la realtà in cui si può cadere per sbaglio, scivolando fuori dal mondo nel punto sbagliato. Nel gennaio 2022 un ragazzo poco più che adolescente, Kane Parsons, ha cominciato a caricare sul suo canale YouTube, Kane Pixels, una serie di brevi video che fingevano di essere filmati ritrovati degli anni Ottanta e Novanta. Milioni di visualizzazioni dopo, A24 ha messo in cantiere il film, con James Wan, Shawn Levy e Osgood Perkins tra i produttori. Il risultato è uscito in sala a fine maggio 2026, ha incassato oltre quattrocento milioni di dollari, è diventato il maggior successo nella storia di A24 e ha fatto di Parsons, ventenne, il regista più giovane di sempre ad arrivare in testa al botteghino.</p>
+<p>Basterebbero questi numeri per fare di Backrooms un caso. A me però interessa un'altra domanda: è possibile trasformare una sensazione – perché questo, in fondo, sono le Backrooms – in un racconto lungo quasi due ore? La mia risposta, anticipo, è sì e no. Sì per lo spazio, che Parsons maneggia con una sicurezza sbalorditiva; no, o non del tutto, per la storia che la sceneggiatura di Will Soodik ci costruisce attorno.</p>
+<figure class="article__figure">
+<img src="../img/backrooms_01.webp" alt="Il negozio di mobili Cap&#x27;n Clark&#x27;s, con l&#x27;insegna del pirata e il parcheggio semideserto…" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>Il negozio di mobili di Clark, con il pirata come mascotte: la provincia californiana più ordinaria nasconde una crepa.</figcaption>
+</figure>
+<p>Il prologo è fedele alla serie: nel 1990 un esploratore dell'Async Research Institute, Naren Warne (Avan Jogia), si separa dal gruppo e si perde nei corridoi gialli, finché qualcosa che non vediamo lo raggiunge. Poi il film cambia passo e ci porta a San Jose, nel negozio di Clark (Chiwetel Ejiofor), architetto mancato che vende divani e poltrone con un pirata come mascotte e la propria vita in pezzi: beve, il matrimonio è finito, dorme in negozio. Va in terapia da Mary Kline (Renate Reinsve), che a sua volta si porta dietro un trauma, la demolizione della casa d'infanzia e la madre agorafobica finita in un istituto. Una notte, controllando il quadro elettrico, Clark nota una fessura luminosa in una parete. Si avvicina, e ci cade dentro.</p>
+<figure class="article__figure article__figure--wide">
+<img src="../img/backrooms_02.webp" alt="Lo spigolo di un palazzo bianco contro un cielo blu e una nuvola sfilacciata" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>Lo spigolo bianco di un palazzo ripreso dal basso: un&#x27;architettura anonima e troppo pulita, come un modello tridimensionale.</figcaption>
+</figure>
+<p>Qui il film mostra il suo pregio maggiore. Le Backrooms di Parsons non sono un set horror qualunque: sono un'architettura sbagliata, progettata dal regista con un programma di modellazione 3D e poi costruita in studio a Vancouver su migliaia di metri quadrati di moquette e carta da parati. Pavimenti che non combaciano, archi che si compenetrano, sedie abbandonate in mezzo a sale smisurate, oggetti che sembrano attraversare le pareti come in un videogioco difettoso. Il gioco di Parsons consiste nel trasformare il banale in minaccia: un neon che ronza, un corridoio in leggera pendenza, un mucchio di mobili ammassati senza criterio. Va da sé che Clark, il quale di mestiere vende proprio mobili e di formazione progetta edifici, è il visitatore ideale di questo inferno da catalogo.</p>
+<figure class="article__figure">
+<img src="../img/backrooms_03.webp" alt="Clark (Chiwetel Ejiofor) in camicia e pantaloni scuri al centro di una sala gialla senza…" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>Clark (Chiwetel Ejiofor) al centro di una sala gialla senza fine, tra moquette, neon e sedie abbandonate.</figcaption>
+</figure>
+<p>A mio parere Ejiofor è il motivo per cui il film tiene nella sua prima metà. Gli basta poco, una scrollata di spalle o una frase detta a mezza voce in seduta, per far capire che Clark è entrato nelle Backrooms molto prima di caderci dentro. Quando torna nel negozio e racconta tutto a Mary, lei non gli crede; allora lui convince la commessa Kat (Lukita Maxwell) e il suo fidanzato Bobby (Finn Bennett) ad accompagnarlo con una videocamera, per avere le prove. È la sequenza più riuscita del film, quella in cui Parsons recupera la grammatica del found footage che lo ha reso famoso e la fonde con la messa in scena tradizionale: Bobby viene trascinato via da una presenza invisibile lungo un corridoio in salita, Clark e Kat si separano, e lui finisce in un vicolo cieco dove lei lo vede attraverso una parete senza poterlo raggiungere. Clark posa la videocamera. Qualcosa la raccoglie, mentre Kat gli urla di voltarsi.</p>
+<figure class="article__figure">
+<img src="../img/backrooms_04.webp" alt="Clark guarda una catasta di sedie, poltrone, un televisore e una lampada ammucchiati sotto…" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>Mobili ammassati senza criterio sotto i neon: per Clark, che li vende, è un inferno da catalogo.</figcaption>
+</figure>
+<p>Detto questo, già qui si intravede la crepa. Il problema non è la paura, che Parsons sa distillare come pochi, con un uso del suono e dei vuoti che diversi critici americani hanno accostato a Eraserhead, a Shining e a Skinamarink. Il problema è il discorso. Il film vuole che le Backrooms siano anche un luogo della mente, il posto in cui finiscono i fallimenti, i ricordi demoliti, le case d'infanzia abbattute per fare spazio a qualcos'altro. Beatrice Loayza, sul New York Times, ha scritto che la sceneggiatura mette insieme idee sul trauma e sull'inconscio, con una spolverata di metafore sulla gentrificazione: un giudizio severo, ma non ingiusto. Il trauma di Mary in particolare resta un'annotazione a margine, esposto in seduta più che drammatizzato, e la seconda parte del film, quando lei entra a sua volta nelle Backrooms, deve caricarsi di un peso che il racconto non ha preparato abbastanza.</p>
+<details class="spoiler">
+<summary class="spoiler__summary">
+<span class="spoiler__icon" aria-hidden="true">!</span>
+<span class="spoiler__text">
+<strong>La seconda parte contiene spoiler</strong>
+<small>Da qui in avanti si rivela il finale. Tocca per continuare a leggere.</small>
+</span>
+</summary>
+<div class="spoiler__body">
+<p>Mary riceve un messaggio in segreteria in cui Clark le annuncia che resterà dall'altra parte. Preoccupata, va al negozio, attraversa la fessura e trova un murale tracciato in modo grossolano. Clark compare, visibilmente fuori di sé, e la strangola fino a farle perdere i sensi. Al risveglio Mary è legata a una sedia in una specie di sala da pranzo, insieme a Clark e a tre simulacri umani grotteschi e immobili. Clark le mostra che sono fatti di una sostanza bianca commestibile, poi apre un frigorifero e le fa vedere la testa mozzata di Kat. Vuole continuare la terapia. Lei invece lo affronta e gli rinfaccia l'incapacità di assumersi la responsabilità dei propri fallimenti, la ragione per cui la moglie se n'è andata. Clark comincia a liberarla, ma in quel momento arriva una sua copia gigantesca e distorta, vestita da pirata come la mascotte del negozio, che lo uccide e si lancia all'inseguimento di Mary attraverso spazi sempre più deformati, fino a una replica imperfetta del negozio.</p>
+<figure class="article__figure article__figure--wide">
+<img src="../img/backrooms_05.webp" alt="Mary (Renate Reinsve), il volto schizzato di sangue e gli occhi sbarrati, si infila in un…" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>Mary (Renate Reinsve), il volto schizzato di sangue, si infila tra due pareti gialle: la claustrofobia diventa architettura.</figcaption>
+</figure>
+<p>Messa all'angolo, Mary spezza la gamba di legno del mostro con un attaccapanni e lo colpisce in faccia con un pezzo di cemento della sua casa d'infanzia. La lotta fa scattare una trappola a gas dell'Async: arrivano uomini in tuta protettiva, il pirata viene neutralizzato e Mary portata nella loro struttura. Qui la interroga Phil (Mark Duplass), uno scienziato che le spiega come l'azienda costruisse macchinari per la risonanza magnetica prima di scoprire le Backrooms e dedicarsi a studiarle. Mary ripete la definizione di Clark: una copia difettosa, ricordata male, della realtà. Chiede se la lasceranno andare; Phil risponde che la decisione non spetta a lui. L'ultima immagine ci riporta dall'altra parte, in una replica approssimativa della stanza degli interrogatori, dove un simulacro deforme di Mary siede immobile e muto.</p>
+<p>Torniamo alla fotografia da cui tutto è partito. Quella stanza vuota faceva paura perché non spiegava niente, e Backrooms dà il meglio quando si ricorda di questa lezione: nell'esplorazione dei corridoi, nella sequenza della videocamera, nell'apparizione del pirata gigante, che è un'idea insieme ridicola e terrificante, degna di un incubo infantile. Il colpo di genio sta nel finale, con quel simulacro di Mary che chiude il cerchio senza bisogno di parole: le Backrooms non inghiottono le persone, le copiano male, e le copie restano. Per certi versi è anche una definizione del cinema, e di un regista cresciuto sugli schermi del computer. Detto questo, il film paga una sceneggiatura che vorrebbe dire troppe cose – il fallimento maschile, il lutto, la memoria, la città che cancella il proprio passato – e finisce per dirle tutte un po' in superficie, lasciando che sia la messa in scena a fare il lavoro pesante. A conti fatti Backrooms è un esordio impressionante sul piano visivo e ancora acerbo sul piano del racconto, il lavoro di un ventenne dal talento formale fuori scala che deve ancora imparare a fidarsi del vuoto quanto lo fanno i suoi spettatori. Ma la prossima volta che entreremo in un negozio di mobili deserto, sotto i neon, ci verrà da guardare le pareti con sospetto. Non è poco.</p>
+</div>
+</details>
+
+      <p class="article__signature">— P. M.</p>
+    </div>
+
+    <!-- ---------- Colonna laterale ---------- -->
+    <aside class="article__aside">
+      <figure class="aside-poster">
+        <img src="../img/backrooms_poster.webp" alt="Locandina di Backrooms" width="780" height="1170" decoding="async">
+        <figcaption>Locandina ufficiale</figcaption>
+      </figure>
+      <div class="article__aside-sticky">
+      <div class="filmcard">
+        <h2 class="filmcard__title">La scheda</h2>
+        <dl class="filmcard__list">
+          <dt>Titolo</dt><dd>Backrooms</dd>
+          <dt>Regia</dt><dd>Kane Parsons</dd>
+          <dt>Sceneggiatura</dt><dd>Will Soodik</dd>
+          <dt>Anno</dt><dd>2026</dd>
+          <dt>Durata</dt><dd><time datetime="PT110M">110 min</time></dd>
+          <dt>Genere</dt><dd>Horror, Fantascienza</dd>
+          <dt>Paese</dt><dd>USA</dd>
+          <dt>Cast</dt><dd>Chiwetel Ejiofor, Renate Reinsve, Mark Duplass, Finn Bennett, Lukita Maxwell, Avan Jogia, Robert Bobroczkyi, Krista Kosonen</dd>
+          <dt>Musiche</dt><dd>Edo Van Breemen, Kane Parsons</dd>
+          <dt>Fotografia</dt><dd>Jeremy Cox</dd>
+          <dt>Uscita</dt><dd><time datetime="2026-05-27">27 maggio 2026</time> (Italia)</dd>
+        </dl>
+      </div>
+
+      <div class="authorcard">
+        <img class="authorcard__avatar" src="../img/autori/paolo-m.webp" alt="" width="58" height="58" loading="lazy" decoding="async">
+        <div>
+          <p class="authorcard__name">Paolo M.</p>
+          <p class="authorcard__bio">
+            Fondatore e unico autore de L'Antro. Appassionato di cinema horror, scrive per capire come funziona la paura e cosa racconta di noi.
+            <a href="../autori.html">Chi siamo</a>
+          </p>
+        </div>
+      </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ---------- Precedente / successiva ---------- -->
+  <nav class="container postnav" aria-label="Recensioni vicine">
+    <a class="postnav__link postnav__link--prev" href="hokum.html">
+      <img src="../img/hokum_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>← Recensione precedente</small><strong>Hokum</strong></span>
+    </a>
+    <a class="postnav__link postnav__link--next" href="resident-evil.html">
+      <img src="../img/resident_evil_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>Recensione successiva →</small><strong>Resident Evil</strong></span>
+    </a>
+  </nav>
+
+  <!-- ---------- Correlate ---------- -->
+  <section class="section" aria-labelledby="related-title">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="related-title">Continua a leggere</h2>
+          <p class="section__sub">Tre recensioni dall'archivio, a partire da quelle dello stesso regista.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="../recensioni.html">
+          Tutte le recensioni
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <div class="grid" id="relatedGrid">
+<article class="card">
+          <a class="card__media" href="alien-romulus.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Fantascienza horror</span>
+            <img src="../img/alien_romulus_sfondo.webp" alt="Alien: Romulus" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2025-06-29">29 giugno 2025</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="alien-romulus.html">Alien: Romulus</a></h3>
+          <p class="card__meta"><span>regia di Fede Álvarez</span><span class="dot" aria-hidden="true"></span><span>2024</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+<article class="card">
+          <a class="card__media" href="color-out-of-space.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Fantascienza horror</span>
+            <img src="../img/color_out_of_space_sfondo.webp" alt="Color Out of Space" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2022-09-28">28 settembre 2022</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="color-out-of-space.html">Color Out of Space</a></h3>
+          <p class="card__meta"><span>regia di Richard Stanley</span><span class="dot" aria-hidden="true"></span><span>2019</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card">
+          <a class="card__media" href="annihilation.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Fantascienza horror</span>
+            <img src="../img/annihilation_sfondo.webp" alt="Annihilation" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2021-12-31">31 dicembre 2021</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="annihilation.html">Annihilation</a></h3>
+          <p class="card__meta"><span>regia di Alex Garland</span><span class="dot" aria-hidden="true"></span><span>2018</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</article>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+
+    <div class="site-footer__brand">
+      <a class="logo" href="../index.html" aria-label="L'Antro — home">
+        <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+        <span class="logo__text"><strong>L'</strong>Antro</span>
+      </a>
+      <p class="site-footer__about">
+        Recensioni di cinema scritte, senza fretta.
+        Un posto buio dove si parla di film per esteso.
+      </p>
+    </div>
+
+    <nav aria-labelledby="f-nav-1">
+      <h2 class="site-footer__title" id="f-nav-1">Esplora</h2>
+      <ul class="site-footer__list">
+        <li><a href="../index.html#home">Home</a></li>
+        <li><a href="../recensioni.html">Recensioni</a></li>
+        <li><a href="../archivio.html">Archivio</a></li>
+        <li><a href="../registi.html">Registi</a></li>
+        <li><a href="../gallery.html">Gallery</a></li>
+        <li><a href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <nav aria-labelledby="f-nav-2">
+      <h2 class="site-footer__title" id="f-nav-2">Ultime recensioni</h2>
+      <ul class="site-footer__list site-footer__list--latest" id="footerLatest">
+        <li><a href="../movies/resident-evil.html">Resident Evil <span>2026</span></a></li>
+        <li><a href="../movies/backrooms.html">Backrooms <span>2026</span></a></li>
+        <li><a href="../movies/hokum.html">Hokum <span>2026</span></a></li>
+        <li><a href="../movies/send-help.html">Send Help <span>2026</span></a></li>
+      </ul>
+    </nav>
+
+    <div>
+      <h2 class="site-footer__title">Resta aggiornato</h2>
+      <p class="site-footer__about">Una nuova recensione al mese, nell'ultima settimana del mese.</p>
+      <a class="btn btn--ghost btn--sm" href="../feed.xml">
+        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="2.2" fill="currentColor"/><path d="M3 10.5a10.5 10.5 0 0 1 10.5 10.5M3 3.5A17.5 17.5 0 0 1 20.5 21" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        Feed RSS
+      </a>
+    </div>
+
+  </div>
+  <div class="container site-footer__bottom">
+    <p>© <span id="year">2026</span> L'Antro. Testi di Paolo M., tutti i diritti riservati.</p>
+    <p class="site-footer__legal">Locandine e fotogrammi appartengono ai rispettivi aventi diritto e sono riprodotti a scopo di critica e discussione.</p>
+  </div>
+</footer>
+
+
+<button class="to-top" id="toTop" type="button" aria-label="Torna in cima" hidden>
+  <svg width="20" height="20" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Backrooms",
+  "description": "Recensione di Backrooms (2026) di Kane Parsons: Un venditore di mobili in crisi nota una fessura nel muro del negozio e cade in un labirinto infinito di corridoi gialli. Kane Parsons porta al cinema la…",
+  "inLanguage": "it-IT",
+  "datePublished": "2026-10-28",
+  "dateModified": "2026-10-28",
+  "image": "https://www.lantro.example/img/backrooms_sfondo.webp",
+  "author": {
+    "@type": "Person",
+    "name": "Paolo M."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "L'Antro"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.lantro.example/movies/backrooms.html"
+  },
+  "isPartOf": {
+    "@type": "Blog",
+    "@id": "https://www.lantro.example/#blog"
+  },
+  "about": {
+    "@type": "Movie",
+    "name": "Backrooms",
+    "dateCreated": "2026",
+    "duration": "PT110M",
+    "genre": [
+      "Horror",
+      "Fantascienza"
+    ],
+    "director": {
+      "@type": "Person",
+      "name": "Kane Parsons"
+    },
+    "actor": [
+      {
+        "@type": "Person",
+        "name": "Chiwetel Ejiofor"
+      },
+      {
+        "@type": "Person",
+        "name": "Renate Reinsve"
+      },
+      {
+        "@type": "Person",
+        "name": "Mark Duplass"
+      },
+      {
+        "@type": "Person",
+        "name": "Finn Bennett"
+      }
+    ]
+  }
+}
+</script>
+
+
+<script src="../assets/js/catalog.js" defer></script>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

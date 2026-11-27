@@ -1,0 +1,2014 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+
+<title>Archivio — L&#39;Antro</title>
+<meta name="description" content="L&#39;archivio de L&#39;Antro: tutti i film recensiti in ordine di uscita internazionale.">
+<link rel="canonical" href="https://www.lantro.example/archivio.html">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="L'Antro">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Archivio — L&#39;Antro">
+<meta property="og:description" content="L&#39;archivio de L&#39;Antro: tutti i film recensiti in ordine di uscita internazionale.">
+<meta property="og:image" content="https://www.lantro.example/img/presence_sfondo.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="32x32" href="img/logo/logo-32.png">
+<link rel="apple-touch-icon" href="img/logo/logo-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="L&#x27;Antro — Recensioni" href="feed.xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap">
+
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Salta al contenuto</a>
+
+<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-camera" viewBox="0 0 32 24">
+    <rect x="0" y="2" width="21" height="20" rx="3" fill="currentColor"/>
+    <path d="M23 10l9-6v16l-9-6z" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-close" viewBox="0 0 24 24">
+    <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24">
+    <path d="M4 20l1-4.5L15.5 5A2.1 2.1 0 0 1 18.5 8L8 18.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24">
+    <path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24">
+    <path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24">
+    <path d="M9 4H4v5M15 4h5v5M15 20h5v-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+
+<!-- ============ HEADER ============ -->
+<header class="site-header is-solid" id="header">
+  <div class="container site-header__inner">
+
+    <a class="logo" href="index.html" aria-label="L'Antro — home">
+      <img class="logo__icon" src="img/logo/logo-64.png" width="32" height="32" alt="">
+      <span class="logo__text"><strong>L'</strong>Antro</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigazione principale">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="index.html#home">Home</a></li>
+        <li><a class="nav__link" href="recensioni.html">Recensioni</a></li>
+        <li><a class="nav__link is-active" href="archivio.html" aria-current="page">Archivio</a></li>
+        <li><a class="nav__link" href="registi.html">Registi</a></li>
+        <li><a class="nav__link" href="gallery.html">Gallery</a></li>
+        <li><a class="nav__link" href="autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <button class="icon-btn" id="searchToggle" type="button"
+              aria-label="Apri la ricerca" aria-expanded="false" aria-controls="searchPanel">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"></use></svg>
+      </button>
+      <button class="burger" id="burger" type="button"
+              aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Pannello di ricerca -->
+  <div class="search-panel" id="searchPanel" hidden>
+    <div class="container search-panel__inner">
+      <form class="search-form" role="search" id="searchForm" method="get" action="recensioni.html">
+        <svg class="search-form__icon" width="20" height="20" aria-hidden="true"><use href="#i-search"></use></svg>
+        <label class="visually-hidden" for="searchInput">Cerca una recensione</label>
+        <input class="search-form__input" id="searchInput" name="q" type="search"
+               placeholder="Cerca un film, un regista, un genere…" autocomplete="off">
+        <button class="icon-btn search-form__close" id="searchClose" type="button" aria-label="Chiudi la ricerca">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </form>
+      <p class="search-panel__hint" id="searchStatus" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</header>
+
+
+<main id="main">
+
+
+  <section class="section" id="recensioni" aria-labelledby="archivio-title">
+    <div class="container">
+
+      <div class="section__head">
+        <div>
+          <nav class="crumbs" aria-label="Percorso">
+            <a href="index.html">Home</a> <span aria-hidden="true">/</span>
+            <span aria-current="page">Archivio</span>
+          </nav>
+          <h1 class="section__title" id="archivio-title">Archivio</h1>
+          <p class="section__sub">Tutti i film recensiti in ordine di uscita internazionale</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="recensioni.html">
+          Vai alle recensioni
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <ul class="revlist" id="revList">
+
+        <li class="revrow" data-tags="resident evil zach cregger horror azione 2026 videogioco capcom raccoon city umbrella zombie mutanti reboot austin abrams paul walter hauser paolo m">
+          <a class="revrow__link" href="movies/resident-evil.html">
+            <img class="revrow__poster" src="img/resident_evil_poster.webp"
+                 alt="Locandina di Resident Evil (Zach Cregger, 2026)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2026-09-16">16 settembre 2026</time> · uscita Francia</span>
+              <h2 class="revrow__title">Resident Evil</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Resident Evil (Zach Cregger, 2026)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="backrooms kane parsons horror fantascienza 2026 spazi liminali creepypasta youtube a24 labirinto trauma chiwetel ejiofor renate reinsve paolo m">
+          <a class="revrow__link" href="movies/backrooms.html">
+            <img class="revrow__poster" src="img/backrooms_poster.webp"
+                 alt="Locandina di Backrooms (Kane Parsons, 2026)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2026-05-27">27 maggio 2026</time> · uscita Italia</span>
+              <h2 class="revrow__title">Backrooms</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Backrooms (Kane Parsons, 2026)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="obsession curry barker horror thriller 2025 desiderio zampa di scimmia one wish willow amore ossessivo possesso blumhouse michael johnston inde navarrette paolo m">
+          <a class="revrow__link" href="movies/obsession.html">
+            <img class="revrow__poster" src="img/obsession_poster.webp"
+                 alt="Locandina di Obsession (Curry Barker, 2025)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2026-05-15">15 maggio 2026</time> · uscita USA</span>
+              <h2 class="revrow__title">Obsession</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Obsession (Curry Barker, 2025)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="hokum damian mccarthy horror thriller 2026 irlanda albergo strega cailleach fantasmi lutto scrittore halloween adam scott david wilmot paolo m">
+          <a class="revrow__link" href="movies/hokum.html">
+            <img class="revrow__poster" src="img/hokum_poster.webp"
+                 alt="Locandina di Hokum (Damian McCarthy, 2026)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2026-05-01">1 maggio 2026</time> · uscita USA</span>
+              <h2 class="revrow__title">Hokum</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Hokum (Damian McCarthy, 2026)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="send help sam raimi damian shannon mark swift horror commedia 2026 isola deserta naufragio sopravvivenza survivor ufficio capo dipendente potere rachel mcadams dylan o&#39;brien paolo m">
+          <a class="revrow__link" href="movies/send-help.html">
+            <img class="revrow__poster" src="img/send_help_poster.webp"
+                 alt="Locandina di Send Help (Sam Raimi, 2026)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2026-01-29">29 gennaio 2026</time> · uscita Italia</span>
+              <h2 class="revrow__title">Send Help</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Send Help (Sam Raimi, 2026)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="28 years later the bone temple 28 anni dopo il tempio delle ossa nia dacosta alex garland horror drammatico 2026 infetti zombie male satanismo jimmy savile sequel ralph fiennes jack o&#39;connell paolo m">
+          <a class="revrow__link" href="movies/28-years-later-the-bone-temple.html">
+            <img class="revrow__poster" src="img/28_years_later_the_bone_temple_poster.webp"
+                 alt="Locandina di 28 Years Later: The Bone Temple (Nia DaCosta, 2026)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2026-01-14">14 gennaio 2026</time> · uscita Regno Unito</span>
+              <h2 class="revrow__title">28 Years Later: The Bone Temple</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">28 Years Later: The Bone Temple (Nia DaCosta, 2026)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="keeper oz perkins osgood perkins horror folk horror 2025 casa nel bosco coppia anniversario creature patto nick lepard tatiana maslany rossif sutherland paolo m">
+          <a class="revrow__link" href="movies/keeper.html">
+            <img class="revrow__poster" src="img/keeper_poster.webp"
+                 alt="Locandina di Keeper (Oz Perkins, 2025)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2025-11-13">13 novembre 2025</time> · uscita Australia</span>
+              <h2 class="revrow__title">Keeper</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Keeper (Oz Perkins, 2025)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="frankenstein guillermo del toro horror fantastico drammatico 2025 mary shelley creatura padri e figli gotico netflix venezia oscar isaac jacob elordi paolo m">
+          <a class="revrow__link" href="movies/frankenstein.html">
+            <img class="revrow__poster" src="img/frankenstein_poster.webp"
+                 alt="Locandina di Frankenstein (Guillermo del Toro, 2025)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2025-10-17">17 ottobre 2025</time> · uscita USA</span>
+              <h2 class="revrow__title">Frankenstein</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Frankenstein (Guillermo del Toro, 2025)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="weapons zach cregger horror thriller mistero 2025 bambini scomparsi strega comunità capitoli fiaba nera julia garner josh brolin paolo m">
+          <a class="revrow__link" href="movies/weapons.html">
+            <img class="revrow__poster" src="img/weapons_poster.webp"
+                 alt="Locandina di Weapons (Zach Cregger, 2025)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2025-08-06">6 agosto 2025</time> · uscita Italia</span>
+              <h2 class="revrow__title">Weapons</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Weapons (Zach Cregger, 2025)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="together michael shanks horror commedia 2025 body horror coppia relazione fusione platone simposio anima gemella grotta dave franco alison brie paolo m">
+          <a class="revrow__link" href="movies/together.html">
+            <img class="revrow__poster" src="img/together_poster.webp"
+                 alt="Locandina di Together (Michael Shanks, 2025)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2025-07-30">30 luglio 2025</time> · uscita USA</span>
+              <h2 class="revrow__title">Together</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Together (Michael Shanks, 2025)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="28 years later 28 anni dopo danny boyle alex garland horror fantascienza drammatico 2025 infetti virus della rabbia lindisfarne inghilterra brexit memento mori sequel jodie comer ralph fiennes paolo m">
+          <a class="revrow__link" href="movies/28-years-later.html">
+            <img class="revrow__poster" src="img/28_years_later_poster.webp"
+                 alt="Locandina di 28 Years Later (Danny Boyle, 2025)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2025-06-20">20 giugno 2025</time> · uscita Regno Unito</span>
+              <h2 class="revrow__title">28 Years Later</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">28 Years Later (Danny Boyle, 2025)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="dangerous animals sean byrne horror thriller 2025 squali serial killer oceano gold coast australia prigionia sopravvivenza hassie harrison jai courtney paolo m">
+          <a class="revrow__link" href="movies/dangerous-animals.html">
+            <img class="revrow__poster" src="img/dangerous_animals_poster.webp"
+                 alt="Locandina di Dangerous Animals (Sean Byrne, 2025)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2025-06-06">6 giugno 2025</time> · uscita USA</span>
+              <h2 class="revrow__title">Dangerous Animals</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Dangerous Animals (Sean Byrne, 2025)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="bring her back danny e michael philippou horror drammatico 2025 lutto possessione rituale affidamento madre piscina australia sally hawkins billy barratt paolo m">
+          <a class="revrow__link" href="movies/bring-her-back.html">
+            <img class="revrow__poster" src="img/bring_her_back_poster.webp"
+                 alt="Locandina di Bring Her Back (Danny e Michael Philippou, 2025)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2025-05-29">29 maggio 2025</time> · uscita Australia</span>
+              <h2 class="revrow__title">Bring Her Back</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Bring Her Back (Danny e Michael Philippou, 2025)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="sinners i peccatori ryan coogler horror drammatico musicale 2025 vampiri blues mississippi juke joint gemelli razzismo ku klux klan michael b jordan hailee steinfeld paolo m">
+          <a class="revrow__link" href="movies/sinners.html">
+            <img class="revrow__poster" src="img/sinners_poster.webp"
+                 alt="Locandina di Sinners (Ryan Coogler, 2025)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2025-04-18">18 aprile 2025</time> · uscita USA</span>
+              <h2 class="revrow__title">Sinners</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Sinners (Ryan Coogler, 2025)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="the ugly stepsister den stygge stesøsteren emilie blichfeldt horror fantastico commedia 2025 body horror cenerentola fiaba grimm bellezza chirurgia estetica sorellastra lea myren ane dahl torp paolo m">
+          <a class="revrow__link" href="movies/the-ugly-stepsister.html">
+            <img class="revrow__poster" src="img/the_ugly_stepsister_poster.webp"
+                 alt="Locandina di The Ugly Stepsister (Emilie Blichfeldt, 2025)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2025-03-07">7 marzo 2025</time> · uscita Norvegia</span>
+              <h2 class="revrow__title">The Ugly Stepsister</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">The Ugly Stepsister (Emilie Blichfeldt, 2025)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="presence presence steven soderbergh horror drammatico 2024 fantasma soggettiva casa famiglia lutto lucy liu paolo m">
+          <a class="revrow__link" href="movies/presence.html">
+            <img class="revrow__poster" src="img/presence_poster.webp"
+                 alt="Locandina di Presence (Steven Soderbergh, 2024)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2025-01-24">24 gennaio 2025</time> · uscita USA</span>
+              <h2 class="revrow__title">Presence</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Presence (Steven Soderbergh, 2024)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="wolf man leigh whannell horror thriller 2025 lupo mannaro licantropo universal blumhouse remake malattia padre famiglia assedio christopher abbott julia garner paolo m">
+          <a class="revrow__link" href="movies/wolf-man.html">
+            <img class="revrow__poster" src="img/wolf_man_poster.webp"
+                 alt="Locandina di Wolf Man (Leigh Whannell, 2025)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2025-01-15">15 gennaio 2025</time> · uscita Francia</span>
+              <h2 class="revrow__title">Wolf Man</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Wolf Man (Leigh Whannell, 2025)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="nosferatu robert eggers horror fantastico gotico 2024 remake murnau vampiro orlok dracula peste possessione desiderio lily-rose depp bill skarsgård paolo m">
+          <a class="revrow__link" href="movies/nosferatu.html">
+            <img class="revrow__poster" src="img/nosferatu_poster.webp"
+                 alt="Locandina di Nosferatu (Robert Eggers, 2024)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2024-12-25">25 dicembre 2024</time> · uscita USA</span>
+              <h2 class="revrow__title">Nosferatu</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Nosferatu (Robert Eggers, 2024)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="the substance coralie fargeat horror fantascienza satira body horror 2024 invecchiamento corpo bellezza doppio hollywood televisione demi moore margaret qualley paolo m">
+          <a class="revrow__link" href="movies/the-substance.html">
+            <img class="revrow__poster" src="img/the_substance_poster.webp"
+                 alt="Locandina di The Substance (Coralie Fargeat, 2024)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2024-09-20">20 settembre 2024</time> · uscita USA</span>
+              <h2 class="revrow__title">The Substance</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">The Substance (Coralie Fargeat, 2024)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="strange darling strange darling jt mollner thriller horror 2023 capitoli serial killer 35mm caccia willa fitzgerald kyle gallner paolo m">
+          <a class="revrow__link" href="movies/strange-darling.html">
+            <img class="revrow__poster" src="img/strange_darling_poster.webp"
+                 alt="Locandina di Strange Darling (JT Mollner, 2023)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2024-08-23">23 agosto 2024</time> · uscita USA</span>
+              <h2 class="revrow__title">Strange Darling</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Strange Darling (JT Mollner, 2023)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="alien romulus alien: romulus fede álvarez fantascienza horror 2024 xenomorfo weyland-yutani androide sfruttamento stazione spaziale facehugger cailee spaeny david jonsson paolo m">
+          <a class="revrow__link" href="movies/alien-romulus.html">
+            <img class="revrow__poster" src="img/alien_romulus_poster.webp"
+                 alt="Locandina di Alien: Romulus (Fede Álvarez, 2024)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2024-08-14">14 agosto 2024</time> · uscita Italia</span>
+              <h2 class="revrow__title">Alien: Romulus</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Alien: Romulus (Fede Álvarez, 2024)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="oddity damian mccarthy horror thriller 2024 irlanda fantasmi gemelle medium oggetti maledetti vendetta fantoccio carolyn bracken gwilym lee paolo m">
+          <a class="revrow__link" href="movies/oddity.html">
+            <img class="revrow__poster" src="img/oddity_poster.webp"
+                 alt="Locandina di Oddity (Damian McCarthy, 2024)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2024-07-19">19 luglio 2024</time> · uscita USA</span>
+              <h2 class="revrow__title">Oddity</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Oddity (Damian McCarthy, 2024)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="longlegs oz perkins osgood perkins horror thriller 2024 serial killer fbi satanismo bambole occulto madre figlia maika monroe nicolas cage paolo m">
+          <a class="revrow__link" href="movies/longlegs.html">
+            <img class="revrow__poster" src="img/longlegs_poster.webp"
+                 alt="Locandina di Longlegs (Oz Perkins, 2024)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2024-07-12">12 luglio 2024</time> · uscita USA</span>
+              <h2 class="revrow__title">Longlegs</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Longlegs (Oz Perkins, 2024)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="maxxxine ti west horror thriller slasher 2024 hollywood anni ottanta night stalker trilogia x pearl giallo mia goth kevin bacon paolo m">
+          <a class="revrow__link" href="movies/maxxxine.html">
+            <img class="revrow__poster" src="img/maxxxine_poster.webp"
+                 alt="Locandina di MaXXXine (Ti West, 2024)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2024-07-05">5 luglio 2024</time> · uscita USA</span>
+              <h2 class="revrow__title">MaXXXine</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">MaXXXine (Ti West, 2024)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="late night with the devil late night with the devil cameron e colin cairnes horror 2023 talk show 1977 halloween possessione found footage david dastmalchian paolo m">
+          <a class="revrow__link" href="movies/late-night-with-the-devil.html">
+            <img class="revrow__poster" src="img/late_night_with_the_devil_poster.webp"
+                 alt="Locandina di Late Night with the Devil (Cameron e Colin Cairnes, 2023)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2024-04-11">11 aprile 2024</time> · uscita Australia</span>
+              <h2 class="revrow__title">Late Night with the Devil</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Late Night with the Devil (Cameron e Colin Cairnes, 2023)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="when evil lurks cuando acecha la maldad demián rugna horror 2023 cuando acecha la maldad posseduti marcio campagna argentina fratelli paolo m">
+          <a class="revrow__link" href="movies/when-evil-lurks.html">
+            <img class="revrow__poster" src="img/when_evil_lurks_poster.webp"
+                 alt="Locandina di When Evil Lurks (Demián Rugna, 2023)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2023-10-05">5 ottobre 2023</time> · uscita Argentina</span>
+              <h2 class="revrow__title">When Evil Lurks</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Cuando acecha la maldad (Demián Rugna, 2023)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="talk to me talk to me danny e michael philippou horror 2022 mano imbalsamata possessione adolescenti adelaide a24 sophie wilde paolo m">
+          <a class="revrow__link" href="movies/talk-to-me.html">
+            <img class="revrow__poster" src="img/talk_to_me_poster.webp"
+                 alt="Locandina di Talk to Me (Danny e Michael Philippou, 2022)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2023-07-27">27 luglio 2023</time> · uscita Australia</span>
+              <h2 class="revrow__title">Talk to Me</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Talk to Me (Danny e Michael Philippou, 2022)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="the boogeyman the boogeyman rob savage horror 2023 stephen king armadio buio lutto sorelle sophie thatcher paolo m">
+          <a class="revrow__link" href="movies/the-boogeyman.html">
+            <img class="revrow__poster" src="img/the_boogeyman_poster.webp"
+                 alt="Locandina di The Boogeyman (Rob Savage, 2023)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2023-06-02">2 giugno 2023</time> · uscita USA</span>
+              <h2 class="revrow__title">The Boogeyman</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">The Boogeyman (Rob Savage, 2023)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="infinity pool infinity pool brandon cronenberg horror fantascienza 2023 resort cloni vacanza impunità alexander skarsgard mia goth paolo m">
+          <a class="revrow__link" href="movies/infinity-pool.html">
+            <img class="revrow__poster" src="img/infinity_pool_poster.webp"
+                 alt="Locandina di Infinity Pool (Brandon Cronenberg, 2023)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2023-01-27">27 gennaio 2023</time> · uscita Canada</span>
+              <h2 class="revrow__title">Infinity Pool</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Infinity Pool (Brandon Cronenberg, 2023)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="bones and all bones and all luca guadagnino drammatico horror 2022 cannibali road movie america anni ottanta taylor russell timothee chalamet paolo m">
+          <a class="revrow__link" href="movies/bones-and-all.html">
+            <img class="revrow__poster" src="img/bones_and_all_poster.webp"
+                 alt="Locandina di Bones and All (Luca Guadagnino, 2022)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2022-11-23">23 novembre 2022</time> · uscita Italia</span>
+              <h2 class="revrow__title">Bones and All</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Bones and All (Luca Guadagnino, 2022)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="the menu the menu mark mylod thriller commedia nera 2022 chef ristorante isola alta cucina satira ralph fiennes anya taylor-joy paolo m">
+          <a class="revrow__link" href="movies/the-menu.html">
+            <img class="revrow__poster" src="img/the_menu_poster.webp"
+                 alt="Locandina di The Menu (Mark Mylod, 2022)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2022-11-18">18 novembre 2022</time> · uscita USA</span>
+              <h2 class="revrow__title">The Menu</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">The Menu (Mark Mylod, 2022)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="smile smile parker finn horror 2022 sorriso maledizione trauma psichiatra sosie bacon paolo m">
+          <a class="revrow__link" href="movies/smile.html">
+            <img class="revrow__poster" src="img/smile_poster.webp"
+                 alt="Locandina di Smile (Parker Finn, 2022)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2022-09-30">30 settembre 2022</time> · uscita USA</span>
+              <h2 class="revrow__title">Smile</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Smile (Parker Finn, 2022)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="pearl pearl ti west horror drammatico 2022 prequel x fattoria 1918 technicolor sogno star a24 mia goth paolo m">
+          <a class="revrow__link" href="movies/pearl.html">
+            <img class="revrow__poster" src="img/pearl_poster.webp"
+                 alt="Locandina di Pearl (Ti West, 2022)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2022-09-16">16 settembre 2022</time> · uscita USA</span>
+              <h2 class="revrow__title">Pearl</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Pearl (Ti West, 2022)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="barbarian barbarian zach cregger horror 2022 airbnb detroit cantina tunnel madre georgina campbell justin long paolo m">
+          <a class="revrow__link" href="movies/barbarian.html">
+            <img class="revrow__poster" src="img/barbarian_poster.webp"
+                 alt="Locandina di Barbarian (Zach Cregger, 2022)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2022-09-09">9 settembre 2022</time> · uscita USA</span>
+              <h2 class="revrow__title">Barbarian</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Barbarian (Zach Cregger, 2022)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="mad god mad god phil tippett animazione horror 2021 stop motion passo uno assassino palombaro inferno tippett paolo m">
+          <a class="revrow__link" href="movies/mad-god.html">
+            <img class="revrow__poster" src="img/mad_god_poster.webp"
+                 alt="Locandina di Mad God (Phil Tippett, 2021)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2022-06-16">16 giugno 2022</time> · uscita USA, Shudder</span>
+              <h2 class="revrow__title">Mad God</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Mad God (Phil Tippett, 2021)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="watcher watcher chloe okuno thriller horror 2022 bucarest finestra vicino stalker paranoia maika monroe paolo m">
+          <a class="revrow__link" href="movies/watcher.html">
+            <img class="revrow__poster" src="img/watcher_poster.webp"
+                 alt="Locandina di Watcher (Chloe Okuno, 2022)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2022-06-03">3 giugno 2022</time> · uscita USA</span>
+              <h2 class="revrow__title">Watcher</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Watcher (Chloe Okuno, 2022)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="crimes of the future crimes of the future david cronenberg body horror fantascienza 2022 organi chirurgia performance corpo viggo mortensen lea seydoux kristen stewart paolo m">
+          <a class="revrow__link" href="movies/crimes-of-the-future.html">
+            <img class="revrow__poster" src="img/crimes_of_the_future_poster.webp"
+                 alt="Locandina di Crimes of the Future (David Cronenberg, 2022)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2022-06-03">3 giugno 2022</time> · uscita Canada</span>
+              <h2 class="revrow__title">Crimes of the Future</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Crimes of the Future (David Cronenberg, 2022)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="men men alex garland horror folk horror 2022 campagna inglese lutto green man a24 jessie buckley rory kinnear paolo m">
+          <a class="revrow__link" href="movies/men.html">
+            <img class="revrow__poster" src="img/men_poster.webp"
+                 alt="Locandina di Men (Alex Garland, 2022)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2022-06-01">1 giugno 2022</time> · uscita Regno Unito</span>
+              <h2 class="revrow__title">Men</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Men (Alex Garland, 2022)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="x x ti west horror slasher 2022 a sexy horror story texas 1979 porno fattoria maxine pearl a24 mia goth paolo m">
+          <a class="revrow__link" href="movies/x.html">
+            <img class="revrow__poster" src="img/x_poster.webp"
+                 alt="Locandina di X (Ti West, 2022)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2022-03-18">18 marzo 2022</time> · uscita USA</span>
+              <h2 class="revrow__title">X</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">X (Ti West, 2022)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="speak no evil gæsterne christian tafdrup horror thriller 2022 gæsterne ospiti vacanza olanda danesi cortesia paolo m">
+          <a class="revrow__link" href="movies/speak-no-evil.html">
+            <img class="revrow__poster" src="img/speak_no_evil_poster.webp"
+                 alt="Locandina di Speak No Evil (Christian Tafdrup, 2022)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2022-03-17">17 marzo 2022</time> · uscita Danimarca</span>
+              <h2 class="revrow__title">Speak No Evil</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Gæsterne (Christian Tafdrup, 2022)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="fresh fresh mimi cave horror thriller 2022 appuntamento cannibalismo carne dating daisy edgar-jones sebastian stan paolo m">
+          <a class="revrow__link" href="movies/fresh.html">
+            <img class="revrow__poster" src="img/fresh_poster.webp"
+                 alt="Locandina di Fresh (Mimi Cave, 2022)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2022-03-04">4 marzo 2022</time> · uscita USA, Hulu</span>
+              <h2 class="revrow__title">Fresh</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Fresh (Mimi Cave, 2022)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="scream scream matt bettinelli-olpin, tyler gillett horror slasher 2022 ghostface woodsboro requel slasher wes craven jenna ortega neve campbell paolo m">
+          <a class="revrow__link" href="movies/scream.html">
+            <img class="revrow__poster" src="img/scream_poster.webp"
+                 alt="Locandina di Scream (Matt Bettinelli-Olpin, Tyler Gillett, 2022)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2022-01-14">14 gennaio 2022</time> · uscita USA</span>
+              <h2 class="revrow__title">Scream</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Scream (Matt Bettinelli-Olpin, Tyler Gillett, 2022)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="the house the house emma de swaef, marc james roels, niki lindroth von bahr, paloma baeza animazione horror 2022 stop motion antologia casa netflix topi gatti paolo m">
+          <a class="revrow__link" href="movies/the-house.html">
+            <img class="revrow__poster" src="img/the_house_poster.webp"
+                 alt="Locandina di The House (Emma de Swaef, Marc James Roels, Niki Lindroth von Bahr, Paloma Baeza, 2022)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2022-01-14">14 gennaio 2022</time> · uscita Netflix</span>
+              <h2 class="revrow__title">The House</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">The House (Emma de Swaef, Marc James Roels, Niki Lindroth von Bahr, Paloma Baeza, 2022)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="last night in soho last night in soho edgar wright horror thriller 2021 londra anni sessanta soho fantasmi moda thomasin mckenzie anya taylor-joy paolo m">
+          <a class="revrow__link" href="movies/last-night-in-soho.html">
+            <img class="revrow__poster" src="img/last_night_in_soho_poster.webp"
+                 alt="Locandina di Last Night in Soho (Edgar Wright, 2021)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2021-10-29">29 ottobre 2021</time> · uscita Regno Unito</span>
+              <h2 class="revrow__title">Last Night in Soho</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Last Night in Soho (Edgar Wright, 2021)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="candyman candyman nia dacosta horror 2021 cabrini green api specchio leggenda jordan peele yahya abdul-mateen paolo m">
+          <a class="revrow__link" href="movies/candyman.html">
+            <img class="revrow__poster" src="img/candyman_poster.webp"
+                 alt="Locandina di Candyman (Nia DaCosta, 2021)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2021-08-27">27 agosto 2021</time> · uscita USA</span>
+              <h2 class="revrow__title">Candyman</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Candyman (Nia DaCosta, 2021)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="titane titane julia ducournau body horror drammatico 2021 palma d&#39;oro auto metallo pompieri agathe rousselle vincent lindon paolo m">
+          <a class="revrow__link" href="movies/titane.html">
+            <img class="revrow__poster" src="img/titane_poster.webp"
+                 alt="Locandina di Titane (Julia Ducournau, 2021)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2021-07-14">14 luglio 2021</time> · uscita Francia</span>
+              <h2 class="revrow__title">Titane</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Titane (Julia Ducournau, 2021)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="the sadness ku bei rob jabbaz horror 2021 taipei epidemia virus alvin infetti splatter regina lei paolo m">
+          <a class="revrow__link" href="movies/the-sadness.html">
+            <img class="revrow__poster" src="img/the_sadness_poster.webp"
+                 alt="Locandina di The Sadness (Rob Jabbaz, 2021)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2021-01-22">22 gennaio 2021</time> · uscita Taiwan</span>
+              <h2 class="revrow__title">The Sadness</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Ku bei (Rob Jabbaz, 2021)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="run run aneesh chaganty thriller horror 2020 madre figlia sedia a rotelle farmaci munchausen sarah paulson paolo m">
+          <a class="revrow__link" href="movies/run.html">
+            <img class="revrow__poster" src="img/run_poster.webp"
+                 alt="Locandina di Run (Aneesh Chaganty, 2020)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2020-11-20">20 novembre 2020</time> · uscita USA, Hulu</span>
+              <h2 class="revrow__title">Run</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Run (Aneesh Chaganty, 2020)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="the invisible man the invisible man leigh whannell horror thriller 2020 l&#39;uomo invisibile violenza domestica controllo blumhouse elisabeth moss paolo m">
+          <a class="revrow__link" href="movies/the-invisible-man.html">
+            <img class="revrow__poster" src="img/the_invisible_man_poster.webp"
+                 alt="Locandina di The Invisible Man (Leigh Whannell, 2020)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2020-02-28">28 febbraio 2020</time> · uscita USA</span>
+              <h2 class="revrow__title">The Invisible Man</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">The Invisible Man (Leigh Whannell, 2020)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="gretel e hansel gretel &amp; hansel oz perkins horror fantasy 2020 fiaba grimm strega bosco sophia lillis alice krige paolo m">
+          <a class="revrow__link" href="movies/gretel-e-hansel.html">
+            <img class="revrow__poster" src="img/gretel_e_hansel_poster.webp"
+                 alt="Locandina di Gretel e Hansel (Oz Perkins, 2020)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2020-01-31">31 gennaio 2020</time> · uscita USA</span>
+              <h2 class="revrow__title">Gretel e Hansel</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Gretel &amp; Hansel (Oz Perkins, 2020)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="color out of space color out of space richard stanley fantascienza horror 2019 lovecraft il colore venuto dallo spazio meteorite alpaca nicolas cage paolo m">
+          <a class="revrow__link" href="movies/color-out-of-space.html">
+            <img class="revrow__poster" src="img/color_out_of_space_poster.webp"
+                 alt="Locandina di Color Out of Space (Richard Stanley, 2019)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2020-01-24">24 gennaio 2020</time> · uscita USA</span>
+              <h2 class="revrow__title">Color Out of Space</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Color Out of Space (Richard Stanley, 2019)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="the lighthouse the lighthouse robert eggers horror drammatico 2019 faro guardiani isola bianco e nero gabbiani robert pattinson willem dafoe paolo m">
+          <a class="revrow__link" href="movies/the-lighthouse.html">
+            <img class="revrow__poster" src="img/the_lighthouse_poster.webp"
+                 alt="Locandina di The Lighthouse (Robert Eggers, 2019)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2019-10-18">18 ottobre 2019</time> · uscita USA</span>
+              <h2 class="revrow__title">The Lighthouse</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">The Lighthouse (Robert Eggers, 2019)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="bliss bliss joe begos horror 2019 pittrice droga vampiri los angeles 16mm dora madison paolo m">
+          <a class="revrow__link" href="movies/bliss.html">
+            <img class="revrow__poster" src="img/bliss_poster.webp"
+                 alt="Locandina di Bliss (Joe Begos, 2019)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2019-10-04">4 ottobre 2019</time> · uscita USA</span>
+              <h2 class="revrow__title">Bliss</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Bliss (Joe Begos, 2019)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="scary stories to tell in the dark scary stories to tell in the dark andré øvredal horror 2019 storie di paura racconti stephen gammell guillermo del toro halloween paolo m">
+          <a class="revrow__link" href="movies/scary-stories-to-tell-in-the-dark.html">
+            <img class="revrow__poster" src="img/scary_stories_to_tell_in_the_dark_poster.webp"
+                 alt="Locandina di Scary Stories to Tell in the Dark (André Øvredal, 2019)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2019-08-09">9 agosto 2019</time> · uscita USA</span>
+              <h2 class="revrow__title">Scary Stories to Tell in the Dark</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Scary Stories to Tell in the Dark (André Øvredal, 2019)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="midsommar midsommar ari aster folk horror drammatico 2019 svezia festa di mezza estate setta lutto a24 florence pugh paolo m">
+          <a class="revrow__link" href="movies/midsommar.html">
+            <img class="revrow__poster" src="img/midsommar_poster.webp"
+                 alt="Locandina di Midsommar (Ari Aster, 2019)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2019-07-03">3 luglio 2019</time> · uscita USA</span>
+              <h2 class="revrow__title">Midsommar</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Midsommar (Ari Aster, 2019)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="us us jordan peele horror thriller 2019 noi doppelganger sosia tethered santa cruz lupita nyong&#39;o paolo m">
+          <a class="revrow__link" href="movies/us.html">
+            <img class="revrow__poster" src="img/us_poster.webp"
+                 alt="Locandina di Us (Jordan Peele, 2019)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2019-03-22">22 marzo 2019</time> · uscita USA</span>
+              <h2 class="revrow__title">Us</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Us (Jordan Peele, 2019)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="suspiria suspiria luca guadagnino horror 2018 streghe danza berlino accademia markos dario argento dakota johnson tilda swinton paolo m">
+          <a class="revrow__link" href="movies/suspiria.html">
+            <img class="revrow__poster" src="img/suspiria_poster.webp"
+                 alt="Locandina di Suspiria (Luca Guadagnino, 2018)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2019-01-01">1 gennaio 2019</time> · uscita Italia</span>
+              <h2 class="revrow__title">Suspiria</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Suspiria (Luca Guadagnino, 2018)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="climax climax gaspar noé horror drammatico 2018 danza sangria lsd compagnia piano sequenza sofia boutella paolo m">
+          <a class="revrow__link" href="movies/climax.html">
+            <img class="revrow__poster" src="img/climax_poster.webp"
+                 alt="Locandina di Climax (Gaspar Noé, 2018)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2018-09-19">19 settembre 2018</time> · uscita Francia</span>
+              <h2 class="revrow__title">Climax</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Climax (Gaspar Noé, 2018)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="one cut of the dead kamera o tomeru na! shin&#39;ichirō ueda commedia horror 2017 zombie piano sequenza meta cinema giappone commedia paolo m">
+          <a class="revrow__link" href="movies/one-cut-of-the-dead.html">
+            <img class="revrow__poster" src="img/one_cut_of_the_dead_poster.webp"
+                 alt="Locandina di One Cut of the Dead (Shin&#39;ichirō Ueda, 2017)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2018-06-23">23 giugno 2018</time> · uscita Giappone</span>
+              <h2 class="revrow__title">One Cut of the Dead</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Kamera o tomeru na! (Shin&#39;ichirō Ueda, 2017)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="hereditary hereditary ari aster horror drammatico 2018 eredità famiglia lutto paimon modellini a24 toni collette paolo m">
+          <a class="revrow__link" href="movies/hereditary.html">
+            <img class="revrow__poster" src="img/hereditary_poster.webp"
+                 alt="Locandina di Hereditary (Ari Aster, 2018)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2018-06-08">8 giugno 2018</time> · uscita USA</span>
+              <h2 class="revrow__title">Hereditary</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Hereditary (Ari Aster, 2018)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="a quiet place a quiet place john krasinski horror fantascienza 2018 silenzio creature lingua dei segni famiglia emily blunt paolo m">
+          <a class="revrow__link" href="movies/a-quiet-place.html">
+            <img class="revrow__poster" src="img/a_quiet_place_poster.webp"
+                 alt="Locandina di A Quiet Place (John Krasinski, 2018)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2018-04-06">6 aprile 2018</time> · uscita USA</span>
+              <h2 class="revrow__title">A Quiet Place</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">A Quiet Place (John Krasinski, 2018)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="annihilation annihilation alex garland fantascienza horror 2018 bagliore shimmer area x jeff vandermeer natalie portman paolo m">
+          <a class="revrow__link" href="movies/annihilation.html">
+            <img class="revrow__poster" src="img/annihilation_poster.webp"
+                 alt="Locandina di Annihilation (Alex Garland, 2018)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2018-02-23">23 febbraio 2018</time> · uscita USA</span>
+              <h2 class="revrow__title">Annihilation</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Annihilation (Alex Garland, 2018)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="revenge revenge coralie fargeat thriller azione 2017 rape and revenge deserto vendetta matilda lutz paolo m">
+          <a class="revrow__link" href="movies/revenge.html">
+            <img class="revrow__poster" src="img/revenge_poster.webp"
+                 alt="Locandina di Revenge (Coralie Fargeat, 2017)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2018-02-07">7 febbraio 2018</time> · uscita Francia</span>
+              <h2 class="revrow__title">Revenge</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Revenge (Coralie Fargeat, 2017)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="it it andy muschietti horror 2017 it capitolo uno chapter one stephen king pennywise clown derry perdenti bill skarsgard paolo m">
+          <a class="revrow__link" href="movies/it.html">
+            <img class="revrow__poster" src="img/it_poster.webp"
+                 alt="Locandina di It (Andy Muschietti, 2017)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2017-09-08">8 settembre 2017</time> · uscita USA</span>
+              <h2 class="revrow__title">It</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">It (Andy Muschietti, 2017)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="it comes at night it comes at night trey edward shults horror drammatico 2017 epidemia contagio famiglia bosco a24 joel edgerton paolo m">
+          <a class="revrow__link" href="movies/it-comes-at-night.html">
+            <img class="revrow__poster" src="img/it_comes_at_night_poster.webp"
+                 alt="Locandina di It Comes at Night (Trey Edward Shults, 2017)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2017-06-09">9 giugno 2017</time> · uscita USA</span>
+              <h2 class="revrow__title">It Comes at Night</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">It Comes at Night (Trey Edward Shults, 2017)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="alien: covenant alien: covenant ridley scott fantascienza horror 2017 alien xenomorfo david androide prometheus michael fassbender paolo m">
+          <a class="revrow__link" href="movies/alien-covenant.html">
+            <img class="revrow__poster" src="img/alien_covenant_poster.webp"
+                 alt="Locandina di Alien: Covenant (Ridley Scott, 2017)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2017-05-19">19 maggio 2017</time> · uscita USA</span>
+              <h2 class="revrow__title">Alien: Covenant</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Alien: Covenant (Ridley Scott, 2017)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="raw grave julia ducournau horror drammatico 2016 grave cannibalismo sorelle veterinaria body horror garance marillier paolo m">
+          <a class="revrow__link" href="movies/raw.html">
+            <img class="revrow__poster" src="img/raw_poster.webp"
+                 alt="Locandina di Raw (Julia Ducournau, 2016)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2017-03-15">15 marzo 2017</time> · uscita Francia</span>
+              <h2 class="revrow__title">Raw</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Grave (Julia Ducournau, 2016)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="get out get out jordan peele horror thriller 2017 scappa razzismo ipnosi daniel kaluuya paolo m">
+          <a class="revrow__link" href="movies/get-out.html">
+            <img class="revrow__poster" src="img/get_out_poster.webp"
+                 alt="Locandina di Get Out (Jordan Peele, 2017)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2017-02-24">24 febbraio 2017</time> · uscita USA</span>
+              <h2 class="revrow__title">Get Out</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Get Out (Jordan Peele, 2017)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="a cure for wellness a cure for wellness gore verbinski horror mistero 2016 la cura dal benessere sanatorio alpi anguille dane dehaan mia goth paolo m">
+          <a class="revrow__link" href="movies/a-cure-for-wellness.html">
+            <img class="revrow__poster" src="img/a_cure_for_wellness_poster.webp"
+                 alt="Locandina di A Cure for Wellness (Gore Verbinski, 2016)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2017-02-17">17 febbraio 2017</time> · uscita USA</span>
+              <h2 class="revrow__title">A Cure for Wellness</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">A Cure for Wellness (Gore Verbinski, 2016)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="train to busan busanhaeng yeon sang-ho horror azione 2016 zombie treno corea padre figlia gong yoo paolo m">
+          <a class="revrow__link" href="movies/train-to-busan.html">
+            <img class="revrow__poster" src="img/train_to_busan_poster.webp"
+                 alt="Locandina di Train to Busan (Yeon Sang-ho, 2016)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2016-07-20">20 luglio 2016</time> · uscita Corea del Sud</span>
+              <h2 class="revrow__title">Train to Busan</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Busanhaeng (Yeon Sang-ho, 2016)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="the neon demon the neon demon nicolas winding refn horror thriller 2016 moda los angeles bellezza modelle elle fanning paolo m">
+          <a class="revrow__link" href="movies/the-neon-demon.html">
+            <img class="revrow__poster" src="img/the_neon_demon_poster.webp"
+                 alt="Locandina di The Neon Demon (Nicolas Winding Refn, 2016)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2016-06-24">24 giugno 2016</time> · uscita USA</span>
+              <h2 class="revrow__title">The Neon Demon</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">The Neon Demon (Nicolas Winding Refn, 2016)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="green room green room jeremy saulnier thriller horror 2015 punk assedio skinhead anton yelchin patrick stewart paolo m">
+          <a class="revrow__link" href="movies/green-room.html">
+            <img class="revrow__poster" src="img/green_room_poster.webp"
+                 alt="Locandina di Green Room (Jeremy Saulnier, 2015)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2016-04-15">15 aprile 2016</time> · uscita USA</span>
+              <h2 class="revrow__title">Green Room</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Green Room (Jeremy Saulnier, 2015)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="10 cloverfield lane 10 cloverfield lane dan trachtenberg thriller fantascienza 2016 bunker cloverfield alieni john goodman bad robot abrams paolo m">
+          <a class="revrow__link" href="movies/10-cloverfield-lane.html">
+            <img class="revrow__poster" src="img/10_cloverfield_lane_poster.webp"
+                 alt="Locandina di 10 Cloverfield Lane (Dan Trachtenberg, 2016)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2016-03-11">11 marzo 2016</time> · uscita USA</span>
+              <h2 class="revrow__title">10 Cloverfield Lane</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">10 Cloverfield Lane (Dan Trachtenberg, 2016)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="the vvitch the vvitch: a new-england folktale robert eggers folk horror drammatico 2015 the witch folk horror streghe puritani black phillip anya taylor-joy paolo m">
+          <a class="revrow__link" href="movies/the-vvitch.html">
+            <img class="revrow__poster" src="img/the_vvitch_poster.webp"
+                 alt="Locandina di The VVitch (Robert Eggers, 2015)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2016-02-19">19 febbraio 2016</time> · uscita USA</span>
+              <h2 class="revrow__title">The VVitch</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">The VVitch: A New-England Folktale (Robert Eggers, 2015)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="bone tomahawk bone tomahawk s. craig zahler western horror 2015 western frontiera trogloditi cannibali kurt russell paolo m">
+          <a class="revrow__link" href="movies/bone-tomahawk.html">
+            <img class="revrow__poster" src="img/bone_tomahawk_poster.webp"
+                 alt="Locandina di Bone Tomahawk (S. Craig Zahler, 2015)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2015-10-23">23 ottobre 2015</time> · uscita USA</span>
+              <h2 class="revrow__title">Bone Tomahawk</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">Bone Tomahawk (S. Craig Zahler, 2015)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="the visit the visit m. night shyamalan horror thriller 2015 found footage nonni vecchiaia blumhouse paolo m">
+          <a class="revrow__link" href="movies/the-visit.html">
+            <img class="revrow__poster" src="img/the_visit_poster.webp"
+                 alt="Locandina di The Visit (M. Night Shyamalan, 2015)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2015-09-11">11 settembre 2015</time> · uscita USA</span>
+              <h2 class="revrow__title">The Visit</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">The Visit (M. Night Shyamalan, 2015)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="it follows it follows david robert mitchell horror 2014 detroit maledizione adolescenza maika monroe disasterpeace paolo m">
+          <a class="revrow__link" href="movies/it-follows.html">
+            <img class="revrow__poster" src="img/it_follows_poster.webp"
+                 alt="Locandina di It Follows (David Robert Mitchell, 2014)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2015-03-13">13 marzo 2015</time> · uscita USA</span>
+              <h2 class="revrow__title">It Follows</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">It Follows (David Robert Mitchell, 2014)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+
+        <li class="revrow" data-tags="the babadook the babadook jennifer kent horror drammatico 2014 lutto madre figlio libro australia essie davis paolo m">
+          <a class="revrow__link" href="movies/the-babadook.html">
+            <img class="revrow__poster" src="img/the_babadook_poster.webp"
+                 alt="Locandina di The Babadook (Jennifer Kent, 2014)" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              <span class="revrow__release"><time datetime="2014-05-22">22 maggio 2014</time> · uscita Australia</span>
+              <h2 class="revrow__title">The Babadook</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">The Babadook (Jennifer Kent, 2014)</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+      </ul>
+
+      <p class="no-results" id="noResults" hidden>Nessun film corrisponde alla tua ricerca.</p>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+
+    <div class="site-footer__brand">
+      <a class="logo" href="index.html" aria-label="L'Antro — home">
+        <img class="logo__icon" src="img/logo/logo-64.png" width="32" height="32" alt="">
+        <span class="logo__text"><strong>L'</strong>Antro</span>
+      </a>
+      <p class="site-footer__about">
+        Recensioni di cinema scritte, senza fretta.
+        Un posto buio dove si parla di film per esteso.
+      </p>
+    </div>
+
+    <nav aria-labelledby="f-nav-1">
+      <h2 class="site-footer__title" id="f-nav-1">Esplora</h2>
+      <ul class="site-footer__list">
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="recensioni.html">Recensioni</a></li>
+        <li><a href="archivio.html">Archivio</a></li>
+        <li><a href="registi.html">Registi</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <nav aria-labelledby="f-nav-2">
+      <h2 class="site-footer__title" id="f-nav-2">Ultime recensioni</h2>
+      <ul class="site-footer__list site-footer__list--latest" id="footerLatest">
+        <li><a href="movies/resident-evil.html">Resident Evil <span>2026</span></a></li>
+        <li><a href="movies/backrooms.html">Backrooms <span>2026</span></a></li>
+        <li><a href="movies/hokum.html">Hokum <span>2026</span></a></li>
+        <li><a href="movies/send-help.html">Send Help <span>2026</span></a></li>
+      </ul>
+    </nav>
+
+    <div>
+      <h2 class="site-footer__title">Resta aggiornato</h2>
+      <p class="site-footer__about">Una nuova recensione al mese, nell'ultima settimana del mese.</p>
+      <a class="btn btn--ghost btn--sm" href="feed.xml">
+        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="2.2" fill="currentColor"/><path d="M3 10.5a10.5 10.5 0 0 1 10.5 10.5M3 3.5A17.5 17.5 0 0 1 20.5 21" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        Feed RSS
+      </a>
+    </div>
+
+  </div>
+  <div class="container site-footer__bottom">
+    <p>© <span id="year">2026</span> L'Antro. Testi di Paolo M., tutti i diritti riservati.</p>
+    <p class="site-footer__legal">Locandine e fotogrammi appartengono ai rispettivi aventi diritto e sono riprodotti a scopo di critica e discussione.</p>
+  </div>
+</footer>
+
+
+<button class="to-top" id="toTop" type="button" aria-label="Torna in cima" hidden>
+  <svg width="20" height="20" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+</button>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Archivio — L'Antro",
+  "url": "https://www.lantro.example/archivio.html",
+  "inLanguage": "it-IT",
+  "mainEntity": {
+    "@type": "ItemList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "url": "https://www.lantro.example/movies/resident-evil.html",
+        "name": "Resident Evil"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "url": "https://www.lantro.example/movies/backrooms.html",
+        "name": "Backrooms"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "url": "https://www.lantro.example/movies/obsession.html",
+        "name": "Obsession"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "url": "https://www.lantro.example/movies/hokum.html",
+        "name": "Hokum"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "url": "https://www.lantro.example/movies/send-help.html",
+        "name": "Send Help"
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "url": "https://www.lantro.example/movies/28-years-later-the-bone-temple.html",
+        "name": "28 Years Later: The Bone Temple"
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "url": "https://www.lantro.example/movies/keeper.html",
+        "name": "Keeper"
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "url": "https://www.lantro.example/movies/frankenstein.html",
+        "name": "Frankenstein"
+      },
+      {
+        "@type": "ListItem",
+        "position": 9,
+        "url": "https://www.lantro.example/movies/weapons.html",
+        "name": "Weapons"
+      },
+      {
+        "@type": "ListItem",
+        "position": 10,
+        "url": "https://www.lantro.example/movies/together.html",
+        "name": "Together"
+      },
+      {
+        "@type": "ListItem",
+        "position": 11,
+        "url": "https://www.lantro.example/movies/28-years-later.html",
+        "name": "28 Years Later"
+      },
+      {
+        "@type": "ListItem",
+        "position": 12,
+        "url": "https://www.lantro.example/movies/dangerous-animals.html",
+        "name": "Dangerous Animals"
+      },
+      {
+        "@type": "ListItem",
+        "position": 13,
+        "url": "https://www.lantro.example/movies/bring-her-back.html",
+        "name": "Bring Her Back"
+      },
+      {
+        "@type": "ListItem",
+        "position": 14,
+        "url": "https://www.lantro.example/movies/sinners.html",
+        "name": "Sinners"
+      },
+      {
+        "@type": "ListItem",
+        "position": 15,
+        "url": "https://www.lantro.example/movies/the-ugly-stepsister.html",
+        "name": "The Ugly Stepsister"
+      },
+      {
+        "@type": "ListItem",
+        "position": 16,
+        "url": "https://www.lantro.example/movies/presence.html",
+        "name": "Presence"
+      },
+      {
+        "@type": "ListItem",
+        "position": 17,
+        "url": "https://www.lantro.example/movies/wolf-man.html",
+        "name": "Wolf Man"
+      },
+      {
+        "@type": "ListItem",
+        "position": 18,
+        "url": "https://www.lantro.example/movies/nosferatu.html",
+        "name": "Nosferatu"
+      },
+      {
+        "@type": "ListItem",
+        "position": 19,
+        "url": "https://www.lantro.example/movies/the-substance.html",
+        "name": "The Substance"
+      },
+      {
+        "@type": "ListItem",
+        "position": 20,
+        "url": "https://www.lantro.example/movies/strange-darling.html",
+        "name": "Strange Darling"
+      },
+      {
+        "@type": "ListItem",
+        "position": 21,
+        "url": "https://www.lantro.example/movies/alien-romulus.html",
+        "name": "Alien: Romulus"
+      },
+      {
+        "@type": "ListItem",
+        "position": 22,
+        "url": "https://www.lantro.example/movies/oddity.html",
+        "name": "Oddity"
+      },
+      {
+        "@type": "ListItem",
+        "position": 23,
+        "url": "https://www.lantro.example/movies/longlegs.html",
+        "name": "Longlegs"
+      },
+      {
+        "@type": "ListItem",
+        "position": 24,
+        "url": "https://www.lantro.example/movies/maxxxine.html",
+        "name": "MaXXXine"
+      },
+      {
+        "@type": "ListItem",
+        "position": 25,
+        "url": "https://www.lantro.example/movies/late-night-with-the-devil.html",
+        "name": "Late Night with the Devil"
+      },
+      {
+        "@type": "ListItem",
+        "position": 26,
+        "url": "https://www.lantro.example/movies/when-evil-lurks.html",
+        "name": "When Evil Lurks"
+      },
+      {
+        "@type": "ListItem",
+        "position": 27,
+        "url": "https://www.lantro.example/movies/talk-to-me.html",
+        "name": "Talk to Me"
+      },
+      {
+        "@type": "ListItem",
+        "position": 28,
+        "url": "https://www.lantro.example/movies/the-boogeyman.html",
+        "name": "The Boogeyman"
+      },
+      {
+        "@type": "ListItem",
+        "position": 29,
+        "url": "https://www.lantro.example/movies/infinity-pool.html",
+        "name": "Infinity Pool"
+      },
+      {
+        "@type": "ListItem",
+        "position": 30,
+        "url": "https://www.lantro.example/movies/bones-and-all.html",
+        "name": "Bones and All"
+      },
+      {
+        "@type": "ListItem",
+        "position": 31,
+        "url": "https://www.lantro.example/movies/the-menu.html",
+        "name": "The Menu"
+      },
+      {
+        "@type": "ListItem",
+        "position": 32,
+        "url": "https://www.lantro.example/movies/smile.html",
+        "name": "Smile"
+      },
+      {
+        "@type": "ListItem",
+        "position": 33,
+        "url": "https://www.lantro.example/movies/pearl.html",
+        "name": "Pearl"
+      },
+      {
+        "@type": "ListItem",
+        "position": 34,
+        "url": "https://www.lantro.example/movies/barbarian.html",
+        "name": "Barbarian"
+      },
+      {
+        "@type": "ListItem",
+        "position": 35,
+        "url": "https://www.lantro.example/movies/mad-god.html",
+        "name": "Mad God"
+      },
+      {
+        "@type": "ListItem",
+        "position": 36,
+        "url": "https://www.lantro.example/movies/watcher.html",
+        "name": "Watcher"
+      },
+      {
+        "@type": "ListItem",
+        "position": 37,
+        "url": "https://www.lantro.example/movies/crimes-of-the-future.html",
+        "name": "Crimes of the Future"
+      },
+      {
+        "@type": "ListItem",
+        "position": 38,
+        "url": "https://www.lantro.example/movies/men.html",
+        "name": "Men"
+      },
+      {
+        "@type": "ListItem",
+        "position": 39,
+        "url": "https://www.lantro.example/movies/x.html",
+        "name": "X"
+      },
+      {
+        "@type": "ListItem",
+        "position": 40,
+        "url": "https://www.lantro.example/movies/speak-no-evil.html",
+        "name": "Speak No Evil"
+      },
+      {
+        "@type": "ListItem",
+        "position": 41,
+        "url": "https://www.lantro.example/movies/fresh.html",
+        "name": "Fresh"
+      },
+      {
+        "@type": "ListItem",
+        "position": 42,
+        "url": "https://www.lantro.example/movies/scream.html",
+        "name": "Scream"
+      },
+      {
+        "@type": "ListItem",
+        "position": 43,
+        "url": "https://www.lantro.example/movies/the-house.html",
+        "name": "The House"
+      },
+      {
+        "@type": "ListItem",
+        "position": 44,
+        "url": "https://www.lantro.example/movies/last-night-in-soho.html",
+        "name": "Last Night in Soho"
+      },
+      {
+        "@type": "ListItem",
+        "position": 45,
+        "url": "https://www.lantro.example/movies/candyman.html",
+        "name": "Candyman"
+      },
+      {
+        "@type": "ListItem",
+        "position": 46,
+        "url": "https://www.lantro.example/movies/titane.html",
+        "name": "Titane"
+      },
+      {
+        "@type": "ListItem",
+        "position": 47,
+        "url": "https://www.lantro.example/movies/the-sadness.html",
+        "name": "The Sadness"
+      },
+      {
+        "@type": "ListItem",
+        "position": 48,
+        "url": "https://www.lantro.example/movies/run.html",
+        "name": "Run"
+      },
+      {
+        "@type": "ListItem",
+        "position": 49,
+        "url": "https://www.lantro.example/movies/the-invisible-man.html",
+        "name": "The Invisible Man"
+      },
+      {
+        "@type": "ListItem",
+        "position": 50,
+        "url": "https://www.lantro.example/movies/gretel-e-hansel.html",
+        "name": "Gretel e Hansel"
+      },
+      {
+        "@type": "ListItem",
+        "position": 51,
+        "url": "https://www.lantro.example/movies/color-out-of-space.html",
+        "name": "Color Out of Space"
+      },
+      {
+        "@type": "ListItem",
+        "position": 52,
+        "url": "https://www.lantro.example/movies/the-lighthouse.html",
+        "name": "The Lighthouse"
+      },
+      {
+        "@type": "ListItem",
+        "position": 53,
+        "url": "https://www.lantro.example/movies/bliss.html",
+        "name": "Bliss"
+      },
+      {
+        "@type": "ListItem",
+        "position": 54,
+        "url": "https://www.lantro.example/movies/scary-stories-to-tell-in-the-dark.html",
+        "name": "Scary Stories to Tell in the Dark"
+      },
+      {
+        "@type": "ListItem",
+        "position": 55,
+        "url": "https://www.lantro.example/movies/midsommar.html",
+        "name": "Midsommar"
+      },
+      {
+        "@type": "ListItem",
+        "position": 56,
+        "url": "https://www.lantro.example/movies/us.html",
+        "name": "Us"
+      },
+      {
+        "@type": "ListItem",
+        "position": 57,
+        "url": "https://www.lantro.example/movies/suspiria.html",
+        "name": "Suspiria"
+      },
+      {
+        "@type": "ListItem",
+        "position": 58,
+        "url": "https://www.lantro.example/movies/climax.html",
+        "name": "Climax"
+      },
+      {
+        "@type": "ListItem",
+        "position": 59,
+        "url": "https://www.lantro.example/movies/one-cut-of-the-dead.html",
+        "name": "One Cut of the Dead"
+      },
+      {
+        "@type": "ListItem",
+        "position": 60,
+        "url": "https://www.lantro.example/movies/hereditary.html",
+        "name": "Hereditary"
+      },
+      {
+        "@type": "ListItem",
+        "position": 61,
+        "url": "https://www.lantro.example/movies/a-quiet-place.html",
+        "name": "A Quiet Place"
+      },
+      {
+        "@type": "ListItem",
+        "position": 62,
+        "url": "https://www.lantro.example/movies/annihilation.html",
+        "name": "Annihilation"
+      },
+      {
+        "@type": "ListItem",
+        "position": 63,
+        "url": "https://www.lantro.example/movies/revenge.html",
+        "name": "Revenge"
+      },
+      {
+        "@type": "ListItem",
+        "position": 64,
+        "url": "https://www.lantro.example/movies/it.html",
+        "name": "It"
+      },
+      {
+        "@type": "ListItem",
+        "position": 65,
+        "url": "https://www.lantro.example/movies/it-comes-at-night.html",
+        "name": "It Comes at Night"
+      },
+      {
+        "@type": "ListItem",
+        "position": 66,
+        "url": "https://www.lantro.example/movies/alien-covenant.html",
+        "name": "Alien: Covenant"
+      },
+      {
+        "@type": "ListItem",
+        "position": 67,
+        "url": "https://www.lantro.example/movies/raw.html",
+        "name": "Raw"
+      },
+      {
+        "@type": "ListItem",
+        "position": 68,
+        "url": "https://www.lantro.example/movies/get-out.html",
+        "name": "Get Out"
+      },
+      {
+        "@type": "ListItem",
+        "position": 69,
+        "url": "https://www.lantro.example/movies/a-cure-for-wellness.html",
+        "name": "A Cure for Wellness"
+      },
+      {
+        "@type": "ListItem",
+        "position": 70,
+        "url": "https://www.lantro.example/movies/train-to-busan.html",
+        "name": "Train to Busan"
+      },
+      {
+        "@type": "ListItem",
+        "position": 71,
+        "url": "https://www.lantro.example/movies/the-neon-demon.html",
+        "name": "The Neon Demon"
+      },
+      {
+        "@type": "ListItem",
+        "position": 72,
+        "url": "https://www.lantro.example/movies/green-room.html",
+        "name": "Green Room"
+      },
+      {
+        "@type": "ListItem",
+        "position": 73,
+        "url": "https://www.lantro.example/movies/10-cloverfield-lane.html",
+        "name": "10 Cloverfield Lane"
+      },
+      {
+        "@type": "ListItem",
+        "position": 74,
+        "url": "https://www.lantro.example/movies/the-vvitch.html",
+        "name": "The VVitch"
+      },
+      {
+        "@type": "ListItem",
+        "position": 75,
+        "url": "https://www.lantro.example/movies/bone-tomahawk.html",
+        "name": "Bone Tomahawk"
+      },
+      {
+        "@type": "ListItem",
+        "position": 76,
+        "url": "https://www.lantro.example/movies/the-visit.html",
+        "name": "The Visit"
+      },
+      {
+        "@type": "ListItem",
+        "position": 77,
+        "url": "https://www.lantro.example/movies/it-follows.html",
+        "name": "It Follows"
+      },
+      {
+        "@type": "ListItem",
+        "position": 78,
+        "url": "https://www.lantro.example/movies/the-babadook.html",
+        "name": "The Babadook"
+      }
+    ]
+  }
+}
+</script>
+
+
+<script src="assets/js/catalog.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

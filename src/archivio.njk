@@ -1,0 +1,79 @@
+---
+permalink: archivio.html
+titolo: "Archivio — L'Antro"
+descrizionePagina: "L'archivio de L'Antro: tutti i film recensiti in ordine di uscita internazionale."
+canonico: archivio.html
+nav: archivio
+solid: true
+---
+{% extends "base.njk" %}
+
+{% block main %}
+
+  <section class="section" id="recensioni" aria-labelledby="archivio-title">
+    <div class="container">
+
+      <div class="section__head">
+        <div>
+          <nav class="crumbs" aria-label="Percorso">
+            <a href="index.html">Home</a> <span aria-hidden="true">/</span>
+            <span aria-current="page">Archivio</span>
+          </nav>
+          <h1 class="section__title" id="archivio-title">Archivio</h1>
+          <p class="section__sub">Tutti i film recensiti in ordine di uscita internazionale</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="recensioni.html">
+          Vai alle recensioni
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <ul class="revlist" id="revList">
+        {%- for r in collections.archivio %}
+        {%- set d = r.data %}
+        {%- set ua = d.uscitaArchivio %}
+
+        <li class="revrow" data-tags="{{ d.parole | esc }}">
+          <a class="revrow__link" href="movies/{{ r.fileSlug }}.html">
+            <img class="revrow__poster" src="img/{{ d.img }}_poster.webp"
+                 alt="Locandina di {{ d.title | esc }} ({{ d.regia | esc }}, {{ d.anno }})" width="300" height="450" loading="lazy" decoding="async">
+            <div>
+              {%- if ua and ua.data %}
+              <span class="revrow__release"><time datetime="{{ ua.data }}">{{ ua.data | dataIt }}</time>{% if ua.nota %} · {{ ua.nota | esc }}{% endif %}</span>
+              {%- else %}
+              <span class="revrow__release revrow__release--none">Data di uscita da verificare</span>
+              {%- endif %}
+              <h2 class="revrow__title">{{ d.title | esc }}</h2>
+              <p class="revrow__meta">
+                <span class="revrow__film">{{ d | etichetta | esc }}</span>
+                <span class="dot" aria-hidden="true"></span>
+                Paolo M.
+              </p>
+            </div>
+            <svg class="revrow__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </a>
+        </li>
+        {%- endfor %}
+      </ul>
+
+      <p class="no-results" id="noResults" hidden>Nessun film corrisponde alla tua ricerca.</p>
+    </div>
+  </section>
+{% endblock %}
+
+{% block jsonld %}
+{%- set lista = [] -%}
+{%- for r in collections.archivio -%}
+{%- set _ = lista.push({ "@type": "ListItem", "position": loop.index, "url": site.url + "movies/" + r.fileSlug + ".html", "name": r.data.title }) -%}
+{%- endfor %}
+<script type="application/ld+json">
+{{ {
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Archivio — L'Antro",
+  "url": site.url + "archivio.html",
+  "inLanguage": "it-IT",
+  "mainEntity": { "@type": "ItemList", "itemListElement": lista }
+} | json | safe }}
+</script>
+{% endblock %}

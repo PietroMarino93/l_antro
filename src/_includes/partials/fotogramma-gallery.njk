@@ -1,0 +1,14 @@
+{#- Un fotogramma della gallery. Prima di includerlo: f = elemento di collections.fotogrammi,
+    classeShot = "" | " shot--wide" | " shot--tall", conFilm = true per l'attributo data-film -#}
+{%- set rd = f.recensione.data -%}
+        <li {% if conFilm %}data-film="{{ f.slug }}" {% endif %}class="shot{{ classeShot }}" data-tags="{{ rd.parole | replace(' paolo m', '') | esc }}">
+          <button class="shot__btn js-zoom" type="button"
+                  data-full="{{ b }}img/{{ f.file }}"
+                  data-caption="{{ rd.title | esc }} — {{ f.didascalia | esc }}">
+            {%- set dm = f.file | dims %}
+            <img src="{{ b }}img/{{ f.file }}" alt="{{ rd.title | esc }} — {{ f.alt | esc }}"
+                 width="{{ dm.width }}" height="{{ dm.height }}" loading="lazy" decoding="async">
+            <span class="shot__zoom" aria-hidden="true"><svg width="20" height="20"><use href="#i-expand"></use></svg></span>
+            <span class="shot__cap">{{ rd.title | esc }} — {{ f.didascalia | esc }}</span>
+          </button>
+        </li>

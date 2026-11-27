@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+
+<title>The Substance — L&#x27;Antro</title>
+<meta name="description" content="Recensione di The Substance (2024) di Coralie Fargeat: Una star della TV, scaricata perché invecchiata, prova un siero che genera una versione più giovane di sé. Coralie Fargeat firma un body horror eccessivo per…">
+<link rel="canonical" href="https://www.lantro.example/movies/the-substance.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="L'Antro">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="The Substance — L&#x27;Antro">
+<meta property="og:description" content="Recensione di The Substance (2024) di Coralie Fargeat: Una star della TV, scaricata perché invecchiata, prova un siero che genera una versione più giovane di sé. Coralie Fargeat firma un body horror eccessivo per…">
+<meta property="og:image" content="https://www.lantro.example/img/the_substance_sfondo.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="32x32" href="../img/logo/logo-32.png">
+<link rel="apple-touch-icon" href="../img/logo/logo-180.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="L&#x27;Antro — Recensioni" href="../feed.xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap">
+
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Salta al contenuto</a>
+
+<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-camera" viewBox="0 0 32 24">
+    <rect x="0" y="2" width="21" height="20" rx="3" fill="currentColor"/>
+    <path d="M23 10l9-6v16l-9-6z" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-close" viewBox="0 0 24 24">
+    <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24">
+    <path d="M4 20l1-4.5L15.5 5A2.1 2.1 0 0 1 18.5 8L8 18.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24">
+    <path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24">
+    <path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24">
+    <path d="M9 4H4v5M15 4h5v5M15 20h5v-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+
+<!-- ============ HEADER ============ -->
+<header class="site-header is-solid" id="header">
+  <div class="container site-header__inner">
+
+    <a class="logo" href="../index.html" aria-label="L'Antro — home">
+      <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+      <span class="logo__text"><strong>L'</strong>Antro</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigazione principale">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="../index.html#home">Home</a></li>
+        <li><a class="nav__link is-active" href="../recensioni.html" aria-current="page">Recensioni</a></li>
+        <li><a class="nav__link" href="../archivio.html">Archivio</a></li>
+        <li><a class="nav__link" href="../registi.html">Registi</a></li>
+        <li><a class="nav__link" href="../gallery.html">Gallery</a></li>
+        <li><a class="nav__link" href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <button class="icon-btn" id="searchToggle" type="button"
+              aria-label="Apri la ricerca" aria-expanded="false" aria-controls="searchPanel">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"></use></svg>
+      </button>
+      <button class="burger" id="burger" type="button"
+              aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Pannello di ricerca -->
+  <div class="search-panel" id="searchPanel" hidden>
+    <div class="container search-panel__inner">
+      <form class="search-form" role="search" id="searchForm" method="get" action="../recensioni.html">
+        <svg class="search-form__icon" width="20" height="20" aria-hidden="true"><use href="#i-search"></use></svg>
+        <label class="visually-hidden" for="searchInput">Cerca una recensione</label>
+        <input class="search-form__input" id="searchInput" name="q" type="search"
+               placeholder="Cerca un film, un regista, un genere…" autocomplete="off">
+        <button class="icon-btn search-form__close" id="searchClose" type="button" aria-label="Chiudi la ricerca">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </form>
+      <p class="search-panel__hint" id="searchStatus" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</header>
+<div class="read-progress" id="readProgress" aria-hidden="true"><span></span></div>
+
+<main id="main">
+<article class="article">
+
+  <!-- ---------- Testata ---------- -->
+  <header class="article__head">
+    <div class="container article__head-inner">
+      <nav class="crumbs" aria-label="Percorso">
+        <a href="../index.html">Home</a> <span aria-hidden="true">/</span>
+        <a href="../recensioni.html">Recensioni</a> <span aria-hidden="true">/</span>
+        <span aria-current="page">The Substance</span>
+      </nav>
+      <p class="badge badge--static">Body horror</p>
+      <h1 class="article__title">The Substance</h1>
+      <p class="article__standfirst">
+        Una star della TV, scaricata perché invecchiata, prova un siero che genera una versione più giovane di sé. Coralie Fargeat firma un body horror eccessivo per scelta: travolgente come esperienza, più fragile come racconto.
+      </p>
+      <p class="article__meta">
+        <span class="meta-item">
+          <svg class="ico-red" width="18" height="18" aria-hidden="true"><use href="#i-pen"></use></svg>
+          di <strong>Paolo M.</strong>
+        </span>
+        <span class="dot" aria-hidden="true"></span>
+        <time datetime="2025-03-27">27 marzo 2025</time>
+        <span class="dot" aria-hidden="true"></span>
+        <span class="meta-item">6 min di lettura</span>
+      </p>
+      <div class="share" role="group" aria-label="Condividi la recensione">
+        <span class="share__label">Condividi</span>
+        <a class="share__btn" data-share="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="share__btn" data-share="x" href="#" target="_blank" rel="noopener">X</a>
+        <a class="share__btn" data-share="facebook" href="#" target="_blank" rel="noopener">Facebook</a>
+        <button class="share__btn" data-share="copy" type="button">Copia link</button>
+      </div>
+    </div>
+  </header>
+  <figure class="article__hero" style="background-image:url('../img/the_substance_sfondo.webp')">
+    <img src="../img/the_substance_sfondo.webp"
+         alt="The Substance (Coralie Fargeat, 2024)" width="1280" height="720" fetchpriority="high" decoding="async">
+  </figure>
+
+  <!-- ---------- Corpo ---------- -->
+  <div class="container article__layout">
+
+    <div class="article__body">
+<p>Un uovo rotto su una superficie azzurra, un ago che inietta un liquido verde nel tuorlo, e dal tuorlo ne nasce un secondo, identico e più tondo. Subito dopo, una stella della Walk of Fame con il nome di Elisabeth Sparkle viene posata sul marciapiede tra gli applausi, e poi, con il passare degli anni, calpestata, crepata, sporcata da chi ci rovescia sopra il pranzo. Bastano questi due prologhi muti a dire tutto ciò che The Substance vuole dire. E qui sta, a mio parere, la chiave del film di Coralie Fargeat: non c'è sottotesto, perché il testo è tutto in superficie, gridato, ingrandito, spalmato sullo schermo come il sangue che lo inonderà nel finale. Non è un difetto di scrittura. È una scelta di campo, e il film vive e muore di quella scelta.</p>
+<figure class="article__figure">
+<img src="../img/the_substance_01.webp" alt="I due tuorli affiancati sul fondo azzurro, nel prologo" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>I due tuorli sul fondo azzurro del prologo enunciano la metafora del film con la nitidezza di una pubblicità.</figcaption>
+</figure>
+<p>Fargeat, francese, veniva da Revenge (2017), un rape and revenge girato nel deserto in cui una ragazza data per morta tornava a caccia dei suoi aguzzini. Già lì il corpo femminile era il campo di battaglia, e già lì la regista prendeva un genere nato per lo sguardo maschile e lo rovesciava a forza di eccessi. The Substance, presentato in concorso a Cannes nel maggio 2024 e premiato per la miglior sceneggiatura, alza la posta: più soldi, due star, un'ambientazione hollywoodiana interamente ricostruita in Francia, tra gli studi vicino a Parigi e la Costa Azzurra travestita da Los Angeles. Il risultato è stato un successo inatteso, cinque candidature agli Oscar compresa quella per il miglior film e una statuetta per il trucco e le acconciature, più che meritata, viste le creature che usciranno dai laboratori di Pierre-Olivier Persin.</p>
+<p>Elisabeth Sparkle (Demi Moore) è una diva dell'aerobica televisiva che ha appena compiuto cinquant'anni. Il produttore Harvey (Dennis Quaid) la licenzia a pranzo, divorando gamberi con una voracità ripugnante e spiegandole, in sostanza, che il pubblico vuole facce nuove. Il ruolo, per inciso, doveva essere di Ray Liotta, scomparso prima delle riprese. Poco dopo, ferita in un incidente d'auto, Elisabeth riceve da un giovane infermiere una chiavetta USB: c'è un prodotto, la Sostanza, che promette di generare una versione migliore di sé. Le regole sono poche e tassative. La nuova versione e la vecchia condividono la stessa esistenza, sette giorni a testa, senza eccezioni; quella attiva deve nutrirsi di un fluido prelevato dall'altra, che intanto giace inerte sul pavimento del bagno. E soprattutto: ricordate che siete una cosa sola. Dalla schiena di Elisabeth, squarciata come un bozzolo, esce Sue (Margaret Qualley), giovane, perfetta, affamata.</p>
+<figure class="article__figure article__figure--wide">
+<img src="../img/the_substance_02.webp" alt="Elisabeth (Demi Moore) si guarda nello specchio del bagno, una mano tra i capelli, gli…" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>Elisabeth Sparkle (Demi Moore) si studia allo specchio, superficie che in questo film non restituisce mai un&#x27;immagine neutra.</figcaption>
+</figure>
+<p>Torniamo un attimo a quella frase, siete una cosa sola. Tutto il film è la dimostrazione che Elisabeth e Sue non riescono a crederci. Sue considera Elisabeth un ingombro da nascondere; Elisabeth considera Sue una ladra che le consuma la vita. Il meccanismo è quello del racconto morale, quasi della fiaba: c'è un patto, c'è una regola, e sappiamo fin dall'inizio che verrà infranta. Fargeat non finge di sorprenderci. Ci mostra invece, con una crudeltà quasi scientifica, che cosa costa infrangerla: Sue si prende qualche giorno in più, e un dito di Elisabeth invecchia di colpo; poi una mano, poi una gamba, poi la schiena che si incurva.</p>
+<p>La sequenza migliore, per chi scrive, non ha nulla di mostruoso. Elisabeth incontra per strada un vecchio compagno di scuola, Fred, che la ricorda com'era e la invita a cena. Lei si prepara, si trucca, si guarda allo specchio, si strucca, si ritrucca, si strofina il rossetto sulla bocca fino a farsi male, e alla fine non esce di casa. È una scena lunga, dolorosa, interamente affidata al volto di Demi Moore, e dice sull'odio di sé più di qualunque protesi. Qui l'attrice, che il film usa senza pietà anche per la sua biografia di star degli anni Novanta, offre la prova della carriera, quella che le è valsa un Golden Globe e una candidatura all'Oscar.</p>
+<figure class="article__figure">
+<img src="../img/the_substance_03.webp" alt="Un occhio truccato di glitter in cui le pupille si moltiplicano come cellule in divisione" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>Un occhio truccato di glitter in cui le pupille si moltiplicano come cellule: lo sdoppiamento raccontato in dettaglio.</figcaption>
+</figure>
+<p>Detto questo, c'è una questione che il film non risolve, e forse non vuole risolvere. Sue nasce per essere guardata, e la macchina da presa la guarda: inquadrature ravvicinatissime sui glutei, sul seno, sulle cosce durante gli esercizi di aerobica, girate con la stessa estetica patinata dei programmi che il film dovrebbe criticare. Si può obiettare che l'eccesso è parodia, che quello sguardo è reso volutamente insopportabile. In parte è vero: la fotografia satura di Benjamin Kračun e le musiche martellanti di Raffertie spingono tutto verso il grottesco. Ma il confine tra la satira dello sguardo maschile e la sua replica è sottile, e non sempre il film sta dalla parte giusta. È il rischio di tenere il piede in due scarpe, e The Substance lo corre consapevolmente.</p>
+<figure class="article__figure">
+<img src="../img/the_substance_04.webp" alt="Sue (Margaret Qualley) fa la spaccata sulla moquette rosa dell&#x27;appartamento, sotto il…" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>Sue (Margaret Qualley) si allena sotto il ritratto gigante di Elisabeth: la nuova versione davanti all&#x27;icona della vecchia.</figcaption>
+</figure>
+<p>L'altro limite riguarda i pesi e le misure. Due ore e venti minuti sono tante per un film a tesi che ha enunciato la sua tesi nel prologo. La parte centrale gira un po' a vuoto: il braccio di ferro tra le due donne si ripete con variazioni minime, Harvey resta una caricatura a una dimensione, e Sue, che pure Qualley interpreta con un'energia feroce, non diventa mai davvero un personaggio, più un'idea che una persona. Va da sé che questa piattezza è in parte voluta, perché Sue è esattamente ciò che l'industria chiede, una superficie. Ma un film che dura così tanto ha bisogno di più ossigeno.</p>
+<figure class="article__figure article__figure--wide">
+<img src="../img/the_substance_05.webp" alt="Una giovane donna di spalle, i lunghi capelli scuri, guarda dalla vetrata il cartellone che…" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>Il cartellone del nuovo programma domina la città: lo spettacolo ha già scelto il volto che vuole guardare.</figcaption>
+</figure>
+<details class="spoiler">
+<summary class="spoiler__summary">
+<span class="spoiler__icon" aria-hidden="true">!</span>
+<span class="spoiler__text">
+<strong>La seconda parte contiene spoiler</strong>
+<small>Da qui in avanti si rivela il finale. Tocca per continuare a leggere.</small>
+</span>
+</summary>
+<div class="spoiler__body">
+<p>L'ultimo atto è una discesa verso l'abisso. Elisabeth, ormai ridotta a una creatura ricurva e deforme, decide di usare il siero che pone fine all'esperimento, ma a metà dell'operazione si ferma e riporta in vita Sue. Sue, risvegliata, scopre che Elisabeth ha tentato di eliminarla e la massacra. Senza più l'altra metà da cui attingere, il corpo di Sue comincia a cadere a pezzi alla vigilia della serata di Capodanno che dovrebbe consacrarla: perde i denti, perfino un orecchio. Allora si inietta ciò che resta della Sostanza, e da lei nasce una terza creatura, un ammasso di carne con il volto di Elisabeth incollato sopra come una maschera, che sale sul palco agghindata per la serata. Il pubblico inorridisce, e il mostro esplode in un geyser di sangue che investe la platea, un'immagine che fa pensare a Carrie e a un certo cinema di Cronenberg. Infine, quello che resta del volto di Elisabeth striscia fino alla sua stella sulla Walk of Fame e lì si scioglie. La mattina dopo, qualcuno ripulisce il marciapiede.</p>
+<p>Dunque? A conti fatti, The Substance è un film che non conosce la misura e la rivendica come metodo, e proprio per questo funziona meglio come esperienza che come racconto. Il finale, eccessivo fino al limite dello sberleffo, è coerente con tutto ciò che lo precede: un corpo che non accetta di essere uno solo finisce per diventare un mostro, e lo spettacolo che lo ha generato ne viene sommerso. Le crepe restano, la durata, lo sguardo ambiguo, una tesi che non si complica mai; ma il coraggio formale di Fargeat e la prova di Demi Moore fanno dimenticare molte cose. Torniamo all'uovo del prologo, a quel secondo tuorlo nato dall'ago. Era già scritto tutto lì, e il film ha passato due ore a mostrarci quanto sangue serva per rompere un guscio. Avercene, di film così sfrontati, anche quando sbagliano.</p>
+</div>
+</details>
+
+      <p class="article__signature">— P. M.</p>
+    </div>
+
+    <!-- ---------- Colonna laterale ---------- -->
+    <aside class="article__aside">
+      <figure class="aside-poster">
+        <img src="../img/the_substance_poster.webp" alt="Locandina di The Substance" width="780" height="1170" decoding="async">
+        <figcaption>Locandina ufficiale</figcaption>
+      </figure>
+      <div class="article__aside-sticky">
+      <div class="filmcard">
+        <h2 class="filmcard__title">La scheda</h2>
+        <dl class="filmcard__list">
+          <dt>Titolo</dt><dd>The Substance</dd>
+          <dt>Regia</dt><dd>Coralie Fargeat</dd>
+          <dt>Sceneggiatura</dt><dd>Coralie Fargeat</dd>
+          <dt>Anno</dt><dd>2024</dd>
+          <dt>Durata</dt><dd><time datetime="PT141M">141 min</time></dd>
+          <dt>Genere</dt><dd>Horror, Fantascienza</dd>
+          <dt>Paese</dt><dd>Francia, Regno Unito, USA</dd>
+          <dt>Cast</dt><dd>Demi Moore, Margaret Qualley, Dennis Quaid, Edward Hamilton-Clark, Gore Abrams, Oscar Lesage, Christian Erickson, Hugo Diego Garcia</dd>
+          <dt>Musiche</dt><dd>Raffertie</dd>
+          <dt>Fotografia</dt><dd>Benjamin Kračun</dd>
+          <dt>Uscita</dt><dd><time datetime="2024-09-20">20 settembre 2024</time> (USA)</dd>
+        </dl>
+      </div>
+
+      <div class="authorcard">
+        <img class="authorcard__avatar" src="../img/autori/paolo-m.webp" alt="" width="58" height="58" loading="lazy" decoding="async">
+        <div>
+          <p class="authorcard__name">Paolo M.</p>
+          <p class="authorcard__bio">
+            Fondatore e unico autore de L'Antro. Appassionato di cinema horror, scrive per capire come funziona la paura e cosa racconta di noi.
+            <a href="../autori.html">Chi siamo</a>
+          </p>
+        </div>
+      </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ---------- Precedente / successiva ---------- -->
+  <nav class="container postnav" aria-label="Recensioni vicine">
+    <a class="postnav__link postnav__link--prev" href="oddity.html">
+      <img src="../img/oddity_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>← Recensione precedente</small><strong>Oddity</strong></span>
+    </a>
+    <a class="postnav__link postnav__link--next" href="maxxxine.html">
+      <img src="../img/maxxxine_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>Recensione successiva →</small><strong>MaXXXine</strong></span>
+    </a>
+  </nav>
+
+  <!-- ---------- Correlate ---------- -->
+  <section class="section" aria-labelledby="related-title">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="related-title">Continua a leggere</h2>
+          <p class="section__sub">Tre recensioni dall'archivio, a partire da quelle dello stesso regista.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="../recensioni.html">
+          Tutte le recensioni
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <div class="grid" id="relatedGrid">
+<article class="card">
+          <a class="card__media" href="revenge.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Sopravvivenza</span>
+            <img src="../img/revenge_sfondo.webp" alt="Revenge" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2021-09-28">28 settembre 2021</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="revenge.html">Revenge</a></h3>
+          <p class="card__meta"><span>regia di Coralie Fargeat</span><span class="dot" aria-hidden="true"></span><span>2017</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card">
+          <a class="card__media" href="the-ugly-stepsister.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Body horror</span>
+            <img src="../img/the_ugly_stepsister_sfondo.webp" alt="The Ugly Stepsister" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2025-09-28">28 settembre 2025</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="the-ugly-stepsister.html">The Ugly Stepsister</a></h3>
+          <p class="card__meta"><span>regia di Emilie Blichfeldt</span><span class="dot" aria-hidden="true"></span><span>2025</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+<article class="card">
+          <a class="card__media" href="together.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Body horror</span>
+            <img src="../img/together_sfondo.webp" alt="Together" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2025-10-27">27 ottobre 2025</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="together.html">Together</a></h3>
+          <p class="card__meta"><span>regia di Michael Shanks</span><span class="dot" aria-hidden="true"></span><span>2025</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</article>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+
+    <div class="site-footer__brand">
+      <a class="logo" href="../index.html" aria-label="L'Antro — home">
+        <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+        <span class="logo__text"><strong>L'</strong>Antro</span>
+      </a>
+      <p class="site-footer__about">
+        Recensioni di cinema scritte, senza fretta.
+        Un posto buio dove si parla di film per esteso.
+      </p>
+    </div>
+
+    <nav aria-labelledby="f-nav-1">
+      <h2 class="site-footer__title" id="f-nav-1">Esplora</h2>
+      <ul class="site-footer__list">
+        <li><a href="../index.html#home">Home</a></li>
+        <li><a href="../recensioni.html">Recensioni</a></li>
+        <li><a href="../archivio.html">Archivio</a></li>
+        <li><a href="../registi.html">Registi</a></li>
+        <li><a href="../gallery.html">Gallery</a></li>
+        <li><a href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <nav aria-labelledby="f-nav-2">
+      <h2 class="site-footer__title" id="f-nav-2">Ultime recensioni</h2>
+      <ul class="site-footer__list site-footer__list--latest" id="footerLatest">
+        <li><a href="../movies/resident-evil.html">Resident Evil <span>2026</span></a></li>
+        <li><a href="../movies/backrooms.html">Backrooms <span>2026</span></a></li>
+        <li><a href="../movies/hokum.html">Hokum <span>2026</span></a></li>
+        <li><a href="../movies/send-help.html">Send Help <span>2026</span></a></li>
+      </ul>
+    </nav>
+
+    <div>
+      <h2 class="site-footer__title">Resta aggiornato</h2>
+      <p class="site-footer__about">Una nuova recensione al mese, nell'ultima settimana del mese.</p>
+      <a class="btn btn--ghost btn--sm" href="../feed.xml">
+        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="2.2" fill="currentColor"/><path d="M3 10.5a10.5 10.5 0 0 1 10.5 10.5M3 3.5A17.5 17.5 0 0 1 20.5 21" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        Feed RSS
+      </a>
+    </div>
+
+  </div>
+  <div class="container site-footer__bottom">
+    <p>© <span id="year">2026</span> L'Antro. Testi di Paolo M., tutti i diritti riservati.</p>
+    <p class="site-footer__legal">Locandine e fotogrammi appartengono ai rispettivi aventi diritto e sono riprodotti a scopo di critica e discussione.</p>
+  </div>
+</footer>
+
+
+<button class="to-top" id="toTop" type="button" aria-label="Torna in cima" hidden>
+  <svg width="20" height="20" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "The Substance",
+  "description": "Recensione di The Substance (2024) di Coralie Fargeat: Una star della TV, scaricata perché invecchiata, prova un siero che genera una versione più giovane di sé. Coralie Fargeat firma un body horror eccessivo per…",
+  "inLanguage": "it-IT",
+  "datePublished": "2025-03-27",
+  "dateModified": "2025-03-27",
+  "image": "https://www.lantro.example/img/the_substance_sfondo.webp",
+  "author": {
+    "@type": "Person",
+    "name": "Paolo M."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "L'Antro"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.lantro.example/movies/the-substance.html"
+  },
+  "isPartOf": {
+    "@type": "Blog",
+    "@id": "https://www.lantro.example/#blog"
+  },
+  "about": {
+    "@type": "Movie",
+    "name": "The Substance",
+    "dateCreated": "2024",
+    "duration": "PT141M",
+    "genre": [
+      "Horror",
+      "Fantascienza"
+    ],
+    "director": {
+      "@type": "Person",
+      "name": "Coralie Fargeat"
+    },
+    "actor": [
+      {
+        "@type": "Person",
+        "name": "Demi Moore"
+      },
+      {
+        "@type": "Person",
+        "name": "Margaret Qualley"
+      },
+      {
+        "@type": "Person",
+        "name": "Dennis Quaid"
+      },
+      {
+        "@type": "Person",
+        "name": "Edward Hamilton-Clark"
+      }
+    ]
+  }
+}
+</script>
+
+
+<script src="../assets/js/catalog.js" defer></script>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

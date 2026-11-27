@@ -1,0 +1,7 @@
+{
+  "layout": "recensione.njk",
+  "permalink": "movies/{{ page.fileSlug }}.html",
+  "base": "../",
+  "nav": "recensioni",
+  "solid": true
+}

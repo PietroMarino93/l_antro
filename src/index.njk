@@ -1,0 +1,228 @@
+---
+permalink: index.html
+titolo: "L'Antro — Recensioni di cinema senza fretta"
+descrizionePagina: "L'Antro è uno spazio critico dedicato al cinema dell'orrore contemporaneo e di repertorio: recensioni lunghe, analisi visiva, schede tecniche."
+canonico: ""
+nav: home
+solid: false
+lightbox: true
+---
+{% extends "base.njk" %}
+
+{% block main %}
+{%- set tutte = collections.recensioni -%}
+{%- set ultima = tutte[0] -%}
+{%- set ud = ultima.data -%}
+{%- set link = "movies/" + ultima.fileSlug + ".html" -%}
+
+  <!-- ============ HOME: ULTIMA RECENSIONE ============ -->
+  <section class="hero" id="home" aria-labelledby="hero-title">
+    {%- set hd = (ud.img + "_sfondo.webp") | dims %}
+    <picture class="hero__bg">
+      <img src="img/{{ ud.img }}_sfondo.webp"
+           alt="" width="{{ hd.width }}" height="{{ hd.height }}" fetchpriority="high" decoding="async">
+    </picture>
+
+    <div class="container hero__inner">
+     <div class="hero__col">
+      <p class="hero__eyebrow">Ultima recensione</p>
+
+      <h1 class="hero__title" id="hero-title">
+        {{ ud.title | esc }}
+      </h1>
+
+      <p class="hero__meta">
+        <span class="meta-item">
+          <svg class="ico-red" width="18" height="18" aria-hidden="true"><use href="#i-pen"></use></svg>
+          Paolo M.
+        </span>
+        <span class="dot" aria-hidden="true"></span>
+        <time datetime="{{ ultima.date | iso }}">{{ ultima.date | dataIt }}</time>
+      </p>
+
+      <p class="hero__text">
+        {{ ud.occhiello | esc }}
+      </p>
+
+      <p class="hero__actions">
+        <a class="btn btn--primary btn--lg" href="{{ link }}">
+          Leggi la recensione
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+        <a class="btn btn--ghost btn--lg" href="recensioni.html">Tutte le recensioni</a>
+      </p>
+     </div>
+    </div>
+  </section>
+
+  <!-- ============ RECENSIONI ============ -->
+  <section class="section" id="recensioni" aria-labelledby="recensioni-title">
+    <div class="container">
+
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="recensioni-title">Recensioni</h2>
+          <p class="section__sub">Un film alla volta, raccontato per esteso. Dopo quella in apertura, le cinque precedenti: {{ tutte.length }} schede in tutto.</p>
+        </div>
+        <a class="btn btn--primary btn--sm" href="recensioni.html">
+          Tutte le recensioni
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <div class="grid grid--feature" id="reviewGrid">
+        {%- for r in tutte.slice(1, 6) %}
+{% set classeCard = " card--feature" if loop.first else "" %}{% set conEstratto = true %}{% set conDati = false %}{% include "partials/card.njk" %}
+        {%- endfor %}
+      </div>
+
+      <p class="no-results" id="noResults" hidden>Nessuna recensione corrisponde alla tua ricerca.</p>
+    </div>
+  </section>
+
+  <!-- ============ DALL'ARCHIVIO (main.js sceglie a caso una recensione di almeno due anni fa) ============ -->
+  {%- set v = tutte | last %}
+  <section class="vault" id="dall-archivio" aria-labelledby="vault-title">
+    <div class="vault__bg" id="vaultBg" style="background-image:url('img/{{ v.data.img }}_sfondo.webp')" aria-hidden="true"></div>
+    <div class="container vault__inner" id="vault">
+      <a class="vault__poster" href="movies/{{ v.fileSlug }}.html" tabindex="-1" aria-hidden="true">
+        <img src="img/{{ v.data.img }}_poster.webp" alt="" width="440" height="660" loading="lazy" decoding="async">
+      </a>
+      <div class="vault__text">
+        <p class="vault__eyebrow">Dall'archivio</p>
+        <h2 class="vault__title" id="vault-title"><a href="movies/{{ v.fileSlug }}.html">{{ v.data.title | esc }}</a></h2>
+        <p class="vault__meta">regia di {{ v.data.regia | esc }} · {{ v.data.anno }} · recensione del {{ v.date | dataIt }}</p>
+        <p class="vault__excerpt">{{ (v.data.estratto or v.data.occhiello) | esc }}</p>
+        <a class="btn btn--ghost btn--sm" href="movies/{{ v.fileSlug }}.html">
+          Rileggi la recensione
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REGISTI ============ -->
+  <section class="section section--alt" id="registi" aria-labelledby="registi-title">
+    <div class="container">
+
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="registi-title">Registi</h2>
+          <p class="section__sub">Chi ha firmato i film di cui abbiamo scritto.</p>
+        </div>
+        <a class="btn btn--primary btn--sm" href="registi.html">
+          Tutti i Registi
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <div class="grid grid--dirs">
+        {%- for g in registi | head(3) %}
+{% include "partials/regista.njk" %}
+        {%- endfor %}
+      </div>
+
+      <p class="no-results" id="noDirs" hidden>Nessun regista corrisponde alla tua ricerca.</p>
+    </div>
+  </section>
+
+  <!-- ============ CHI SIAMO ============ -->
+  <section class="section" id="chi-siamo" aria-labelledby="chi-siamo-title">
+    <div class="container">
+
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="chi-siamo-title">Chi siamo</h2>
+          <p class="section__sub">Uno spettatore che non dorme bene e ne scrive.</p>
+        </div>
+        <a class="btn btn--primary btn--sm" href="autori.html">
+          Scopri l'autore
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <div class="author-feature">
+        <img class="author-feature__photo" src="img/autori/paolo-m.webp" alt="Avatar di Paolo M.: un ritratto di Tintin" width="180" height="180" loading="lazy" decoding="async">
+        <div class="author-feature__text">
+          <blockquote class="author-feature__quote"><p>«Un film alla volta, raccontato per esteso.»</p></blockquote>
+          <p class="author-feature__bio">
+            L'Antro è uno spazio critico personale dedicato al cinema dell'orrore: niente algoritmi,
+            niente fretta, niente voti. Lo ha fondato <strong>Paolo M.</strong> per dare una casa alla sua
+            passione più ostinata, l'horror, e ne firma tutti gli articoli: {{ tutte.length }} schede finora,
+            da <em>{{ (tutte | last).data.title }}</em> a <em>{{ ud.title }}</em>. Gli interessa capire come funziona la paura
+            e cosa racconta di noi.
+          </p>
+          <p class="author-feature__sign">— Paolo M., fondatore e unico autore</p>
+          {% include "partials/ultime-tre.njk" %}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section class="section section--alt" id="gallery" aria-labelledby="gallery-title">
+    <div class="container">
+
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="gallery-title">Gallery</h2>
+          <p class="section__sub">I fotogrammi che ci sono rimasti addosso. Dagli ultimi tre film recensiti.</p>
+        </div>
+        <a class="btn btn--primary btn--sm" href="gallery.html">
+          Tutte le Immagini
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <ul class="gallery gallery--preview" id="galleryGrid">
+        {%- for f in collections.fotogrammi | head(3) %}
+{% set classeShot = "" %}{% set conFilm = false %}{% include "partials/fotogramma-gallery.njk" %}
+        {%- endfor %}
+      </ul>
+
+      <p class="no-results" id="noShots" hidden>Nessuna immagine corrisponde alla tua ricerca.</p>
+    </div>
+  </section>
+{% endblock %}
+
+{% block jsonld %}
+{%- set post = [] -%}
+{%- for r in collections.recensioni -%}
+{%- set _ = post.push({
+  "@type": "BlogPosting",
+  "headline": r.data.title,
+  "datePublished": r.date | iso,
+  "author": { "@type": "Person", "name": "Paolo M." },
+  "image": site.url + "img/" + r.data.img + "_sfondo.webp",
+  "url": site.url + "movies/" + r.fileSlug + ".html",
+  "about": { "@type": "Movie", "name": r.data.titoloOriginale or r.data.title, "director": { "@type": "Person", "name": r.data.regia } }
+}) -%}
+{%- endfor %}
+<script type="application/ld+json">
+{{ {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": site.url + "#website",
+      "name": "L'Antro",
+      "url": site.url,
+      "inLanguage": "it-IT",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": { "@type": "EntryPoint", "urlTemplate": site.url + "recensioni.html?q={search_term_string}" },
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Blog",
+      "@id": site.url + "#blog",
+      "name": "L'Antro",
+      "inLanguage": "it-IT",
+      "author": { "@type": "Person", "name": "Paolo M." },
+      "blogPost": post
+    }
+  ]
+} | json | safe }}
+</script>
+{% endblock %}

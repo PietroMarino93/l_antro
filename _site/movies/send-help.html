@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+
+<title>Send Help — L&#x27;Antro</title>
+<meta name="description" content="Recensione di Send Help (2026) di Sam Raimi: Un&#39;impiegata umiliata e il capo che l&#39;ha umiliata naufragano su un&#39;isola deserta, e sulla sabbia i ruoli si rovesciano. Sam Raimi torna all&#39;horror con una…">
+<link rel="canonical" href="https://www.lantro.example/movies/send-help.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="L'Antro">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Send Help — L&#x27;Antro">
+<meta property="og:description" content="Recensione di Send Help (2026) di Sam Raimi: Un&#39;impiegata umiliata e il capo che l&#39;ha umiliata naufragano su un&#39;isola deserta, e sulla sabbia i ruoli si rovesciano. Sam Raimi torna all&#39;horror con una…">
+<meta property="og:image" content="https://www.lantro.example/img/send_help_sfondo.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="32x32" href="../img/logo/logo-32.png">
+<link rel="apple-touch-icon" href="../img/logo/logo-180.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="L&#x27;Antro — Recensioni" href="../feed.xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap">
+
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Salta al contenuto</a>
+
+<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-camera" viewBox="0 0 32 24">
+    <rect x="0" y="2" width="21" height="20" rx="3" fill="currentColor"/>
+    <path d="M23 10l9-6v16l-9-6z" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-close" viewBox="0 0 24 24">
+    <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24">
+    <path d="M4 20l1-4.5L15.5 5A2.1 2.1 0 0 1 18.5 8L8 18.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24">
+    <path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24">
+    <path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24">
+    <path d="M9 4H4v5M15 4h5v5M15 20h5v-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+
+<!-- ============ HEADER ============ -->
+<header class="site-header is-solid" id="header">
+  <div class="container site-header__inner">
+
+    <a class="logo" href="../index.html" aria-label="L'Antro — home">
+      <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+      <span class="logo__text"><strong>L'</strong>Antro</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigazione principale">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="../index.html#home">Home</a></li>
+        <li><a class="nav__link is-active" href="../recensioni.html" aria-current="page">Recensioni</a></li>
+        <li><a class="nav__link" href="../archivio.html">Archivio</a></li>
+        <li><a class="nav__link" href="../registi.html">Registi</a></li>
+        <li><a class="nav__link" href="../gallery.html">Gallery</a></li>
+        <li><a class="nav__link" href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <button class="icon-btn" id="searchToggle" type="button"
+              aria-label="Apri la ricerca" aria-expanded="false" aria-controls="searchPanel">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"></use></svg>
+      </button>
+      <button class="burger" id="burger" type="button"
+              aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Pannello di ricerca -->
+  <div class="search-panel" id="searchPanel" hidden>
+    <div class="container search-panel__inner">
+      <form class="search-form" role="search" id="searchForm" method="get" action="../recensioni.html">
+        <svg class="search-form__icon" width="20" height="20" aria-hidden="true"><use href="#i-search"></use></svg>
+        <label class="visually-hidden" for="searchInput">Cerca una recensione</label>
+        <input class="search-form__input" id="searchInput" name="q" type="search"
+               placeholder="Cerca un film, un regista, un genere…" autocomplete="off">
+        <button class="icon-btn search-form__close" id="searchClose" type="button" aria-label="Chiudi la ricerca">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </form>
+      <p class="search-panel__hint" id="searchStatus" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</header>
+<div class="read-progress" id="readProgress" aria-hidden="true"><span></span></div>
+
+<main id="main">
+<article class="article">
+
+  <!-- ---------- Testata ---------- -->
+  <header class="article__head">
+    <div class="container article__head-inner">
+      <nav class="crumbs" aria-label="Percorso">
+        <a href="../index.html">Home</a> <span aria-hidden="true">/</span>
+        <a href="../recensioni.html">Recensioni</a> <span aria-hidden="true">/</span>
+        <span aria-current="page">Send Help</span>
+      </nav>
+      <p class="badge badge--static">Sopravvivenza</p>
+      <h1 class="article__title">Send Help</h1>
+      <p class="article__standfirst">
+        Un&#39;impiegata umiliata e il capo che l&#39;ha umiliata naufragano su un&#39;isola deserta, e sulla sabbia i ruoli si rovesciano. Sam Raimi torna all&#39;horror con una commedia nera feroce e divertita, retta da una Rachel McAdams strepitosa.
+      </p>
+      <p class="article__meta">
+        <span class="meta-item">
+          <svg class="ico-red" width="18" height="18" aria-hidden="true"><use href="#i-pen"></use></svg>
+          di <strong>Paolo M.</strong>
+        </span>
+        <span class="dot" aria-hidden="true"></span>
+        <time datetime="2026-08-29">29 agosto 2026</time>
+        <span class="dot" aria-hidden="true"></span>
+        <span class="meta-item">6 min di lettura</span>
+      </p>
+      <div class="share" role="group" aria-label="Condividi la recensione">
+        <span class="share__label">Condividi</span>
+        <a class="share__btn" data-share="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="share__btn" data-share="x" href="#" target="_blank" rel="noopener">X</a>
+        <a class="share__btn" data-share="facebook" href="#" target="_blank" rel="noopener">Facebook</a>
+        <button class="share__btn" data-share="copy" type="button">Copia link</button>
+      </div>
+    </div>
+  </header>
+  <figure class="article__hero" style="background-image:url('../img/send_help_sfondo.webp')">
+    <img src="../img/send_help_sfondo.webp"
+         alt="Send Help (Sam Raimi, 2026)" width="1000" height="563" fetchpriority="high" decoding="async">
+  </figure>
+
+  <!-- ---------- Corpo ---------- -->
+  <div class="container article__layout">
+
+    <div class="article__body">
+<p>C'è un momento, nei primi minuti di Send Help, in cui Linda Liddle vorrebbe sparire. È sull'aereo aziendale diretto a Bangkok, e il collega che le ha appena soffiato la promozione fa partire sul telefono un vecchio video: il provino che lei aveva girato anni prima per partecipare a Survivor, il reality dei naufraghi. Gli altri ridono, lei incassa in silenzio. Qualche ora dopo quell'aereo sarà in fondo al mare, e Linda avrà finalmente la sua isola: senza telecamere, senza votazioni, senza nessuno che la mandi a casa. Con Send Help Sam Raimi torna all'horror diciassette anni dopo Drag Me to Hell (2009), e lo fa con una commedia nera di sopravvivenza scritta da Damian Shannon e Mark Swift, la coppia di Freddy vs. Jason: un film piccolo, girato tra Sydney, Los Angeles e la Thailandia, che da quella umiliazione iniziale ricava un'intera parabola sul potere.</p>
+<p>Linda (Rachel McAdams) lavora nell'ufficio pianificazione e strategia di una società finanziaria. È brillante, metodica, socialmente impacciata, e soprattutto invisibile: il vecchio fondatore le aveva promesso una promozione, ma è morto, e l'azienda è passata al figlio, Bradley Preston (Dylan O'Brien). Bradley la trova sgradevole, poco presentabile, priva di carisma, e assegna il posto a Donovan (Xavier Samuel), un vecchio compagno di confraternita, relegando lei in un ruolo senza prospettive sotto lo sguardo impotente di Franklin (Dennis Haysbert), il dirigente anziano che la stima. Quando Linda protesta, Bradley finge di apprezzarne il coraggio e la invita al viaggio d'affari in Thailandia, dove si deve chiudere una fusione. Il motivo vero è più prosaico: gli serve qualcuno che faccia il lavoro al posto di Donovan.</p>
+<figure class="article__figure">
+<img src="../img/send_help_01.webp" alt="Linda (Rachel McAdams), cardigan rosa e colletto bianco, guarda perplessa in un ufficio con divani…" width="1000" height="563" loading="lazy" decoding="async">
+<figcaption>Linda (Rachel McAdams) in ufficio, cardigan e collana da impiegata modello: la stratega che manda avanti l&#x27;azienda senza che nessuno se ne accorga.</figcaption>
+</figure>
+<p>Il disastro arriva durante una tempesta. Un motore va in avaria, l'aereo perde quota, la cabina si depressurizza, e Raimi si concede la prima sequenza davvero sua: i corpi risucchiati fuori dal portellone, gli oggetti che volano, Donovan che nel caos tenta di strangolare Linda per prenderle il posto e lei che si difende piantandogli una forchetta nella carne. Sopravvivono soltanto in due. Linda si risveglia sulla spiaggia di un'isola deserta nel Golfo del Siam e poco più in là trova Bradley, vivo ma con una gamba malridotta, incapace di muoversi. È qui che il film, letteralmente, cambia di segno.</p>
+<p>Linda, che di Survivor ha visto tutte le stagioni e di manuali di sopravvivenza ne ha letti parecchi, sa costruire un riparo, trovare l'acqua, accendere il fuoco, pescare. Bradley non sa fare niente, ma continua a dare ordini come se fossero ancora al trentesimo piano. Lei allora se ne va, e lo lascia solo per due giorni. Quando torna lo trova disidratato, sull'orlo del collasso, e da quel momento i ruoli sono chiari: sull'isola il capo è lei. Raimi e i suoi sceneggiatori lavorano su questo ribaltamento con una certa perfidia, perché la Linda che fiorisce lontano dall'ufficio non è soltanto più sicura di sé: è felice, e la felicità le dà alla testa.</p>
+<figure class="article__figure article__figure--wide">
+<img src="../img/send_help_02.webp" alt="Bradley seduto su un tronco beve da una noce di cocco, Linda a gambe incrociate sulla sabbia…" width="1000" height="563" loading="lazy" decoding="async">
+<figcaption>Bradley (Dylan O&#x27;Brien) beve da una noce di cocco, Linda siede sulla sabbia accanto al fuoco: sull&#x27;isola le gerarchie si sono già rovesciate.</figcaption>
+</figure>
+<p>C'è un passaggio, a questo proposito, che vale da solo il film: la caccia al cinghiale, uno scontro corpo a corpo girato con la furia slapstick dei tempi di La casa 2, tra schizzi, urla e dettagli disgustosi che Raimi non si nega mai (chi ricorda Drag Me to Hell sa di che cosa parlo). La squadra è quella di sempre: Bill Pope alla fotografia, già al fianco del regista in L'armata delle tenebre e Spider-Man 2, Bob Murawski al montaggio, Danny Elfman alle musiche; e Bruce Campbell compare, di sfuggita, nei ritratti del padre di Bradley appesi in ufficio. Nel frattempo, esplorando l'altro lato dell'isola, Linda avvista una barca. E non fa niente per farsi notare.</p>
+<figure class="article__figure">
+<img src="../img/send_help_03.webp" alt="Linda, il volto coperto di sangue, a terra nella giungla tiene lontano un cinghiale con una lancia" width="1000" height="563" loading="lazy" decoding="async">
+<figcaption>Coperta di sangue, Linda tiene a bada il cinghiale con una lancia: lo slapstick sanguinolento dei tempi di La casa 2.</figcaption>
+</figure>
+<p>Bradley guarisce, e Linda comincia a insegnargli quello che sa. Sembra quasi nascere un'intesa: una sera, ubriachi di un vino di frutta fatto in casa, lei gli confessa di aver lasciato che il marito violento si mettesse al volante ubriaco, sapendo come sarebbe andata a finire. Lui si mostra comprensivo e si offre di cucinare; poi mette nel piatto delle bacche velenose e scappa su una zattera improvvisata. Le onde la distruggono, e Linda, sopravvissuta al veleno, lo ripesca. La vendetta ha il sapore di Misery: con la tossina di un polpo dagli anelli blu lo paralizza, e finge di castrarlo per fargli capire, una volta per tutte, chi comanda.</p>
+<figure class="article__figure">
+<img src="../img/send_help_04.webp" alt="Linda, i capelli arruffati dal sole, mostra un coltello a Bradley con un mezzo sorriso" width="1000" height="563" loading="lazy" decoding="async">
+<figcaption>Un coltello in mano e un mezzo sorriso: la vendetta di Linda per le bacche avvelenate ha il sapore di Misery.</figcaption>
+</figure>
+<details class="spoiler">
+<summary class="spoiler__summary">
+<span class="spoiler__icon" aria-hidden="true">!</span>
+<span class="spoiler__text">
+<strong>La seconda parte contiene spoiler</strong>
+<small>Da qui in avanti si rivela il finale. Tocca per continuare a leggere.</small>
+</span>
+</summary>
+<div class="spoiler__body">
+<p>Mentre raccoglie frutta, Linda si imbatte in Zuri (Edyll Ismail), la fidanzata di Bradley, arrivata in barca con un capitano del posto dopo la fine delle ricerche ufficiali. Tornare alla vecchia vita, per Linda, è impensabile: conduce i due su una scogliera instabile e li lascia precipitare. Torna al campo sconvolta, ma Bradley trova i resti sepolti della ragazza, la accusa di omicidio e la aggredisce; nella lotta le ferisce un occhio, lei lo pugnala, lui fugge e scopre sull'altro lato dell'isola una lussuosa villa sulla spiaggia. Linda la conosceva da tempo, fin dal giorno della prima barca. Lo tiene sotto tiro con un fucile scarico; Bradley giura di amarla e di voler restare con lei, ma nasconde un'arma, le strappa il fucile, e Linda lo finisce con una mazza da golf. Un anno dopo è una celebrità ricca e amata, l'unica sopravvissuta, con un'autobiografia di successo che diventerà un film e un manuale di auto-aiuto in preparazione: nessuno verrà a salvarci, dice, quindi tanto vale cominciare a salvarsi da soli.</p>
+<figure class="article__figure article__figure--wide">
+<img src="../img/send_help_05.webp" alt="Primo piano di Linda con l&#x27;occhio sinistro insanguinato e la bocca spalancata in un urlo" width="1000" height="563" loading="lazy" decoding="async">
+<figcaption>L&#x27;occhio ferito, la bocca spalancata in un urlo: nello scontro finale Raimi torna al grand guignol dei suoi esordi.</figcaption>
+</figure>
+<p>Dunque? A conti fatti, Send Help è il Raimi più libero dai tempi di Drag Me to Hell, e si vede da quanto si diverte. La genealogia è nobile, da Travolti da un insolito destino nell'azzurro mare d'agosto di Lina Wertmüller a Triangle of Sadness di Ruben Östlund, cioè la vecchia idea che basti un naufragio per rovesciare le gerarchie sociali; ma Raimi non è un moralista, e la satira del mondo aziendale, con i suoi capi viziati e le sue umiliazioni da open space, resta volutamente schematica, poco più di una premessa. Quello che gli interessa sono i corpi: il cinghiale, il veleno, il polpo, le ferite, e soprattutto i due attori, una Rachel McAdams in stato di grazia, capace di passare dalla goffaggine alla minaccia nello spazio di un'inquadratura, e un Dylan O'Brien che fa del suo damerino in rovina una piccola lezione di viltà. Tutto bene, quindi? Fino a un certo punto. Nel terzo atto Shannon e Swift accumulano un colpo di scena di troppo (la villa nascosta, l'arma nascosta, il fucile scarico), e il film perde un po' di fiato proprio quando dovrebbe stringere. Resta però la scelta più coraggiosa: non fare di Linda un'eroina. Il film ci chiede di stare dalla sua parte e poi ci mostra dove porta quella parte, senza assolverla e senza punirla. Torniamo all'inizio, al provino per Survivor che tutti deridevano: Linda ha vinto il suo reality, l'ultima rimasta sull'isola. Il prezzo lo hanno pagato gli altri.</p>
+</div>
+</details>
+
+      <p class="article__signature">— P. M.</p>
+    </div>
+
+    <!-- ---------- Colonna laterale ---------- -->
+    <aside class="article__aside">
+      <figure class="aside-poster">
+        <img src="../img/send_help_poster.webp" alt="Locandina di Send Help" width="440" height="660" decoding="async">
+        <figcaption>Locandina ufficiale</figcaption>
+      </figure>
+      <div class="article__aside-sticky">
+      <div class="filmcard">
+        <h2 class="filmcard__title">La scheda</h2>
+        <dl class="filmcard__list">
+          <dt>Titolo</dt><dd>Send Help</dd>
+          <dt>Regia</dt><dd>Sam Raimi</dd>
+          <dt>Sceneggiatura</dt><dd>Damian Shannon, Mark Swift</dd>
+          <dt>Anno</dt><dd>2026</dd>
+          <dt>Durata</dt><dd><time datetime="PT113M">113 min</time></dd>
+          <dt>Genere</dt><dd>Horror, Commedia</dd>
+          <dt>Paese</dt><dd>USA</dd>
+          <dt>Cast</dt><dd>Rachel McAdams, Dylan O&#39;Brien, Edyll Ismail, Dennis Haysbert, Xavier Samuel, Chris Pang, Thaneth Warakulnukroh, Emma Raimi</dd>
+          <dt>Musiche</dt><dd>Danny Elfman</dd>
+          <dt>Fotografia</dt><dd>Bill Pope</dd>
+          <dt>Uscita</dt><dd><time datetime="2026-01-29">29 gennaio 2026</time> (Italia)</dd>
+        </dl>
+      </div>
+
+      <div class="authorcard">
+        <img class="authorcard__avatar" src="../img/autori/paolo-m.webp" alt="" width="58" height="58" loading="lazy" decoding="async">
+        <div>
+          <p class="authorcard__name">Paolo M.</p>
+          <p class="authorcard__bio">
+            Fondatore e unico autore de L'Antro. Appassionato di cinema horror, scrive per capire come funziona la paura e cosa racconta di noi.
+            <a href="../autori.html">Chi siamo</a>
+          </p>
+        </div>
+      </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ---------- Precedente / successiva ---------- -->
+  <nav class="container postnav" aria-label="Recensioni vicine">
+    <a class="postnav__link postnav__link--prev" href="28-years-later-the-bone-temple.html">
+      <img src="../img/28_years_later_the_bone_temple_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>← Recensione precedente</small><strong>28 Years Later: The Bone Temple</strong></span>
+    </a>
+    <a class="postnav__link postnav__link--next" href="hokum.html">
+      <img src="../img/hokum_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>Recensione successiva →</small><strong>Hokum</strong></span>
+    </a>
+  </nav>
+
+  <!-- ---------- Correlate ---------- -->
+  <section class="section" aria-labelledby="related-title">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="related-title">Continua a leggere</h2>
+          <p class="section__sub">Tre recensioni dall'archivio, a partire da quelle dello stesso regista.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="../recensioni.html">
+          Tutte le recensioni
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <div class="grid" id="relatedGrid">
+<article class="card">
+          <a class="card__media" href="dangerous-animals.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Sopravvivenza</span>
+            <img src="../img/dangerous_animals_sfondo.webp" alt="Dangerous Animals" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2025-12-31">31 dicembre 2025</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="dangerous-animals.html">Dangerous Animals</a></h3>
+          <p class="card__meta"><span>regia di Sean Byrne</span><span class="dot" aria-hidden="true"></span><span>2025</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+<article class="card">
+          <a class="card__media" href="revenge.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Sopravvivenza</span>
+            <img src="../img/revenge_sfondo.webp" alt="Revenge" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2021-09-28">28 settembre 2021</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="revenge.html">Revenge</a></h3>
+          <p class="card__meta"><span>regia di Coralie Fargeat</span><span class="dot" aria-hidden="true"></span><span>2017</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card">
+          <a class="card__media" href="it-comes-at-night.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Sopravvivenza</span>
+            <img src="../img/it_comes_at_night_sfondo.webp" alt="It Comes at Night" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2021-06-27">27 giugno 2021</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="it-comes-at-night.html">It Comes at Night</a></h3>
+          <p class="card__meta"><span>regia di Trey Edward Shults</span><span class="dot" aria-hidden="true"></span><span>2017</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</article>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+
+    <div class="site-footer__brand">
+      <a class="logo" href="../index.html" aria-label="L'Antro — home">
+        <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+        <span class="logo__text"><strong>L'</strong>Antro</span>
+      </a>
+      <p class="site-footer__about">
+        Recensioni di cinema scritte, senza fretta.
+        Un posto buio dove si parla di film per esteso.
+      </p>
+    </div>
+
+    <nav aria-labelledby="f-nav-1">
+      <h2 class="site-footer__title" id="f-nav-1">Esplora</h2>
+      <ul class="site-footer__list">
+        <li><a href="../index.html#home">Home</a></li>
+        <li><a href="../recensioni.html">Recensioni</a></li>
+        <li><a href="../archivio.html">Archivio</a></li>
+        <li><a href="../registi.html">Registi</a></li>
+        <li><a href="../gallery.html">Gallery</a></li>
+        <li><a href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <nav aria-labelledby="f-nav-2">
+      <h2 class="site-footer__title" id="f-nav-2">Ultime recensioni</h2>
+      <ul class="site-footer__list site-footer__list--latest" id="footerLatest">
+        <li><a href="../movies/resident-evil.html">Resident Evil <span>2026</span></a></li>
+        <li><a href="../movies/backrooms.html">Backrooms <span>2026</span></a></li>
+        <li><a href="../movies/hokum.html">Hokum <span>2026</span></a></li>
+        <li><a href="../movies/send-help.html">Send Help <span>2026</span></a></li>
+      </ul>
+    </nav>
+
+    <div>
+      <h2 class="site-footer__title">Resta aggiornato</h2>
+      <p class="site-footer__about">Una nuova recensione al mese, nell'ultima settimana del mese.</p>
+      <a class="btn btn--ghost btn--sm" href="../feed.xml">
+        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="2.2" fill="currentColor"/><path d="M3 10.5a10.5 10.5 0 0 1 10.5 10.5M3 3.5A17.5 17.5 0 0 1 20.5 21" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        Feed RSS
+      </a>
+    </div>
+
+  </div>
+  <div class="container site-footer__bottom">
+    <p>© <span id="year">2026</span> L'Antro. Testi di Paolo M., tutti i diritti riservati.</p>
+    <p class="site-footer__legal">Locandine e fotogrammi appartengono ai rispettivi aventi diritto e sono riprodotti a scopo di critica e discussione.</p>
+  </div>
+</footer>
+
+
+<button class="to-top" id="toTop" type="button" aria-label="Torna in cima" hidden>
+  <svg width="20" height="20" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Send Help",
+  "description": "Recensione di Send Help (2026) di Sam Raimi: Un'impiegata umiliata e il capo che l'ha umiliata naufragano su un'isola deserta, e sulla sabbia i ruoli si rovesciano. Sam Raimi torna all'horror con una…",
+  "inLanguage": "it-IT",
+  "datePublished": "2026-08-29",
+  "dateModified": "2026-08-29",
+  "image": "https://www.lantro.example/img/send_help_sfondo.webp",
+  "author": {
+    "@type": "Person",
+    "name": "Paolo M."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "L'Antro"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.lantro.example/movies/send-help.html"
+  },
+  "isPartOf": {
+    "@type": "Blog",
+    "@id": "https://www.lantro.example/#blog"
+  },
+  "about": {
+    "@type": "Movie",
+    "name": "Send Help",
+    "dateCreated": "2026",
+    "duration": "PT113M",
+    "genre": [
+      "Horror",
+      "Commedia"
+    ],
+    "director": {
+      "@type": "Person",
+      "name": "Sam Raimi"
+    },
+    "actor": [
+      {
+        "@type": "Person",
+        "name": "Rachel McAdams"
+      },
+      {
+        "@type": "Person",
+        "name": "Dylan O'Brien"
+      },
+      {
+        "@type": "Person",
+        "name": "Edyll Ismail"
+      },
+      {
+        "@type": "Person",
+        "name": "Dennis Haysbert"
+      }
+    ]
+  }
+}
+</script>
+
+
+<script src="../assets/js/catalog.js" defer></script>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

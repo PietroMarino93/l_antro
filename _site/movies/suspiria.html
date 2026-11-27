@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+
+<title>Suspiria — L&#x27;Antro</title>
+<meta name="description" content="Recensione di Suspiria (2018) di Luca Guadagnino: Berlino, autunno 1977: una giovane americana entra in un&#39;accademia di danza dove le insegnanti nascondono qualcosa. Luca Guadagnino carica di Storia e di colpa…">
+<link rel="canonical" href="https://www.lantro.example/movies/suspiria.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="L'Antro">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Suspiria — L&#x27;Antro">
+<meta property="og:description" content="Recensione di Suspiria (2018) di Luca Guadagnino: Berlino, autunno 1977: una giovane americana entra in un&#39;accademia di danza dove le insegnanti nascondono qualcosa. Luca Guadagnino carica di Storia e di colpa…">
+<meta property="og:image" content="https://www.lantro.example/img/suspiria_sfondo.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="32x32" href="../img/logo/logo-32.png">
+<link rel="apple-touch-icon" href="../img/logo/logo-180.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="L&#x27;Antro — Recensioni" href="../feed.xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap">
+
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Salta al contenuto</a>
+
+<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-camera" viewBox="0 0 32 24">
+    <rect x="0" y="2" width="21" height="20" rx="3" fill="currentColor"/>
+    <path d="M23 10l9-6v16l-9-6z" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-close" viewBox="0 0 24 24">
+    <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24">
+    <path d="M4 20l1-4.5L15.5 5A2.1 2.1 0 0 1 18.5 8L8 18.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24">
+    <path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24">
+    <path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24">
+    <path d="M9 4H4v5M15 4h5v5M15 20h5v-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+
+<!-- ============ HEADER ============ -->
+<header class="site-header is-solid" id="header">
+  <div class="container site-header__inner">
+
+    <a class="logo" href="../index.html" aria-label="L'Antro — home">
+      <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+      <span class="logo__text"><strong>L'</strong>Antro</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigazione principale">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="../index.html#home">Home</a></li>
+        <li><a class="nav__link is-active" href="../recensioni.html" aria-current="page">Recensioni</a></li>
+        <li><a class="nav__link" href="../archivio.html">Archivio</a></li>
+        <li><a class="nav__link" href="../registi.html">Registi</a></li>
+        <li><a class="nav__link" href="../gallery.html">Gallery</a></li>
+        <li><a class="nav__link" href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <button class="icon-btn" id="searchToggle" type="button"
+              aria-label="Apri la ricerca" aria-expanded="false" aria-controls="searchPanel">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"></use></svg>
+      </button>
+      <button class="burger" id="burger" type="button"
+              aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Pannello di ricerca -->
+  <div class="search-panel" id="searchPanel" hidden>
+    <div class="container search-panel__inner">
+      <form class="search-form" role="search" id="searchForm" method="get" action="../recensioni.html">
+        <svg class="search-form__icon" width="20" height="20" aria-hidden="true"><use href="#i-search"></use></svg>
+        <label class="visually-hidden" for="searchInput">Cerca una recensione</label>
+        <input class="search-form__input" id="searchInput" name="q" type="search"
+               placeholder="Cerca un film, un regista, un genere…" autocomplete="off">
+        <button class="icon-btn search-form__close" id="searchClose" type="button" aria-label="Chiudi la ricerca">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </form>
+      <p class="search-panel__hint" id="searchStatus" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</header>
+<div class="read-progress" id="readProgress" aria-hidden="true"><span></span></div>
+
+<main id="main">
+<article class="article">
+
+  <!-- ---------- Testata ---------- -->
+  <header class="article__head">
+    <div class="container article__head-inner">
+      <nav class="crumbs" aria-label="Percorso">
+        <a href="../index.html">Home</a> <span aria-hidden="true">/</span>
+        <a href="../recensioni.html">Recensioni</a> <span aria-hidden="true">/</span>
+        <span aria-current="page">Suspiria</span>
+      </nav>
+      <p class="badge badge--static">Possessione e occulto</p>
+      <h1 class="article__title">Suspiria</h1>
+      <p class="article__standfirst">
+        Berlino, autunno 1977: una giovane americana entra in un&#39;accademia di danza dove le insegnanti nascondono qualcosa. Luca Guadagnino carica di Storia e di colpa il classico di Argento: ambizioso e a tratti ingombrante, ma coerente fino in fondo.
+      </p>
+      <p class="article__meta">
+        <span class="meta-item">
+          <svg class="ico-red" width="18" height="18" aria-hidden="true"><use href="#i-pen"></use></svg>
+          di <strong>Paolo M.</strong>
+        </span>
+        <span class="dot" aria-hidden="true"></span>
+        <time datetime="2022-03-31">31 marzo 2022</time>
+        <span class="dot" aria-hidden="true"></span>
+        <span class="meta-item">6 min di lettura</span>
+      </p>
+      <div class="share" role="group" aria-label="Condividi la recensione">
+        <span class="share__label">Condividi</span>
+        <a class="share__btn" data-share="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="share__btn" data-share="x" href="#" target="_blank" rel="noopener">X</a>
+        <a class="share__btn" data-share="facebook" href="#" target="_blank" rel="noopener">Facebook</a>
+        <button class="share__btn" data-share="copy" type="button">Copia link</button>
+      </div>
+    </div>
+  </header>
+  <figure class="article__hero" style="background-image:url('../img/suspiria_sfondo.webp')">
+    <img src="../img/suspiria_sfondo.webp"
+         alt="Suspiria (Luca Guadagnino, 2018)" width="1000" height="563" fetchpriority="high" decoding="async">
+  </figure>
+
+  <!-- ---------- Corpo ---------- -->
+  <div class="container article__layout">
+
+    <div class="article__body">
+<p>Una ragazza dai capelli rossi raccolti in una lunga treccia, la felpa grigia, lo sguardo dritto verso chi la sta giudicando. Alle sue spalle, riflesse negli specchi di una sala prove, altre ragazze sedute sul pavimento la osservano con una curiosità che sembra già qualcosa di più. È il provino di Susie Bannion all'accademia di danza Markos, a Berlino, nell'autunno del 1977, ed è uno dei primi momenti in cui il Suspiria di Luca Guadagnino (2018) mostra le sue carte. Quarant'anni dopo il film di Dario Argento, del quale riprende il titolo, l'ambientazione in una scuola di danza e i nomi di alcuni personaggi, il regista di Io sono l'amore e di Chiamami col tuo nome, su sceneggiatura di David Kajganich, presenta in concorso a Venezia un'opera che di remake ha ben poco. Al posto della Friburgo da fiaba nera di Argento, una Berlino grigia e divisa dal Muro; al posto del Technicolor squillante, una fotografia (di Sayombhu Mukdeeprom) dai toni spenti e invernali; al posto dei Goblin, la musica di Thom Yorke. Il racconto è diviso in sei atti e un epilogo.</p>
+<figure class="article__figure">
+<img src="../img/suspiria_01.webp" alt="Susie al provino, la treccia rossa e lo sguardo fermo" width="1000" height="563" loading="lazy" decoding="async">
+<figcaption>Susie Bannion (Dakota Johnson) al provino all&#x27;accademia Markos, mentre negli specchi alle sue spalle le compagne la osservano.</figcaption>
+</figure>
+<p>Susie (Dakota Johnson) arriva dall'Ohio, da una famiglia mennonita che si è lasciata alle spalle, mentre la madre sta morendo in un letto lontano. È una ballerina senza formazione accademica ma con un talento quasi selvaggio, e l'audizione conquista immediatamente Madame Blanc (Tilda Swinton), coreografa e anima della compagnia, che la accoglie nonostante sia arrivata a stagione già iniziata. Il posto, del resto, c'è: lo ha lasciato libero Patricia Hingle (Chloë Grace Moretz), una studentessa scomparsa da poco. Il film si era aperto proprio con lei, in visita allo studio dello psicoterapeuta Josef Klemperer (interpretato, sotto trucco pesante, ancora da Tilda Swinton, accreditata con lo pseudonimo di Lutz Ebersdorf): agitata, delirante, Patricia sosteneva che l'accademia fosse governata da una congrega di streghe, e che le insegnanti volessero qualcosa da lei. Il vecchio dottore aveva archiviato le sue parole come sintomi. Fuori, intanto, la radio e i giornali parlano dei sequestri della RAF e del dirottamento di un aereo della Lufthansa: è l'autunno tedesco, e Berlino vive in una tensione permanente.</p>
+<figure class="article__figure article__figure--wide">
+<img src="../img/suspiria_02.webp" alt="Patricia Hingle in una stanza dell&#x27;accademia" width="1000" height="563" loading="lazy" decoding="async">
+<figcaption>Toni spenti, una stanza spoglia, la luce bianca della finestra: la Berlino 1977 di Guadagnino rinuncia al Technicolor di Argento.</figcaption>
+</figure>
+<p>Nell'accademia Susie stringe amicizia con Sara (Mia Goth), una compagna più riservata che di Patricia era stata vicina e che comincia a coltivare dubbi sulla sua sparizione. Le insegnanti, un gruppo di donne di età e aspetto diversissimi, si riuniscono a cena e parlano tra loro con un'intimità che ha qualcosa di cospiratorio; in privato discutono di chi debba guidare la congrega, se Madame Blanc oppure l'invisibile Helena Markos, fondatrice della scuola, che nessuna delle allieve ha mai visto. Intanto si prepara lo spettacolo della stagione, &quot;Volk&quot;, una coreografia collettiva e terrigna creata da Blanc, e Susie si ritrova a prendere il ruolo da protagonista. È in questo passaggio che si colloca la sequenza più celebre e disturbante del film: mentre Susie prova da sola nella grande sala, in un'altra stanza, una sala degli specchi, la ballerina Olga (Elena Fokina), che ha appena accusato le insegnanti di nascondere qualcosa, viene contorta, spezzata, piegata a ogni passo che Susie compie. La danza è diventata un rito, e il rito colpisce un corpo a distanza.</p>
+<figure class="article__figure">
+<img src="../img/suspiria_03.webp" alt="Il giorno di &quot;Volk&quot;" width="1000" height="563" loading="lazy" decoding="async">
+<figcaption>Avvolta in corde rosse, Susie guida Volk mentre le braccia delle compagne si moltiplicano alle sue spalle.</figcaption>
+</figure>
+<p>Klemperer, nel frattempo, comincia a prendere sul serio i diari di Patricia. Vive da solo, attraversa ogni settimana il confine verso l'Est per raggiungere la casa di campagna in cui viveva con la moglie Anke, scomparsa durante la guerra, della quale non ha mai saputo nulla (a interpretarla, in un piccolo ruolo, c'è Jessica Harper, la Suzy del Suspiria di Argento). Il dottore contatta Sara, e la ragazza accetta di aiutarlo: esplorando l'edificio scopre passaggi nascosti, stanze segrete, e qualcosa che la convince che Patricia non se n'è andata affatto. Ma la scuola si accorge della sua curiosità. Il giorno dello spettacolo Sara cade in una trappola e si spezza la gamba, per poi ricomparire tra le ballerine come se nulla fosse accaduto, in un'esibizione che si fa via via più inquietante.</p>
+<figure class="article__figure">
+<img src="../img/suspiria_04.webp" alt="Le ballerine di &quot;Volk&quot;, strette in un unico grumo di braccia e di corde rosse" width="1000" height="563" loading="lazy" decoding="async">
+<figcaption>Le corde rosse legano le ballerine in un unico corpo collettivo: la coreografia di Madame Blanc è già un rito.</figcaption>
+</figure>
+<p>Dopo lo spettacolo, Klemperer viene attirato all'accademia da una figura che sembra la moglie Anke, ritornata dopo tanti anni: è un inganno, ordito dalle streghe per avere un testimone alla cerimonia che si prepara. Nelle profondità dell'edificio si celebra infatti il sabba: Markos (ancora Swinton, irriconoscibile sotto un trucco che ne fa un corpo malato e deforme) intende trasferirsi nel corpo giovane di Susie, e sopravvivere così alla propria decadenza.</p>
+<figure class="article__figure article__figure--wide">
+<img src="../img/suspiria_05.webp" alt="Il sabba nei sotterranei, tutto immerso nel rosso" width="1000" height="563" loading="lazy" decoding="async">
+<figcaption>La luce rossa satura i sotterranei dell&#x27;accademia, dove corpi nudi danzano in cerchio come in un girone infernale.</figcaption>
+</figure>
+<details class="spoiler">
+<summary class="spoiler__summary">
+<span class="spoiler__icon" aria-hidden="true">!</span>
+<span class="spoiler__text">
+<strong>La seconda parte contiene spoiler</strong>
+<small>Da qui in avanti si rivela il finale. Tocca per continuare a leggere.</small>
+</span>
+</summary>
+<div class="spoiler__body">
+<p>Ma il rito non va come Markos aveva previsto. Susie si rivela essere lei stessa una delle tre Madri, Mater Suspiriorum, quella dei sospiri, e la vera erede che la congrega aspettava. Evoca la Morte e, in un tripudio di sangue, punisce Markos e le streghe che l'avevano sostenuta, risparmiando Madame Blanc. Poi concede a Sara, Patricia e Olga, devastate e ormai prive di speranza, la morte che le tre chiedono. Nell'epilogo Susie raggiunge Klemperer, gli rivela che Anke è morta in un campo di concentramento, a Theresienstadt, e poi gli cancella la memoria, come per liberarlo da un peso che nessun essere umano dovrebbe sopportare.</p>
+<p>Suspiria non è un remake, e chi lo giudica come tale, secondo chi scrive, sbaglia bersaglio. Guadagnino non prova a imitare Argento (impresa del resto impossibile: quel film era pura forma, un'esplosione di colore e di suono a cui la trama faceva quasi da pretesto), ma prende la stessa premessa e ne rovescia il partito preso. Dove Argento puntava tutto sulla superficie, Guadagnino carica il racconto di Storia, di colpa e di memoria: la Germania del 1977, che fa i conti con il terrorismo della RAF, è la stessa che ancora non ha fatto i conti con il nazismo, e la congrega di streghe diventa lo specchio di un potere matriarcale che non vuole cedere il passo a una generazione nuova. L'intuizione più forte del film è quella di fare della danza la vera stregoneria: il corpo che si muove è un corpo che agisce, e la sequenza della sala degli specchi, con il suo montaggio alternato tra la grazia di Susie e lo strazio di Olga, resta un pezzo di cinema-cinema tra i più forti dell'horror recente. Notevole anche la scelta di affidare a Tilda Swinton tre ruoli, quasi a dire che dietro il potere, la memoria e la decadenza c'è sempre la stessa figura. Tutto bene, quindi? Fino a un certo punto. Il film dura più di due ore e mezza, e il peso della Storia, più dichiarato che davvero incarnato, tende a restare in sottofondo, come un rumore di radio che non si accorda mai del tutto con il resto. La parentesi di Klemperer, emotivamente forte nell'epilogo, rallenta il passo del racconto, e il sabba finale, nel suo eccesso di sangue e di effetti, rischia di sconfinare in un grand guignol che fa a pugni con l'eleganza rarefatta delle due ore precedenti. È un film ambizioso, a tratti ingombrante, che però ha il merito di avere un'idea forte e di seguirla fino in fondo. Torniamo a quella ragazza dalla treccia rossa che si presenta al provino, timida e insieme sicura di sé: Guadagnino ci aveva già detto tutto in quello sguardo, che non era di chi chiede di essere ammessa ma di chi, in fondo, sta tornando a casa. Avercene.</p>
+</div>
+</details>
+
+      <p class="article__signature">— P. M.</p>
+    </div>
+
+    <!-- ---------- Colonna laterale ---------- -->
+    <aside class="article__aside">
+      <figure class="aside-poster">
+        <img src="../img/suspiria_poster.webp" alt="Locandina di Suspiria" width="440" height="660" decoding="async">
+        <figcaption>Locandina ufficiale</figcaption>
+      </figure>
+      <div class="article__aside-sticky">
+      <div class="filmcard">
+        <h2 class="filmcard__title">La scheda</h2>
+        <dl class="filmcard__list">
+          <dt>Titolo</dt><dd>Suspiria</dd>
+          <dt>Regia</dt><dd>Luca Guadagnino</dd>
+          <dt>Sceneggiatura</dt><dd>David Kajganich</dd>
+          <dt>Anno</dt><dd>2018</dd>
+          <dt>Durata</dt><dd><time datetime="PT152M">152 min</time></dd>
+          <dt>Genere</dt><dd>Horror</dd>
+          <dt>Paese</dt><dd>Italia, Stati Uniti</dd>
+          <dt>Cast</dt><dd>Dakota Johnson, Tilda Swinton, Mia Goth, Chloë Grace Moretz, Angela Winkler, Ingrid Caven, Elena Fokina, Sylvie Testud</dd>
+          <dt>Musiche</dt><dd>Thom Yorke</dd>
+          <dt>Fotografia</dt><dd>Sayombhu Mukdeeprom</dd>
+          <dt>Uscita</dt><dd><time datetime="2019-01-01">1 gennaio 2019</time> (Italia)</dd>
+        </dl>
+      </div>
+
+      <div class="authorcard">
+        <img class="authorcard__avatar" src="../img/autori/paolo-m.webp" alt="" width="58" height="58" loading="lazy" decoding="async">
+        <div>
+          <p class="authorcard__name">Paolo M.</p>
+          <p class="authorcard__bio">
+            Fondatore e unico autore de L'Antro. Appassionato di cinema horror, scrive per capire come funziona la paura e cosa racconta di noi.
+            <a href="../autori.html">Chi siamo</a>
+          </p>
+        </div>
+      </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ---------- Precedente / successiva ---------- -->
+  <nav class="container postnav" aria-label="Recensioni vicine">
+    <a class="postnav__link postnav__link--prev" href="climax.html">
+      <img src="../img/climax_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>← Recensione precedente</small><strong>Climax</strong></span>
+    </a>
+    <a class="postnav__link postnav__link--next" href="us.html">
+      <img src="../img/us_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>Recensione successiva →</small><strong>Us</strong></span>
+    </a>
+  </nav>
+
+  <!-- ---------- Correlate ---------- -->
+  <section class="section" aria-labelledby="related-title">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="related-title">Continua a leggere</h2>
+          <p class="section__sub">Tre recensioni dall'archivio, a partire da quelle dello stesso regista.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="../recensioni.html">
+          Tutte le recensioni
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <div class="grid" id="relatedGrid">
+<article class="card">
+          <a class="card__media" href="bones-and-all.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Cannibali</span>
+            <img src="../img/bones_and_all_sfondo.webp" alt="Bones and All" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2024-03-31">31 marzo 2024</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="bones-and-all.html">Bones and All</a></h3>
+          <p class="card__meta"><span>regia di Luca Guadagnino</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+<article class="card">
+          <a class="card__media" href="hereditary.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Possessione e occulto</span>
+            <img src="../img/hereditary_sfondo.webp" alt="Hereditary" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2021-11-29">29 novembre 2021</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="hereditary.html">Hereditary</a></h3>
+          <p class="card__meta"><span>regia di Ari Aster</span><span class="dot" aria-hidden="true"></span><span>2018</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card">
+          <a class="card__media" href="talk-to-me.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Possessione e occulto</span>
+            <img src="../img/talk_to_me_sfondo.webp" alt="Talk to Me" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2024-07-30">30 luglio 2024</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="talk-to-me.html">Talk to Me</a></h3>
+          <p class="card__meta"><span>regia di Danny e Michael Philippou</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</article>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+
+    <div class="site-footer__brand">
+      <a class="logo" href="../index.html" aria-label="L'Antro — home">
+        <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+        <span class="logo__text"><strong>L'</strong>Antro</span>
+      </a>
+      <p class="site-footer__about">
+        Recensioni di cinema scritte, senza fretta.
+        Un posto buio dove si parla di film per esteso.
+      </p>
+    </div>
+
+    <nav aria-labelledby="f-nav-1">
+      <h2 class="site-footer__title" id="f-nav-1">Esplora</h2>
+      <ul class="site-footer__list">
+        <li><a href="../index.html#home">Home</a></li>
+        <li><a href="../recensioni.html">Recensioni</a></li>
+        <li><a href="../archivio.html">Archivio</a></li>
+        <li><a href="../registi.html">Registi</a></li>
+        <li><a href="../gallery.html">Gallery</a></li>
+        <li><a href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <nav aria-labelledby="f-nav-2">
+      <h2 class="site-footer__title" id="f-nav-2">Ultime recensioni</h2>
+      <ul class="site-footer__list site-footer__list--latest" id="footerLatest">
+        <li><a href="../movies/resident-evil.html">Resident Evil <span>2026</span></a></li>
+        <li><a href="../movies/backrooms.html">Backrooms <span>2026</span></a></li>
+        <li><a href="../movies/hokum.html">Hokum <span>2026</span></a></li>
+        <li><a href="../movies/send-help.html">Send Help <span>2026</span></a></li>
+      </ul>
+    </nav>
+
+    <div>
+      <h2 class="site-footer__title">Resta aggiornato</h2>
+      <p class="site-footer__about">Una nuova recensione al mese, nell'ultima settimana del mese.</p>
+      <a class="btn btn--ghost btn--sm" href="../feed.xml">
+        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="2.2" fill="currentColor"/><path d="M3 10.5a10.5 10.5 0 0 1 10.5 10.5M3 3.5A17.5 17.5 0 0 1 20.5 21" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        Feed RSS
+      </a>
+    </div>
+
+  </div>
+  <div class="container site-footer__bottom">
+    <p>© <span id="year">2026</span> L'Antro. Testi di Paolo M., tutti i diritti riservati.</p>
+    <p class="site-footer__legal">Locandine e fotogrammi appartengono ai rispettivi aventi diritto e sono riprodotti a scopo di critica e discussione.</p>
+  </div>
+</footer>
+
+
+<button class="to-top" id="toTop" type="button" aria-label="Torna in cima" hidden>
+  <svg width="20" height="20" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Suspiria",
+  "description": "Recensione di Suspiria (2018) di Luca Guadagnino: Berlino, autunno 1977: una giovane americana entra in un'accademia di danza dove le insegnanti nascondono qualcosa. Luca Guadagnino carica di Storia e di colpa…",
+  "inLanguage": "it-IT",
+  "datePublished": "2022-03-31",
+  "dateModified": "2022-03-31",
+  "image": "https://www.lantro.example/img/suspiria_sfondo.webp",
+  "author": {
+    "@type": "Person",
+    "name": "Paolo M."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "L'Antro"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.lantro.example/movies/suspiria.html"
+  },
+  "isPartOf": {
+    "@type": "Blog",
+    "@id": "https://www.lantro.example/#blog"
+  },
+  "about": {
+    "@type": "Movie",
+    "name": "Suspiria",
+    "dateCreated": "2018",
+    "duration": "PT152M",
+    "genre": [
+      "Horror"
+    ],
+    "director": {
+      "@type": "Person",
+      "name": "Luca Guadagnino"
+    },
+    "actor": [
+      {
+        "@type": "Person",
+        "name": "Dakota Johnson"
+      },
+      {
+        "@type": "Person",
+        "name": "Tilda Swinton"
+      },
+      {
+        "@type": "Person",
+        "name": "Mia Goth"
+      },
+      {
+        "@type": "Person",
+        "name": "Chloë Grace Moretz"
+      }
+    ]
+  }
+}
+</script>
+
+
+<script src="../assets/js/catalog.js" defer></script>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

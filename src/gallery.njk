@@ -1,0 +1,70 @@
+---
+permalink: gallery.html
+titolo: "Gallery — L'Antro"
+descrizionePagina: "I fotogrammi dei film recensiti su L'Antro."
+canonico: gallery.html
+nav: gallery
+solid: true
+lightbox: true
+---
+{% extends "base.njk" %}
+
+{% block main %}
+{%- set tutte = collections.recensioni %}
+{%- set foto = collections.fotogrammi %}
+
+  <section class="section" id="gallery" aria-labelledby="gallery-title">
+    <div class="container">
+
+      <div class="section__head">
+        <div>
+          <nav class="crumbs" aria-label="Percorso">
+            <a href="index.html">Home</a> <span aria-hidden="true">/</span>
+            <span aria-current="page">Gallery</span>
+          </nav>
+          <h1 class="section__title" id="gallery-title">Gallery</h1>
+          <p class="section__sub">Tutti i {{ foto.length }} fotogrammi dei film recensiti, dalla più recente alla più vecchia: da {{ tutte[0].data.title }} a {{ (tutte | last).data.title }}.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="recensioni.html">
+          Vai alle recensioni
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <div class="filters filters--gallery">
+        <div class="filters__row">
+          <label class="field field--wide"><span class="field__label">Film</span>
+            <select class="field__select" id="gFilm">
+            <option value="">Tutti i film</option>
+            {%- for r in tutte %}
+            <option value="{{ r.fileSlug }}">{{ r.data.title | esc }} ({{ r.data.anno }})</option>
+            {%- endfor %}
+            </select>
+          </label>
+        </div>
+        <p class="filters__count" id="galleryCount" role="status" aria-live="polite"></p>
+      </div>
+
+      {#- Mosaico senza buchi: lo schema si ripete ogni 5 celle (largo, normale, alto, largo, normale) #}
+      <ul class="gallery" id="galleryGrid">
+        {%- set schema = [" shot--wide", "", " shot--tall", " shot--wide", ""] %}
+        {%- for f in foto %}
+        {%- if loop.first or foto[loop.index0 - 1].slug != f.slug %}
+
+        <!-- ==================== {{ f.recensione.data.title }} ({{ f.recensione.data.anno }}) ==================== -->
+        {%- endif %}
+{% set classeShot = schema[loop.index0 % 5] %}{% set conFilm = true %}{% include "partials/fotogramma-gallery.njk" %}
+        {%- endfor %}
+      </ul>
+      <p class="gallery-more"><button class="btn btn--ghost" id="galleryMore" type="button" hidden>Mostra altri fotogrammi</button></p>
+
+      <p class="no-results" id="noShots" hidden>Nessuna immagine corrisponde alla tua ricerca.</p>
+    </div>
+  </section>
+{% endblock %}
+
+{% block jsonld %}
+<script type="application/ld+json">
+{{ { "@context": "https://schema.org", "@type": "ImageGallery", "name": "Gallery — L'Antro", "url": site.url + "gallery.html", "inLanguage": "it-IT" } | json | safe }}
+</script>
+{% endblock %}

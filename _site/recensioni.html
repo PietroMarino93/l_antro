@@ -1,0 +1,1662 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+
+<title>Recensioni — L&#39;Antro</title>
+<meta name="description" content="Tutte le recensioni de L&#39;Antro, in ordine di caricamento: dall&#39;ultima pubblicata alla prima.">
+<link rel="canonical" href="https://www.lantro.example/recensioni.html">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="L'Antro">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Recensioni — L&#39;Antro">
+<meta property="og:description" content="Tutte le recensioni de L&#39;Antro, in ordine di caricamento: dall&#39;ultima pubblicata alla prima.">
+<meta property="og:image" content="https://www.lantro.example/img/presence_sfondo.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="32x32" href="img/logo/logo-32.png">
+<link rel="apple-touch-icon" href="img/logo/logo-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="L&#x27;Antro — Recensioni" href="feed.xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap">
+
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Salta al contenuto</a>
+
+<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-camera" viewBox="0 0 32 24">
+    <rect x="0" y="2" width="21" height="20" rx="3" fill="currentColor"/>
+    <path d="M23 10l9-6v16l-9-6z" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-close" viewBox="0 0 24 24">
+    <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24">
+    <path d="M4 20l1-4.5L15.5 5A2.1 2.1 0 0 1 18.5 8L8 18.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24">
+    <path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24">
+    <path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24">
+    <path d="M9 4H4v5M15 4h5v5M15 20h5v-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+
+<!-- ============ HEADER ============ -->
+<header class="site-header is-solid" id="header">
+  <div class="container site-header__inner">
+
+    <a class="logo" href="index.html" aria-label="L'Antro — home">
+      <img class="logo__icon" src="img/logo/logo-64.png" width="32" height="32" alt="">
+      <span class="logo__text"><strong>L'</strong>Antro</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigazione principale">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="index.html#home">Home</a></li>
+        <li><a class="nav__link is-active" href="recensioni.html" aria-current="page">Recensioni</a></li>
+        <li><a class="nav__link" href="archivio.html">Archivio</a></li>
+        <li><a class="nav__link" href="registi.html">Registi</a></li>
+        <li><a class="nav__link" href="gallery.html">Gallery</a></li>
+        <li><a class="nav__link" href="autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <button class="icon-btn" id="searchToggle" type="button"
+              aria-label="Apri la ricerca" aria-expanded="false" aria-controls="searchPanel">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"></use></svg>
+      </button>
+      <button class="burger" id="burger" type="button"
+              aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Pannello di ricerca -->
+  <div class="search-panel" id="searchPanel" hidden>
+    <div class="container search-panel__inner">
+      <form class="search-form" role="search" id="searchForm" method="get" action="recensioni.html">
+        <svg class="search-form__icon" width="20" height="20" aria-hidden="true"><use href="#i-search"></use></svg>
+        <label class="visually-hidden" for="searchInput">Cerca una recensione</label>
+        <input class="search-form__input" id="searchInput" name="q" type="search"
+               placeholder="Cerca un film, un regista, un genere…" autocomplete="off">
+        <button class="icon-btn search-form__close" id="searchClose" type="button" aria-label="Chiudi la ricerca">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </form>
+      <p class="search-panel__hint" id="searchStatus" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</header>
+
+
+<main id="main">
+
+
+  <section class="section" id="recensioni" aria-labelledby="recensioni-title">
+    <div class="container">
+
+      <div class="section__head">
+        <div>
+          <nav class="crumbs" aria-label="Percorso">
+            <a href="index.html">Home</a> <span aria-hidden="true">/</span>
+            <span aria-current="page">Recensioni</span>
+          </nav>
+          <h1 class="section__title" id="recensioni-title">Recensioni</h1>
+          <p class="section__sub">Tutte e 78, in ordine di caricamento: dall'ultima pubblicata alla prima.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="archivio.html">
+          Vai all'archivio
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <div class="filters" id="filters">
+        <div class="filters__row">
+          <label class="field"><span class="field__label">Anno</span>
+            <select class="field__select" id="fYear">
+            <option value="">Tutti</option>
+            <option value="2026">2026 (5)</option>
+            <option value="2025">2025 (11)</option>
+            <option value="2024">2024 (7)</option>
+            <option value="2023">2023 (5)</option>
+            <option value="2022">2022 (14)</option>
+            <option value="2021">2021 (5)</option>
+            <option value="2020">2020 (3)</option>
+            <option value="2019">2019 (6)</option>
+            <option value="2018">2018 (5)</option>
+            <option value="2017">2017 (6)</option>
+            <option value="2016">2016 (5)</option>
+            <option value="2015">2015 (4)</option>
+            <option value="2014">2014 (2)</option>
+            </select>
+          </label>
+          <label class="field"><span class="field__label">Paese</span>
+            <select class="field__select" id="fCountry">
+            <option value="">Tutti</option>
+            <option value="Stati Uniti">Stati Uniti (50)</option>
+            <option value="Australia">Australia (6)</option>
+            <option value="Regno Unito">Regno Unito (5)</option>
+            <option value="Francia">Francia (5)</option>
+            <option value="Irlanda">Irlanda (2)</option>
+            <option value="Canada">Canada (2)</option>
+            <option value="Italia">Italia (2)</option>
+            <option value="Norvegia">Norvegia (1)</option>
+            <option value="Argentina">Argentina (1)</option>
+            <option value="Danimarca">Danimarca (1)</option>
+            <option value="Taiwan">Taiwan (1)</option>
+            <option value="Giappone">Giappone (1)</option>
+            <option value="Corea del Sud">Corea del Sud (1)</option>
+            </select>
+          </label>
+          <label class="field"><span class="field__label">Regista</span>
+            <select class="field__select" id="fDirector">
+            <option value="">Tutti</option>
+            <option value="Ari Aster">Ari Aster (2)</option>
+            <option value="Emma de Swaef, Marc James Roels, Niki Lindroth von Bahr, Paloma Baeza">Emma de Swaef, Marc James Roels, Niki Lindroth von Bahr, Paloma Baeza</option>
+            <option value="Curry Barker">Curry Barker</option>
+            <option value="Joe Begos">Joe Begos</option>
+            <option value="Emilie Blichfeldt">Emilie Blichfeldt</option>
+            <option value="Danny Boyle">Danny Boyle</option>
+            <option value="Sean Byrne">Sean Byrne</option>
+            <option value="Cameron e Colin Cairnes">Cameron e Colin Cairnes</option>
+            <option value="Mimi Cave">Mimi Cave</option>
+            <option value="Aneesh Chaganty">Aneesh Chaganty</option>
+            <option value="Ryan Coogler">Ryan Coogler</option>
+            <option value="Zach Cregger">Zach Cregger (3)</option>
+            <option value="Brandon Cronenberg">Brandon Cronenberg</option>
+            <option value="David Cronenberg">David Cronenberg</option>
+            <option value="Nia DaCosta">Nia DaCosta (2)</option>
+            <option value="Julia Ducournau">Julia Ducournau (2)</option>
+            <option value="Robert Eggers">Robert Eggers (3)</option>
+            <option value="Coralie Fargeat">Coralie Fargeat (2)</option>
+            <option value="Parker Finn">Parker Finn</option>
+            <option value="Alex Garland">Alex Garland (2)</option>
+            <option value="Matt Bettinelli-Olpin, Tyler Gillett">Matt Bettinelli-Olpin, Tyler Gillett</option>
+            <option value="Luca Guadagnino">Luca Guadagnino (2)</option>
+            <option value="Rob Jabbaz">Rob Jabbaz</option>
+            <option value="Jennifer Kent">Jennifer Kent</option>
+            <option value="John Krasinski">John Krasinski</option>
+            <option value="Damian McCarthy">Damian McCarthy (2)</option>
+            <option value="David Robert Mitchell">David Robert Mitchell</option>
+            <option value="JT Mollner">JT Mollner</option>
+            <option value="Andy Muschietti">Andy Muschietti</option>
+            <option value="Mark Mylod">Mark Mylod</option>
+            <option value="Gaspar Noé">Gaspar Noé</option>
+            <option value="Chloe Okuno">Chloe Okuno</option>
+            <option value="Kane Parsons">Kane Parsons</option>
+            <option value="Jordan Peele">Jordan Peele (2)</option>
+            <option value="Oz Perkins">Oz Perkins (3)</option>
+            <option value="Danny e Michael Philippou">Danny e Michael Philippou (2)</option>
+            <option value="Sam Raimi">Sam Raimi</option>
+            <option value="Nicolas Winding Refn">Nicolas Winding Refn</option>
+            <option value="Demián Rugna">Demián Rugna</option>
+            <option value="Yeon Sang-ho">Yeon Sang-ho</option>
+            <option value="Jeremy Saulnier">Jeremy Saulnier</option>
+            <option value="Rob Savage">Rob Savage</option>
+            <option value="Ridley Scott">Ridley Scott</option>
+            <option value="Michael Shanks">Michael Shanks</option>
+            <option value="Trey Edward Shults">Trey Edward Shults</option>
+            <option value="M. Night Shyamalan">M. Night Shyamalan</option>
+            <option value="Steven Soderbergh">Steven Soderbergh</option>
+            <option value="Richard Stanley">Richard Stanley</option>
+            <option value="Christian Tafdrup">Christian Tafdrup</option>
+            <option value="Phil Tippett">Phil Tippett</option>
+            <option value="Guillermo del Toro">Guillermo del Toro</option>
+            <option value="Dan Trachtenberg">Dan Trachtenberg</option>
+            <option value="Shin&#39;ichirō Ueda">Shin&#39;ichirō Ueda</option>
+            <option value="Gore Verbinski">Gore Verbinski</option>
+            <option value="Ti West">Ti West (3)</option>
+            <option value="Leigh Whannell">Leigh Whannell (2)</option>
+            <option value="Edgar Wright">Edgar Wright</option>
+            <option value="S. Craig Zahler">S. Craig Zahler</option>
+            <option value="Fede Álvarez">Fede Álvarez</option>
+            <option value="André Øvredal">André Øvredal</option>
+            </select>
+          </label>
+          <label class="field"><span class="field__label">Ordina per</span>
+            <select class="field__select" id="fSort">
+            <option value="new">Pubblicazione, dalla più recente</option>
+            <option value="old">Pubblicazione, dalla prima</option>
+            <option value="year">Anno del film, dal più recente</option>
+            <option value="az">Titolo, A–Z</option>
+            </select>
+          </label>
+          <button class="filters__reset" id="fReset" type="button" hidden>Azzera i filtri</button>
+        </div>
+        <p class="filters__count" id="filtersCount" role="status" aria-live="polite"></p>
+      </div>
+
+      <div class="grid" id="reviewGrid">
+<article class="card" data-tags="resident evil zach cregger horror azione 2026 videogioco capcom raccoon city umbrella zombie mutanti reboot austin abrams paul walter hauser paolo m" data-slug="resident-evil" data-sub="Infetti" data-year="2026" data-country="Stati Uniti" data-director="Zach Cregger" data-date="2026-11-24" data-title="Resident Evil">
+          <a class="card__media" href="movies/resident-evil.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Infetti</span>
+            <img src="img/resident_evil_sfondo.webp" alt="Resident Evil" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2026-11-24">24 novembre 2026</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/resident-evil.html">Resident Evil</a></h3>
+          <p class="card__excerpt">Un corriere deve consegnare un pacco all&#39;ospedale di Raccoon City nella notte del contagio. Zach Cregger trasforma i giochi Capcom in un horror d&#39;azione fedelissimo…</p>
+          <p class="card__meta"><span>regia di Zach Cregger</span><span class="dot" aria-hidden="true"></span><span>2026</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="backrooms kane parsons horror fantascienza 2026 spazi liminali creepypasta youtube a24 labirinto trauma chiwetel ejiofor renate reinsve paolo m" data-slug="backrooms" data-sub="Fantascienza horror" data-year="2026" data-country="Stati Uniti" data-director="Kane Parsons" data-date="2026-10-28" data-title="Backrooms">
+          <a class="card__media" href="movies/backrooms.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Fantascienza horror</span>
+            <img src="img/backrooms_sfondo.webp" alt="Backrooms" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2026-10-28">28 ottobre 2026</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/backrooms.html">Backrooms</a></h3>
+          <p class="card__excerpt">Un venditore di mobili in crisi nota una fessura nel muro del negozio e cade in un labirinto infinito di corridoi gialli. Kane Parsons porta al cinema la leggenda del web…</p>
+          <p class="card__meta"><span>regia di Kane Parsons</span><span class="dot" aria-hidden="true"></span><span>2026</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="hokum damian mccarthy horror thriller 2026 irlanda albergo strega cailleach fantasmi lutto scrittore halloween adam scott david wilmot paolo m" data-slug="hokum" data-sub="Soprannaturale" data-year="2026" data-country="Irlanda" data-director="Damian McCarthy" data-date="2026-09-28" data-title="Hokum">
+          <a class="card__media" href="movies/hokum.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Soprannaturale</span>
+            <img src="img/hokum_sfondo.webp" alt="Hokum" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2026-09-28">28 settembre 2026</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/hokum.html">Hokum</a></h3>
+          <p class="card__excerpt">Uno scrittore scettico porta le ceneri dei genitori in un vecchio albergo irlandese, dove la suite nuziale è chiusa da anni: ci abiterebbe una strega. Damian McCarthy firma…</p>
+          <p class="card__meta"><span>regia di Damian McCarthy</span><span class="dot" aria-hidden="true"></span><span>2026</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="send help sam raimi damian shannon mark swift horror commedia 2026 isola deserta naufragio sopravvivenza survivor ufficio capo dipendente potere rachel mcadams dylan o&#39;brien paolo m" data-slug="send-help" data-sub="Sopravvivenza" data-year="2026" data-country="Stati Uniti" data-director="Sam Raimi" data-date="2026-08-29" data-title="Send Help">
+          <a class="card__media" href="movies/send-help.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Sopravvivenza</span>
+            <img src="img/send_help_sfondo.webp" alt="Send Help" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2026-08-29">29 agosto 2026</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/send-help.html">Send Help</a></h3>
+          <p class="card__excerpt">Un&#39;impiegata umiliata e il capo che l&#39;ha umiliata naufragano su un&#39;isola deserta, e sulla sabbia i ruoli si rovesciano. Sam Raimi torna all&#39;horror con una commedia nera…</p>
+          <p class="card__meta"><span>regia di Sam Raimi</span><span class="dot" aria-hidden="true"></span><span>2026</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="28 years later the bone temple 28 anni dopo il tempio delle ossa nia dacosta alex garland horror drammatico 2026 infetti zombie male satanismo jimmy savile sequel ralph fiennes jack o&#39;connell paolo m" data-slug="28-years-later-the-bone-temple" data-sub="Infetti" data-year="2026" data-country="Regno Unito" data-director="Nia DaCosta" data-date="2026-07-28" data-title="28 Years Later: The Bone Temple">
+          <a class="card__media" href="movies/28-years-later-the-bone-temple.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Infetti</span>
+            <img src="img/28_years_later_the_bone_temple_sfondo.webp" alt="28 Years Later: The Bone Temple" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2026-07-28">28 luglio 2026</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/28-years-later-the-bone-temple.html">28 Years Later: The Bone Temple</a></h3>
+          <p class="card__excerpt">Spike entra nella banda satanista di Jimmy Crystal, mentre il dottor Kelson costruisce il suo tempio di ossa e stringe uno strano legame con un gigantesco infetto. Nia…</p>
+          <p class="card__meta"><span>regia di Nia DaCosta</span><span class="dot" aria-hidden="true"></span><span>2026</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="keeper oz perkins osgood perkins horror folk horror 2025 casa nel bosco coppia anniversario creature patto nick lepard tatiana maslany rossif sutherland paolo m" data-slug="keeper" data-sub="Soprannaturale" data-year="2025" data-country="Stati Uniti" data-director="Oz Perkins" data-date="2026-06-24" data-title="Keeper">
+          <a class="card__media" href="movies/keeper.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Soprannaturale</span>
+            <img src="img/keeper_sfondo.webp" alt="Keeper" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2026-06-24">24 giugno 2026</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/keeper.html">Keeper</a></h3>
+          <p class="card__excerpt">Un anniversario, una casa di legno e vetro nel bosco, una donna che comincia a vedere presenze ai margini dello sguardo. Oz Perkins gira un horror di pura atmosfera, esile…</p>
+          <p class="card__meta"><span>regia di Oz Perkins</span><span class="dot" aria-hidden="true"></span><span>2025</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="obsession curry barker horror thriller 2025 desiderio zampa di scimmia one wish willow amore ossessivo possesso blumhouse michael johnston inde navarrette paolo m" data-slug="obsession" data-sub="Soprannaturale" data-year="2025" data-country="Stati Uniti" data-director="Curry Barker" data-date="2026-05-28" data-title="Obsession">
+          <a class="card__media" href="movies/obsession.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Soprannaturale</span>
+            <img src="img/obsession_sfondo.webp" alt="Obsession" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2026-05-28">28 maggio 2026</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/obsession.html">Obsession</a></h3>
+          <p class="card__excerpt">Che succede se un ragazzo timido spezza un rametto magico e chiede che la ragazza che ama lo ami più di chiunque altro? Curry Barker esordisce in sala con un horror feroce e…</p>
+          <p class="card__meta"><span>regia di Curry Barker</span><span class="dot" aria-hidden="true"></span><span>2025</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="frankenstein guillermo del toro horror fantastico drammatico 2025 mary shelley creatura padri e figli gotico netflix venezia oscar isaac jacob elordi paolo m" data-slug="frankenstein" data-sub="Gotico" data-year="2025" data-country="Stati Uniti" data-director="Guillermo del Toro" data-date="2026-04-27" data-title="Frankenstein">
+          <a class="card__media" href="movies/frankenstein.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Gotico</span>
+            <img src="img/frankenstein_sfondo.webp" alt="Frankenstein" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2026-04-27">27 aprile 2026</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/frankenstein.html">Frankenstein</a></h3>
+          <p class="card__excerpt">Tra i ghiacci dell&#39;Artico, Victor Frankenstein racconta la sua storia, poi la creatura che lo insegue dà la propria versione. Guillermo del Toro firma il film di una vita: un…</p>
+          <p class="card__meta"><span>regia di Guillermo del Toro</span><span class="dot" aria-hidden="true"></span><span>2025</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="weapons zach cregger horror thriller mistero 2025 bambini scomparsi strega comunità capitoli fiaba nera julia garner josh brolin paolo m" data-slug="weapons" data-sub="Soprannaturale" data-year="2025" data-country="Stati Uniti" data-director="Zach Cregger" data-date="2026-03-27" data-title="Weapons">
+          <a class="card__media" href="movies/weapons.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Soprannaturale</span>
+            <img src="img/weapons_sfondo.webp" alt="Weapons" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2026-03-27">27 marzo 2026</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/weapons.html">Weapons</a></h3>
+          <p class="card__excerpt">Alle 2:17 di notte diciassette bambini della stessa classe escono di casa e spariscono nel buio. Zach Cregger racconta il mistero a capitoli: un horror corale straordinario…</p>
+          <p class="card__meta"><span>regia di Zach Cregger</span><span class="dot" aria-hidden="true"></span><span>2025</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="28 years later 28 anni dopo danny boyle alex garland horror fantascienza drammatico 2025 infetti virus della rabbia lindisfarne inghilterra brexit memento mori sequel jodie comer ralph fiennes paolo m" data-slug="28-years-later" data-sub="Infetti" data-year="2025" data-country="Regno Unito" data-director="Danny Boyle" data-date="2026-02-24" data-title="28 Years Later">
+          <a class="card__media" href="movies/28-years-later.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Infetti</span>
+            <img src="img/28_years_later_sfondo.webp" alt="28 Years Later" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2026-02-24">24 febbraio 2026</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/28-years-later.html">28 Years Later</a></h3>
+          <p class="card__excerpt">Ventotto anni dopo il contagio, su un&#39;isola che la marea separa dalla terraferma, un dodicenne affronta la sua prima caccia agli infetti. Danny Boyle firma un sequel strano e…</p>
+          <p class="card__meta"><span>regia di Danny Boyle</span><span class="dot" aria-hidden="true"></span><span>2025</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="bring her back danny e michael philippou horror drammatico 2025 lutto possessione rituale affidamento madre piscina australia sally hawkins billy barratt paolo m" data-slug="bring-her-back" data-sub="Possessione e occulto" data-year="2025" data-country="Australia" data-director="Danny e Michael Philippou" data-date="2026-01-30" data-title="Bring Her Back">
+          <a class="card__media" href="movies/bring-her-back.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Possessione e occulto</span>
+            <img src="img/bring_her_back_sfondo.webp" alt="Bring Her Back" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2026-01-30">30 gennaio 2026</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/bring-her-back.html">Bring Her Back</a></h3>
+          <p class="card__excerpt">Due fratellastri orfani vengono affidati a una donna affettuosa ed esuberante, che ha perso una figlia annegata in piscina. Danny e Michael Philippou firmano un horror sul…</p>
+          <p class="card__meta"><span>regia di Danny e Michael Philippou</span><span class="dot" aria-hidden="true"></span><span>2025</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="dangerous animals sean byrne horror thriller 2025 squali serial killer oceano gold coast australia prigionia sopravvivenza hassie harrison jai courtney paolo m" data-slug="dangerous-animals" data-sub="Sopravvivenza" data-year="2025" data-country="Australia" data-director="Sean Byrne" data-date="2025-12-31" data-title="Dangerous Animals">
+          <a class="card__media" href="movies/dangerous-animals.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Sopravvivenza</span>
+            <img src="img/dangerous_animals_sfondo.webp" alt="Dangerous Animals" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2025-12-31">31 dicembre 2025</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/dangerous-animals.html">Dangerous Animals</a></h3>
+          <p class="card__excerpt">Gold Coast australiana: una surfista che non mette mai radici finisce prigioniera di un capitano che porta i turisti a nuotare con gli squali. Sean Byrne torna dopo dieci…</p>
+          <p class="card__meta"><span>regia di Sean Byrne</span><span class="dot" aria-hidden="true"></span><span>2025</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="sinners i peccatori ryan coogler horror drammatico musicale 2025 vampiri blues mississippi juke joint gemelli razzismo ku klux klan michael b jordan hailee steinfeld paolo m" data-slug="sinners" data-sub="Vampiri" data-year="2025" data-country="Stati Uniti" data-director="Ryan Coogler" data-date="2025-11-24" data-title="Sinners">
+          <a class="card__media" href="movies/sinners.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Vampiri</span>
+            <img src="img/sinners_sfondo.webp" alt="Sinners" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2025-11-24">24 novembre 2025</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/sinners.html">Sinners</a></h3>
+          <p class="card__excerpt">Mississippi, 1932. Due gemelli aprono un locale blues, e la prima notte bussano i vampiri. Ryan Coogler mescola gangster, musical e horror in un film lungo e squilibrato, ma…</p>
+          <p class="card__meta"><span>regia di Ryan Coogler</span><span class="dot" aria-hidden="true"></span><span>2025</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="together michael shanks horror commedia 2025 body horror coppia relazione fusione platone simposio anima gemella grotta dave franco alison brie paolo m" data-slug="together" data-sub="Body horror" data-year="2025" data-country="Australia" data-director="Michael Shanks" data-date="2025-10-27" data-title="Together">
+          <a class="card__media" href="movies/together.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Body horror</span>
+            <img src="img/together_sfondo.webp" alt="Together" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2025-10-27">27 ottobre 2025</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/together.html">Together</a></h3>
+          <p class="card__excerpt">Una coppia in crisi si trasferisce in campagna e, dopo una notte in una grotta, scopre che i corpi tendono a fondersi. Michael Shanks esordisce con un body horror romantico e…</p>
+          <p class="card__meta"><span>regia di Michael Shanks</span><span class="dot" aria-hidden="true"></span><span>2025</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="the ugly stepsister den stygge stesøsteren emilie blichfeldt horror fantastico commedia 2025 body horror cenerentola fiaba grimm bellezza chirurgia estetica sorellastra lea myren ane dahl torp paolo m" data-slug="the-ugly-stepsister" data-sub="Body horror" data-year="2025" data-country="Norvegia" data-director="Emilie Blichfeldt" data-date="2025-09-28" data-title="The Ugly Stepsister">
+          <a class="card__media" href="movies/the-ugly-stepsister.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Body horror</span>
+            <img src="img/the_ugly_stepsister_sfondo.webp" alt="The Ugly Stepsister" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2025-09-28">28 settembre 2025</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/the-ugly-stepsister.html">The Ugly Stepsister</a></h3>
+          <p class="card__excerpt">E se Cenerentola la raccontasse la sorellastra brutta, pronta a sopportare ogni tortura estetica pur di conquistare il principe? Emilie Blichfeldt esordisce con un body…</p>
+          <p class="card__meta"><span>regia di Emilie Blichfeldt</span><span class="dot" aria-hidden="true"></span><span>2025</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="wolf man leigh whannell horror thriller 2025 lupo mannaro licantropo universal blumhouse remake malattia padre famiglia assedio christopher abbott julia garner paolo m" data-slug="wolf-man" data-sub="Creature" data-year="2025" data-country="Stati Uniti" data-director="Leigh Whannell" data-date="2025-08-30" data-title="Wolf Man">
+          <a class="card__media" href="movies/wolf-man.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Creature</span>
+            <img src="img/wolf_man_sfondo.webp" alt="Wolf Man" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2025-08-30">30 agosto 2025</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/wolf-man.html">Wolf Man</a></h3>
+          <p class="card__excerpt">Graffiato da una creatura sui monti dell&#39;Oregon, un padre si barrica in casa con moglie e figlia e comincia lentamente a cambiare. Leigh Whannell fa del lupo mannaro una…</p>
+          <p class="card__meta"><span>regia di Leigh Whannell</span><span class="dot" aria-hidden="true"></span><span>2025</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="nosferatu robert eggers horror fantastico gotico 2024 remake murnau vampiro orlok dracula peste possessione desiderio lily-rose depp bill skarsgård paolo m" data-slug="nosferatu" data-sub="Vampiri" data-year="2024" data-country="Stati Uniti" data-director="Robert Eggers" data-date="2025-07-30" data-title="Nosferatu">
+          <a class="card__media" href="movies/nosferatu.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Vampiri</span>
+            <img src="img/nosferatu_sfondo.webp" alt="Nosferatu" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2025-07-30">30 luglio 2025</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/nosferatu.html">Nosferatu</a></h3>
+          <p class="card__excerpt">Wisburg, 1838: una giovane sposa tormentata da crisi inspiegabili vede partire il marito verso il castello di un misterioso conte. Robert Eggers rifà Murnau con un rigore…</p>
+          <p class="card__meta"><span>regia di Robert Eggers</span><span class="dot" aria-hidden="true"></span><span>2024</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="alien romulus alien: romulus fede álvarez fantascienza horror 2024 xenomorfo weyland-yutani androide sfruttamento stazione spaziale facehugger cailee spaeny david jonsson paolo m" data-slug="alien-romulus" data-sub="Fantascienza horror" data-year="2024" data-country="Stati Uniti" data-director="Fede Álvarez" data-date="2025-06-29" data-title="Alien: Romulus">
+          <a class="card__media" href="movies/alien-romulus.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Fantascienza horror</span>
+            <img src="img/alien_romulus_sfondo.webp" alt="Alien: Romulus" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2025-06-29">29 giugno 2025</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/alien-romulus.html">Alien: Romulus</a></h3>
+          <p class="card__excerpt">Jackson&#39;s Star, colonia mineraria senza sole: un gruppo di ragazzi sale su una stazione abbandonata per rubare le capsule criogeniche e fuggire. Fede Álvarez firma il miglior…</p>
+          <p class="card__meta"><span>regia di Fede Álvarez</span><span class="dot" aria-hidden="true"></span><span>2024</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="longlegs oz perkins osgood perkins horror thriller 2024 serial killer fbi satanismo bambole occulto madre figlia maika monroe nicolas cage paolo m" data-slug="longlegs" data-sub="Possessione e occulto" data-year="2024" data-country="Stati Uniti" data-director="Oz Perkins" data-date="2025-05-26" data-title="Longlegs">
+          <a class="card__media" href="movies/longlegs.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Possessione e occulto</span>
+            <img src="img/longlegs_sfondo.webp" alt="Longlegs" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2025-05-26">26 maggio 2025</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/longlegs.html">Longlegs</a></h3>
+          <p class="card__excerpt">Una giovane agente dell&#39;FBI dall&#39;intuito quasi paranormale indaga su stragi familiari firmate con lettere cifrate. Oz Perkins gira un horror d&#39;atmosfera con un primo tempo…</p>
+          <p class="card__meta"><span>regia di Oz Perkins</span><span class="dot" aria-hidden="true"></span><span>2024</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="maxxxine ti west horror thriller slasher 2024 hollywood anni ottanta night stalker trilogia x pearl giallo mia goth kevin bacon paolo m" data-slug="maxxxine" data-sub="Slasher" data-year="2024" data-country="Stati Uniti" data-director="Ti West" data-date="2025-04-27" data-title="MaXXXine">
+          <a class="card__media" href="movies/maxxxine.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Slasher</span>
+            <img src="img/maxxxine_sfondo.webp" alt="MaXXXine" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2025-04-27">27 aprile 2025</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/maxxxine.html">MaXXXine</a></h3>
+          <p class="card__excerpt">Los Angeles, 1985. Sopravvissuta a X, Maxine ottiene il ruolo della vita mentre un killer colpisce chi le sta intorno. Ti West chiude la trilogia con una ricostruzione…</p>
+          <p class="card__meta"><span>regia di Ti West</span><span class="dot" aria-hidden="true"></span><span>2024</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="the substance coralie fargeat horror fantascienza satira body horror 2024 invecchiamento corpo bellezza doppio hollywood televisione demi moore margaret qualley paolo m" data-slug="the-substance" data-sub="Body horror" data-year="2024" data-country="Francia" data-director="Coralie Fargeat" data-date="2025-03-27" data-title="The Substance">
+          <a class="card__media" href="movies/the-substance.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Body horror</span>
+            <img src="img/the_substance_sfondo.webp" alt="The Substance" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2025-03-27">27 marzo 2025</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/the-substance.html">The Substance</a></h3>
+          <p class="card__excerpt">Una star della TV, scaricata perché invecchiata, prova un siero che genera una versione più giovane di sé. Coralie Fargeat firma un body horror eccessivo per scelta…</p>
+          <p class="card__meta"><span>regia di Coralie Fargeat</span><span class="dot" aria-hidden="true"></span><span>2024</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="oddity damian mccarthy horror thriller 2024 irlanda fantasmi gemelle medium oggetti maledetti vendetta fantoccio carolyn bracken gwilym lee paolo m" data-slug="oddity" data-sub="Soprannaturale" data-year="2024" data-country="Irlanda" data-director="Damian McCarthy" data-date="2025-02-24" data-title="Oddity">
+          <a class="card__media" href="movies/oddity.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Soprannaturale</span>
+            <img src="img/oddity_sfondo.webp" alt="Oddity" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2025-02-24">24 febbraio 2025</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/oddity.html">Oddity</a></h3>
+          <p class="card__excerpt">Un anno dopo l&#39;omicidio della gemella, una medium cieca si presenta nella casa dove è morta, con un fantoccio di legno a grandezza d&#39;uomo. Damian McCarthy firma un horror…</p>
+          <p class="card__meta"><span>regia di Damian McCarthy</span><span class="dot" aria-hidden="true"></span><span>2024</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="presence presence steven soderbergh horror drammatico 2024 fantasma soggettiva casa famiglia lutto lucy liu paolo m" data-slug="presence" data-sub="Soprannaturale" data-year="2024" data-country="Stati Uniti" data-director="Steven Soderbergh" data-date="2025-01-29" data-title="Presence">
+          <a class="card__media" href="movies/presence.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Soprannaturale</span>
+            <img src="img/presence_sfondo.webp" alt="Presence" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2025-01-29">29 gennaio 2025</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/presence.html">Presence</a></h3>
+          <p class="card__excerpt">Una famiglia si trasferisce in una casa abitata da qualcosa, e il film lo vediamo tutto attraverso i suoi occhi. Soderbergh gira una storia di fantasmi in soggettiva: esile a…</p>
+          <p class="card__meta"><span>regia di Steven Soderbergh</span><span class="dot" aria-hidden="true"></span><span>2024</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="strange darling strange darling jt mollner thriller horror 2023 capitoli serial killer 35mm caccia willa fitzgerald kyle gallner paolo m" data-slug="strange-darling" data-sub="Slasher" data-year="2023" data-country="Stati Uniti" data-director="JT Mollner" data-date="2024-12-29" data-title="Strange Darling">
+          <a class="card__media" href="movies/strange-darling.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Slasher</span>
+            <img src="img/strange_darling_sfondo.webp" alt="Strange Darling" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2024-12-29">29 dicembre 2024</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/strange-darling.html">Strange Darling</a></h3>
+          <p class="card__excerpt">Una ragazza in fuga nei boschi dell&#39;Oregon, un uomo armato alle calcagna, e sei capitoli raccontati in disordine. JT Mollner firma un thriller che gioca con gli automatismi…</p>
+          <p class="card__meta"><span>regia di JT Mollner</span><span class="dot" aria-hidden="true"></span><span>2023</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="when evil lurks cuando acecha la maldad demián rugna horror 2023 cuando acecha la maldad posseduti marcio campagna argentina fratelli paolo m" data-slug="when-evil-lurks" data-sub="Possessione e occulto" data-year="2023" data-country="Argentina" data-director="Demián Rugna" data-date="2024-11-24" data-title="When Evil Lurks">
+          <a class="card__media" href="movies/when-evil-lurks.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Possessione e occulto</span>
+            <img src="img/when_evil_lurks_sfondo.webp" alt="When Evil Lurks" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2024-11-24">24 novembre 2024</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/when-evil-lurks.html">When Evil Lurks</a></h3>
+          <p class="card__excerpt">Nella campagna argentina due fratelli trovano un uomo posseduto da un demone che sta per nascere, e provano a liberarsene nel modo sbagliato. Demián Rugna firma un horror…</p>
+          <p class="card__meta"><span>regia di Demián Rugna</span><span class="dot" aria-hidden="true"></span><span>2023</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="the boogeyman the boogeyman rob savage horror 2023 stephen king armadio buio lutto sorelle sophie thatcher paolo m" data-slug="the-boogeyman" data-sub="Creature" data-year="2023" data-country="Stati Uniti" data-director="Rob Savage" data-date="2024-10-27" data-title="The Boogeyman">
+          <a class="card__media" href="movies/the-boogeyman.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Creature</span>
+            <img src="img/the_boogeyman_sfondo.webp" alt="The Boogeyman" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2024-10-27">27 ottobre 2024</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/the-boogeyman.html">The Boogeyman</a></h3>
+          <p class="card__excerpt">Dopo la visita di uno strano paziente, una creatura del buio prende di mira le figlie di uno psicoterapeuta rimasto vedovo. Rob Savage parte da Stephen King per un horror di…</p>
+          <p class="card__meta"><span>regia di Rob Savage</span><span class="dot" aria-hidden="true"></span><span>2023</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="late night with the devil late night with the devil cameron e colin cairnes horror 2023 talk show 1977 halloween possessione found footage david dastmalchian paolo m" data-slug="late-night-with-the-devil" data-sub="Possessione e occulto" data-year="2023" data-country="Australia" data-director="Cameron e Colin Cairnes" data-date="2024-09-29" data-title="Late Night with the Devil">
+          <a class="card__media" href="movies/late-night-with-the-devil.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Possessione e occulto</span>
+            <img src="img/late_night_with_the_devil_sfondo.webp" alt="Late Night with the Devil" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2024-09-29">29 settembre 2024</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/late-night-with-the-devil.html">Late Night with the Devil</a></h3>
+          <p class="card__excerpt">Halloween 1977: un conduttore in crisi di ascolti porta in diretta una ragazzina che si dice posseduta da un demone. I fratelli Cairnes fanno del found footage un talk show…</p>
+          <p class="card__meta"><span>regia di Cameron e Colin Cairnes</span><span class="dot" aria-hidden="true"></span><span>2023</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="infinity pool infinity pool brandon cronenberg horror fantascienza 2023 resort cloni vacanza impunità alexander skarsgard mia goth paolo m" data-slug="infinity-pool" data-sub="Satira sociale" data-year="2023" data-country="Canada" data-director="Brandon Cronenberg" data-date="2024-08-25" data-title="Infinity Pool">
+          <a class="card__media" href="movies/infinity-pool.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Satira sociale</span>
+            <img src="img/infinity_pool_sfondo.webp" alt="Infinity Pool" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2024-08-25">25 agosto 2024</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/infinity-pool.html">Infinity Pool</a></h3>
+          <p class="card__excerpt">In vacanza in un resort di lusso, uno scrittore in crisi scopre che lì chi paga sfugge alla pena di morte facendo giustiziare un proprio clone. Brandon Cronenberg ne trae una…</p>
+          <p class="card__meta"><span>regia di Brandon Cronenberg</span><span class="dot" aria-hidden="true"></span><span>2023</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="talk to me talk to me danny e michael philippou horror 2022 mano imbalsamata possessione adolescenti adelaide a24 sophie wilde paolo m" data-slug="talk-to-me" data-sub="Possessione e occulto" data-year="2022" data-country="Australia" data-director="Danny e Michael Philippou" data-date="2024-07-30" data-title="Talk to Me">
+          <a class="card__media" href="movies/talk-to-me.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Possessione e occulto</span>
+            <img src="img/talk_to_me_sfondo.webp" alt="Talk to Me" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2024-07-30">30 luglio 2024</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/talk-to-me.html">Talk to Me</a></h3>
+          <p class="card__excerpt">Una mano imbalsamata, una candela, novanta secondi: per un gruppo di ragazzi australiani farsi possedere dagli spiriti è lo sballo da filmare. I fratelli Philippou…</p>
+          <p class="card__meta"><span>regia di Danny e Michael Philippou</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="smile smile parker finn horror 2022 sorriso maledizione trauma psichiatra sosie bacon paolo m" data-slug="smile" data-sub="Soprannaturale" data-year="2022" data-country="Stati Uniti" data-director="Parker Finn" data-date="2024-06-28" data-title="Smile">
+          <a class="card__media" href="movies/smile.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Soprannaturale</span>
+            <img src="img/smile_sfondo.webp" alt="Smile" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2024-06-28">28 giugno 2024</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/smile.html">Smile</a></h3>
+          <p class="card__excerpt">Dopo aver visto una paziente uccidersi sorridendo, una psichiatra comincia a scorgere ovunque quello stesso ghigno. Parker Finn esordisce con un horror controllato e…</p>
+          <p class="card__meta"><span>regia di Parker Finn</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="the menu the menu mark mylod thriller commedia nera 2022 chef ristorante isola alta cucina satira ralph fiennes anya taylor-joy paolo m" data-slug="the-menu" data-sub="Satira sociale" data-year="2022" data-country="Stati Uniti" data-director="Mark Mylod" data-date="2024-05-30" data-title="The Menu">
+          <a class="card__media" href="movies/the-menu.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Satira sociale</span>
+            <img src="img/the_menu_sfondo.webp" alt="The Menu" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2024-05-30">30 maggio 2024</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/the-menu.html">The Menu</a></h3>
+          <p class="card__excerpt">Un ristorante stellato su un&#39;isola privata, pochi ospiti facoltosi e uno chef che per ciascuno ha studiato un menu su misura. Mark Mylod firma una commedia nera dal…</p>
+          <p class="card__meta"><span>regia di Mark Mylod</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="pearl pearl ti west horror drammatico 2022 prequel x fattoria 1918 technicolor sogno star a24 mia goth paolo m" data-slug="pearl" data-sub="Slasher" data-year="2022" data-country="Stati Uniti" data-director="Ti West" data-date="2024-04-27" data-title="Pearl">
+          <a class="card__media" href="movies/pearl.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Slasher</span>
+            <img src="img/pearl_sfondo.webp" alt="Pearl" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2024-04-27">27 aprile 2024</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/pearl.html">Pearl</a></h3>
+          <p class="card__excerpt">Texas, 1918: in una fattoria isolata, tra una madre severa e un padre paralizzato, una giovane sposa sogna di fare la ballerina. Ti West racconta l&#39;assassina di X come un…</p>
+          <p class="card__meta"><span>regia di Ti West</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="bones and all bones and all luca guadagnino drammatico horror 2022 cannibali road movie america anni ottanta taylor russell timothee chalamet paolo m" data-slug="bones-and-all" data-sub="Cannibali" data-year="2022" data-country="Italia" data-director="Luca Guadagnino" data-date="2024-03-31" data-title="Bones and All">
+          <a class="card__media" href="movies/bones-and-all.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Cannibali</span>
+            <img src="img/bones_and_all_sfondo.webp" alt="Bones and All" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2024-03-31">31 marzo 2024</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/bones-and-all.html">Bones and All</a></h3>
+          <p class="card__excerpt">America, anni Ottanta. Una diciottenne divorata da una fame cannibale parte in cerca della madre e incontra un ragazzo come lei. Luca Guadagnino fonde road movie, storia…</p>
+          <p class="card__meta"><span>regia di Luca Guadagnino</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="barbarian barbarian zach cregger horror 2022 airbnb detroit cantina tunnel madre georgina campbell justin long paolo m" data-slug="barbarian" data-sub="Creature" data-year="2022" data-country="Stati Uniti" data-director="Zach Cregger" data-date="2024-02-25" data-title="Barbarian">
+          <a class="card__media" href="movies/barbarian.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Creature</span>
+            <img src="img/barbarian_sfondo.webp" alt="Barbarian" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2024-02-25">25 febbraio 2024</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/barbarian.html">Barbarian</a></h3>
+          <p class="card__excerpt">Detroit, notte di pioggia: una giovane donna arriva nella casa che ha affittato e la trova già occupata da uno sconosciuto. Zach Cregger costruisce un horror a blocchi che…</p>
+          <p class="card__meta"><span>regia di Zach Cregger</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>8 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="crimes of the future crimes of the future david cronenberg body horror fantascienza 2022 organi chirurgia performance corpo viggo mortensen lea seydoux kristen stewart paolo m" data-slug="crimes-of-the-future" data-sub="Body horror" data-year="2022" data-country="Canada" data-director="David Cronenberg" data-date="2024-01-27" data-title="Crimes of the Future">
+          <a class="card__media" href="movies/crimes-of-the-future.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Body horror</span>
+            <img src="img/crimes_of_the_future_sfondo.webp" alt="Crimes of the Future" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2024-01-27">27 gennaio 2024</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/crimes-of-the-future.html">Crimes of the Future</a></h3>
+          <p class="card__excerpt">In un futuro in cui nessuno prova più dolore, un performer fa spettacolo degli organi nuovi che il suo corpo continua a produrre. David Cronenberg torna al body horror con…</p>
+          <p class="card__meta"><span>regia di David Cronenberg</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="men men alex garland horror folk horror 2022 campagna inglese lutto green man a24 jessie buckley rory kinnear paolo m" data-slug="men" data-sub="Folk horror" data-year="2022" data-country="Regno Unito" data-director="Alex Garland" data-date="2023-12-27" data-title="Men">
+          <a class="card__media" href="movies/men.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Folk horror</span>
+            <img src="img/men_sfondo.webp" alt="Men" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2023-12-27">27 dicembre 2023</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/men.html">Men</a></h3>
+          <p class="card__excerpt">Rimasta vedova, Harper si ritira in un villaggio inglese dove gli uomini sembrano avere tutti lo stesso volto. Alex Garland firma un folk horror visivamente splendido e…</p>
+          <p class="card__meta"><span>regia di Alex Garland</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="x x ti west horror slasher 2022 a sexy horror story texas 1979 porno fattoria maxine pearl a24 mia goth paolo m" data-slug="x" data-sub="Slasher" data-year="2022" data-country="Stati Uniti" data-director="Ti West" data-date="2023-11-27" data-title="X">
+          <a class="card__media" href="movies/x.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Slasher</span>
+            <img src="img/x_sfondo.webp" alt="X" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2023-11-27">27 novembre 2023</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/x.html">X</a></h3>
+          <p class="card__excerpt">Texas, 1979. Una troupe a luci rosse affitta un capanno in una fattoria isolata, all&#39;insaputa dei due anziani proprietari. Ti West incrocia porno e slasher con rigore…</p>
+          <p class="card__meta"><span>regia di Ti West</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="speak no evil gæsterne christian tafdrup horror thriller 2022 gæsterne ospiti vacanza olanda danesi cortesia paolo m" data-slug="speak-no-evil" data-sub="Psicologico" data-year="2022" data-country="Danimarca" data-director="Christian Tafdrup" data-date="2023-10-26" data-title="Speak No Evil">
+          <a class="card__media" href="movies/speak-no-evil.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Psicologico</span>
+            <img src="img/speak_no_evil_sfondo.webp" alt="Speak No Evil" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2023-10-26">26 ottobre 2023</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/speak-no-evil.html">Speak No Evil</a></h3>
+          <p class="card__excerpt">Conosciuta in Toscana una famiglia olandese, una coppia danese ne accetta l&#39;invito per un weekend in campagna. Christian Tafdrup firma un horror sulla buona educazione…</p>
+          <p class="card__meta"><span>regia di Christian Tafdrup</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="watcher watcher chloe okuno thriller horror 2022 bucarest finestra vicino stalker paranoia maika monroe paolo m" data-slug="watcher" data-sub="Psicologico" data-year="2022" data-country="Stati Uniti" data-director="Chloe Okuno" data-date="2023-09-26" data-title="Watcher">
+          <a class="card__media" href="movies/watcher.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Psicologico</span>
+            <img src="img/watcher_sfondo.webp" alt="Watcher" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2023-09-26">26 settembre 2023</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/watcher.html">Watcher</a></h3>
+          <p class="card__excerpt">Bucarest: una giovane americana appena trasferita, senza amici né lingua, si convince che un vicino la spii dalla finestra di fronte. Chloe Okuno esordisce con un thriller…</p>
+          <p class="card__meta"><span>regia di Chloe Okuno</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="fresh fresh mimi cave horror thriller 2022 appuntamento cannibalismo carne dating daisy edgar-jones sebastian stan paolo m" data-slug="fresh" data-sub="Cannibali" data-year="2022" data-country="Stati Uniti" data-director="Mimi Cave" data-date="2023-08-30" data-title="Fresh">
+          <a class="card__media" href="movies/fresh.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Cannibali</span>
+            <img src="img/fresh_sfondo.webp" alt="Fresh" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2023-08-30">30 agosto 2023</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/fresh.html">Fresh</a></h3>
+          <p class="card__excerpt">Stanca di appuntamenti disastrosi, Noa conosce al supermercato un uomo gentile e fuori dal comune, e accetta un weekend fuori città con lui. Mimi Cave esordisce con un horror…</p>
+          <p class="card__meta"><span>regia di Mimi Cave</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="the house the house emma de swaef, marc james roels, niki lindroth von bahr, paloma baeza animazione horror 2022 stop motion antologia casa netflix topi gatti paolo m" data-slug="the-house" data-sub="Animazione" data-year="2022" data-country="Regno Unito" data-director="Emma de Swaef, Marc James Roels, Niki Lindroth von Bahr, Paloma Baeza" data-date="2023-07-28" data-title="The House">
+          <a class="card__media" href="movies/the-house.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Animazione</span>
+            <img src="img/the_house_sfondo.webp" alt="The House" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2023-07-28">28 luglio 2023</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/the-house.html">The House</a></h3>
+          <p class="card__excerpt">Una casa nuova offerta gratis a chi non ha niente: tre storie in stop-motion, tre epoche e tre abitanti per lo stesso edificio. Un&#39;antologia firmata da quattro registi…</p>
+          <p class="card__meta"><span>regia di Emma de Swaef, Marc James Roels, Niki Lindroth von Bahr, Paloma Baeza</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="scream scream matt bettinelli-olpin, tyler gillett horror slasher 2022 ghostface woodsboro requel slasher wes craven jenna ortega neve campbell paolo m" data-slug="scream" data-sub="Slasher" data-year="2022" data-country="Stati Uniti" data-director="Matt Bettinelli-Olpin, Tyler Gillett" data-date="2023-06-29" data-title="Scream">
+          <a class="card__media" href="movies/scream.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Slasher</span>
+            <img src="img/scream_sfondo.webp" alt="Scream" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2023-06-29">29 giugno 2023</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/scream.html">Scream</a></h3>
+          <p class="card__excerpt">A Woodsboro squilla di nuovo il telefono: Ghostface torna, e i vecchi eroi fanno da padrini a una nuova generazione. Bettinelli-Olpin e Gillett firmano un requel ben diretto…</p>
+          <p class="card__meta"><span>regia di Matt Bettinelli-Olpin, Tyler Gillett</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="last night in soho last night in soho edgar wright horror thriller 2021 londra anni sessanta soho fantasmi moda thomasin mckenzie anya taylor-joy paolo m" data-slug="last-night-in-soho" data-sub="Psicologico" data-year="2021" data-country="Regno Unito" data-director="Edgar Wright" data-date="2023-05-31" data-title="Last Night in Soho">
+          <a class="card__media" href="movies/last-night-in-soho.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Psicologico</span>
+            <img src="img/last_night_in_soho_sfondo.webp" alt="Last Night in Soho" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2023-05-31">31 maggio 2023</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/last-night-in-soho.html">Last Night in Soho</a></h3>
+          <p class="card__excerpt">Appena arrivata a Londra, una studentessa di moda comincia a rivivere in sogno le notti di Soho del 1965 negli occhi di un&#39;aspirante cantante. Edgar Wright mette sotto accusa…</p>
+          <p class="card__meta"><span>regia di Edgar Wright</span><span class="dot" aria-hidden="true"></span><span>2021</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="candyman candyman nia dacosta horror 2021 cabrini green api specchio leggenda jordan peele yahya abdul-mateen paolo m" data-slug="candyman" data-sub="Soprannaturale" data-year="2021" data-country="Stati Uniti" data-director="Nia DaCosta" data-date="2023-04-24" data-title="Candyman">
+          <a class="card__media" href="movies/candyman.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Soprannaturale</span>
+            <img src="img/candyman_sfondo.webp" alt="Candyman" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2023-04-24">24 aprile 2023</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/candyman.html">Candyman</a></h3>
+          <p class="card__excerpt">Chicago, Cabrini-Green ormai gentrificato: un pittore in crisi si appassiona alla leggenda dell&#39;uomo con l&#39;uncino. Nia DaCosta, con Jordan Peele alla sceneggiatura…</p>
+          <p class="card__meta"><span>regia di Nia DaCosta</span><span class="dot" aria-hidden="true"></span><span>2021</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="mad god mad god phil tippett animazione horror 2021 stop motion passo uno assassino palombaro inferno tippett paolo m" data-slug="mad-god" data-sub="Animazione" data-year="2021" data-country="Stati Uniti" data-director="Phil Tippett" data-date="2023-03-28" data-title="Mad God">
+          <a class="card__media" href="movies/mad-god.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Animazione</span>
+            <img src="img/mad_god_sfondo.webp" alt="Mad God" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2023-03-28">28 marzo 2023</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/mad-god.html">Mad God</a></h3>
+          <p class="card__excerpt">Un soldato con la maschera antigas viene calato in un sottosuolo di rovine e mostri, con una valigia da consegnare. Phil Tippett firma dopo trent&#39;anni di lavoro un incubo in…</p>
+          <p class="card__meta"><span>regia di Phil Tippett</span><span class="dot" aria-hidden="true"></span><span>2021</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="titane titane julia ducournau body horror drammatico 2021 palma d&#39;oro auto metallo pompieri agathe rousselle vincent lindon paolo m" data-slug="titane" data-sub="Body horror" data-year="2021" data-country="Francia" data-director="Julia Ducournau" data-date="2023-02-22" data-title="Titane">
+          <a class="card__media" href="movies/titane.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Body horror</span>
+            <img src="img/titane_sfondo.webp" alt="Titane" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2023-02-22">22 febbraio 2023</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/titane.html">Titane</a></h3>
+          <p class="card__excerpt">Una placca di titanio nel cranio, un&#39;attrazione morbosa per le automobili, una scia di delitti alle spalle. Julia Ducournau parte dal body horror e approda al melodramma…</p>
+          <p class="card__meta"><span>regia di Julia Ducournau</span><span class="dot" aria-hidden="true"></span><span>2021</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="the sadness ku bei rob jabbaz horror 2021 taipei epidemia virus alvin infetti splatter regina lei paolo m" data-slug="the-sadness" data-sub="Infetti" data-year="2021" data-country="Taiwan" data-director="Rob Jabbaz" data-date="2023-01-31" data-title="The Sadness">
+          <a class="card__media" href="movies/the-sadness.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Infetti</span>
+            <img src="img/the_sadness_sfondo.webp" alt="The Sadness" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2023-01-31">31 gennaio 2023</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/the-sadness.html">The Sadness</a></h3>
+          <p class="card__excerpt">Taipei: un virus che sembrava poco più di un&#39;influenza muta e trasforma la gente in sadici che ridono mentre uccidono. Rob Jabbaz esordisce con un horror del contagio estremo…</p>
+          <p class="card__meta"><span>regia di Rob Jabbaz</span><span class="dot" aria-hidden="true"></span><span>2021</span><span class="dot" aria-hidden="true"></span><span>5 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="run run aneesh chaganty thriller horror 2020 madre figlia sedia a rotelle farmaci munchausen sarah paulson paolo m" data-slug="run" data-sub="Psicologico" data-year="2020" data-country="Stati Uniti" data-director="Aneesh Chaganty" data-date="2022-12-27" data-title="Run">
+          <a class="card__media" href="movies/run.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Psicologico</span>
+            <img src="img/run_sfondo.webp" alt="Run" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2022-12-27">27 dicembre 2022</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/run.html">Run</a></h3>
+          <p class="card__excerpt">Diciassette anni, una sedia a rotelle, molti farmaci e una madre premurosissima: poi Chloe trova nella spesa un flacone che non torna. Aneesh Chaganty firma un thriller da…</p>
+          <p class="card__meta"><span>regia di Aneesh Chaganty</span><span class="dot" aria-hidden="true"></span><span>2020</span><span class="dot" aria-hidden="true"></span><span>5 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="the invisible man the invisible man leigh whannell horror thriller 2020 l&#39;uomo invisibile violenza domestica controllo blumhouse elisabeth moss paolo m" data-slug="the-invisible-man" data-sub="Psicologico" data-year="2020" data-country="Stati Uniti" data-director="Leigh Whannell" data-date="2022-11-24" data-title="The Invisible Man">
+          <a class="card__media" href="movies/the-invisible-man.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Psicologico</span>
+            <img src="img/the_invisible_man_sfondo.webp" alt="The Invisible Man" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2022-11-24">24 novembre 2022</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/the-invisible-man.html">The Invisible Man</a></h3>
+          <p class="card__excerpt">Fuggita da un compagno violento, Cecilia riceve la notizia del suo suicidio, ma comincia a sentire qualcuno accanto a sé. Leigh Whannell rilegge l&#39;uomo invisibile come…</p>
+          <p class="card__meta"><span>regia di Leigh Whannell</span><span class="dot" aria-hidden="true"></span><span>2020</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="gretel e hansel gretel &amp; hansel oz perkins horror fantasy 2020 fiaba grimm strega bosco sophia lillis alice krige paolo m" data-slug="gretel-e-hansel" data-sub="Folk horror" data-year="2020" data-country="Stati Uniti" data-director="Oz Perkins" data-date="2022-10-25" data-title="Gretel e Hansel">
+          <a class="card__media" href="movies/gretel-e-hansel.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Folk horror</span>
+            <img src="img/gretel_e_hansel_sfondo.webp" alt="Gretel e Hansel" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2022-10-25">25 ottobre 2022</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/gretel-e-hansel.html">Gretel e Hansel</a></h3>
+          <p class="card__excerpt">Cacciati di casa dalla carestia, Gretel e il fratellino trovano nel bosco una casa nera e una vecchia fin troppo ospitale. Oz Perkins rilegge i Grimm come racconto di…</p>
+          <p class="card__meta"><span>regia di Oz Perkins</span><span class="dot" aria-hidden="true"></span><span>2020</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="color out of space color out of space richard stanley fantascienza horror 2019 lovecraft il colore venuto dallo spazio meteorite alpaca nicolas cage paolo m" data-slug="color-out-of-space" data-sub="Fantascienza horror" data-year="2019" data-country="Stati Uniti" data-director="Richard Stanley" data-date="2022-09-28" data-title="Color Out of Space">
+          <a class="card__media" href="movies/color-out-of-space.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Fantascienza horror</span>
+            <img src="img/color_out_of_space_sfondo.webp" alt="Color Out of Space" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2022-09-28">28 settembre 2022</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/color-out-of-space.html">Color Out of Space</a></h3>
+          <p class="card__excerpt">Cosa succede se nel giardino di una fattoria cade un meteorite di un colore mai visto? Richard Stanley torna dopo vent&#39;anni con un ottimo adattamento di Lovecraft…</p>
+          <p class="card__meta"><span>regia di Richard Stanley</span><span class="dot" aria-hidden="true"></span><span>2019</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="bliss bliss joe begos horror 2019 pittrice droga vampiri los angeles 16mm dora madison paolo m" data-slug="bliss" data-sub="Vampiri" data-year="2019" data-country="Stati Uniti" data-director="Joe Begos" data-date="2022-08-25" data-title="Bliss">
+          <a class="card__media" href="movies/bliss.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Vampiri</span>
+            <img src="img/bliss_sfondo.webp" alt="Bliss" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2022-08-25">25 agosto 2022</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/bliss.html">Bliss</a></h3>
+          <p class="card__excerpt">Los Angeles: una pittrice in crisi prova una droga nuova e ritrova l&#39;ispirazione, insieme a una strana sete di sangue. Joe Begos gira un horror sporco e rumoroso, esile nella…</p>
+          <p class="card__meta"><span>regia di Joe Begos</span><span class="dot" aria-hidden="true"></span><span>2019</span><span class="dot" aria-hidden="true"></span><span>5 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="scary stories to tell in the dark scary stories to tell in the dark andré øvredal horror 2019 storie di paura racconti stephen gammell guillermo del toro halloween paolo m" data-slug="scary-stories-to-tell-in-the-dark" data-sub="Soprannaturale" data-year="2019" data-country="Stati Uniti" data-director="André Øvredal" data-date="2022-07-26" data-title="Scary Stories to Tell in the Dark">
+          <a class="card__media" href="movies/scary-stories-to-tell-in-the-dark.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Soprannaturale</span>
+            <img src="img/scary_stories_to_tell_in_the_dark_sfondo.webp" alt="Scary Stories to Tell in the Dark" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2022-07-26">26 luglio 2022</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/scary-stories-to-tell-in-the-dark.html">Scary Stories to Tell in the Dark</a></h3>
+          <p class="card__excerpt">Halloween 1968: in una casa abbandonata alcuni ragazzi trovano un libro di storie che si scrivono da sole e si avverano. André Øvredal adatta i racconti di Alvin Schwartz…</p>
+          <p class="card__meta"><span>regia di André Øvredal</span><span class="dot" aria-hidden="true"></span><span>2019</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="midsommar midsommar ari aster folk horror drammatico 2019 svezia festa di mezza estate setta lutto a24 florence pugh paolo m" data-slug="midsommar" data-sub="Folk horror" data-year="2019" data-country="Stati Uniti" data-director="Ari Aster" data-date="2022-06-27" data-title="Midsommar">
+          <a class="card__media" href="movies/midsommar.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Folk horror</span>
+            <img src="img/midsommar_sfondo.webp" alt="Midsommar" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2022-06-27">27 giugno 2022</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/midsommar.html">Midsommar</a></h3>
+          <p class="card__excerpt">Dopo un lutto devastante, Dani segue il fidanzato in Svezia, a una festa di mezza estate che si celebra ogni novant&#39;anni. Ari Aster traveste da folk horror la fine di una…</p>
+          <p class="card__meta"><span>regia di Ari Aster</span><span class="dot" aria-hidden="true"></span><span>2019</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="the lighthouse the lighthouse robert eggers horror drammatico 2019 faro guardiani isola bianco e nero gabbiani robert pattinson willem dafoe paolo m" data-slug="the-lighthouse" data-sub="Psicologico" data-year="2019" data-country="Stati Uniti" data-director="Robert Eggers" data-date="2022-05-29" data-title="The Lighthouse">
+          <a class="card__media" href="movies/the-lighthouse.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Psicologico</span>
+            <img src="img/the_lighthouse_sfondo.webp" alt="The Lighthouse" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2022-05-29">29 maggio 2022</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/the-lighthouse.html">The Lighthouse</a></h3>
+          <p class="card__excerpt">Fine Ottocento, uno scoglio al largo del New England: un vecchio guardiano del faro e il giovane aiutante, soli per settimane. Robert Eggers firma un incubo in bianco e nero…</p>
+          <p class="card__meta"><span>regia di Robert Eggers</span><span class="dot" aria-hidden="true"></span><span>2019</span><span class="dot" aria-hidden="true"></span><span>5 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="us us jordan peele horror thriller 2019 noi doppelganger sosia tethered santa cruz lupita nyong&#39;o paolo m" data-slug="us" data-sub="Satira sociale" data-year="2019" data-country="Stati Uniti" data-director="Jordan Peele" data-date="2022-04-30" data-title="Us">
+          <a class="card__media" href="movies/us.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Satira sociale</span>
+            <img src="img/us_sfondo.webp" alt="Us" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2022-04-30">30 aprile 2022</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/us.html">Us</a></h3>
+          <p class="card__excerpt">Una famiglia in vacanza vicino a Santa Cruz si trova in casa quattro sosia vestiti di rosso, armati di forbici. Jordan Peele allarga il discorso di Get Out: tensione…</p>
+          <p class="card__meta"><span>regia di Jordan Peele</span><span class="dot" aria-hidden="true"></span><span>2019</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="suspiria suspiria luca guadagnino horror 2018 streghe danza berlino accademia markos dario argento dakota johnson tilda swinton paolo m" data-slug="suspiria" data-sub="Possessione e occulto" data-year="2018" data-country="Italia" data-director="Luca Guadagnino" data-date="2022-03-31" data-title="Suspiria">
+          <a class="card__media" href="movies/suspiria.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Possessione e occulto</span>
+            <img src="img/suspiria_sfondo.webp" alt="Suspiria" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2022-03-31">31 marzo 2022</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/suspiria.html">Suspiria</a></h3>
+          <p class="card__excerpt">Berlino, autunno 1977: una giovane americana entra in un&#39;accademia di danza dove le insegnanti nascondono qualcosa. Luca Guadagnino carica di Storia e di colpa il classico di…</p>
+          <p class="card__meta"><span>regia di Luca Guadagnino</span><span class="dot" aria-hidden="true"></span><span>2018</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="climax climax gaspar noé horror drammatico 2018 danza sangria lsd compagnia piano sequenza sofia boutella paolo m" data-slug="climax" data-sub="Psicologico" data-year="2018" data-country="Francia" data-director="Gaspar Noé" data-date="2022-02-25" data-title="Climax">
+          <a class="card__media" href="movies/climax.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Psicologico</span>
+            <img src="img/climax_sfondo.webp" alt="Climax" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2022-02-25">25 febbraio 2022</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/climax.html">Climax</a></h3>
+          <p class="card__excerpt">Francia, inverno 1996: una compagnia di ballerini chiude le prove con una festa in un edificio isolato, ma nella sangria c&#39;è dell&#39;LSD. Gaspar Noé firma il suo film più…</p>
+          <p class="card__meta"><span>regia di Gaspar Noé</span><span class="dot" aria-hidden="true"></span><span>2018</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="a quiet place a quiet place john krasinski horror fantascienza 2018 silenzio creature lingua dei segni famiglia emily blunt paolo m" data-slug="a-quiet-place" data-sub="Creature" data-year="2018" data-country="Stati Uniti" data-director="John Krasinski" data-date="2022-01-31" data-title="A Quiet Place">
+          <a class="card__media" href="movies/a-quiet-place.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Creature</span>
+            <img src="img/a_quiet_place_sfondo.webp" alt="A Quiet Place" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2022-01-31">31 gennaio 2022</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/a-quiet-place.html">A Quiet Place</a></h3>
+          <p class="card__excerpt">Creature cieche cacciano seguendo il suono, e una famiglia sopravvive in una fattoria senza mai dire una parola. John Krasinski trasforma una premessa da B-movie in un horror…</p>
+          <p class="card__meta"><span>regia di John Krasinski</span><span class="dot" aria-hidden="true"></span><span>2018</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="annihilation annihilation alex garland fantascienza horror 2018 bagliore shimmer area x jeff vandermeer natalie portman paolo m" data-slug="annihilation" data-sub="Fantascienza horror" data-year="2018" data-country="Stati Uniti" data-director="Alex Garland" data-date="2021-12-31" data-title="Annihilation">
+          <a class="card__media" href="movies/annihilation.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Fantascienza horror</span>
+            <img src="img/annihilation_sfondo.webp" alt="Annihilation" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2021-12-31">31 dicembre 2021</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/annihilation.html">Annihilation</a></h3>
+          <p class="card__excerpt">Dal Bagliore, zona misteriosa che si espande lungo la costa, è tornato vivo solo il marito di Lena. Lei decide di entrarci. Alex Garland firma una fantascienza imperfetta e…</p>
+          <p class="card__meta"><span>regia di Alex Garland</span><span class="dot" aria-hidden="true"></span><span>2018</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="hereditary hereditary ari aster horror drammatico 2018 eredità famiglia lutto paimon modellini a24 toni collette paolo m" data-slug="hereditary" data-sub="Possessione e occulto" data-year="2018" data-country="Stati Uniti" data-director="Ari Aster" data-date="2021-11-29" data-title="Hereditary">
+          <a class="card__media" href="movies/hereditary.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Possessione e occulto</span>
+            <img src="img/hereditary_sfondo.webp" alt="Hereditary" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2021-11-29">29 novembre 2021</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/hereditary.html">Hereditary</a></h3>
+          <p class="card__excerpt">Morta la nonna, una donna piena di segreti, la famiglia Graham comincia a sgretolarsi sotto il peso del lutto. Ari Aster esordisce con un horror rigoroso e implacabile, una…</p>
+          <p class="card__meta"><span>regia di Ari Aster</span><span class="dot" aria-hidden="true"></span><span>2018</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="one cut of the dead kamera o tomeru na! shin&#39;ichirō ueda commedia horror 2017 zombie piano sequenza meta cinema giappone commedia paolo m" data-slug="one-cut-of-the-dead" data-sub="Commedia horror" data-year="2017" data-country="Giappone" data-director="Shin&#39;ichirō Ueda" data-date="2021-10-31" data-title="One Cut of the Dead">
+          <a class="card__media" href="movies/one-cut-of-the-dead.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Commedia horror</span>
+            <img src="img/one_cut_of_the_dead_sfondo.webp" alt="One Cut of the Dead" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2021-10-31">31 ottobre 2021</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/one-cut-of-the-dead.html">One Cut of the Dead</a></h3>
+          <p class="card__excerpt">Un piano sequenza di mezz&#39;ora, una troupe allo sbando, gli zombie che arrivano sul set. Shin&#39;ichirō Ueda firma un film che chiede pazienza e la ripaga con gli interessi: un…</p>
+          <p class="card__meta"><span>regia di Shin&#39;ichirō Ueda</span><span class="dot" aria-hidden="true"></span><span>2017</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="revenge revenge coralie fargeat thriller azione 2017 rape and revenge deserto vendetta matilda lutz paolo m" data-slug="revenge" data-sub="Sopravvivenza" data-year="2017" data-country="Francia" data-director="Coralie Fargeat" data-date="2021-09-28" data-title="Revenge">
+          <a class="card__media" href="movies/revenge.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Sopravvivenza</span>
+            <img src="img/revenge_sfondo.webp" alt="Revenge" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2021-09-28">28 settembre 2021</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/revenge.html">Revenge</a></h3>
+          <p class="card__excerpt">Nel deserto, un weekend segreto con l&#39;amante precipita quando arrivano i suoi amici, e Jen viene lasciata per morta. Coralie Fargeat esordisce con un rape and revenge…</p>
+          <p class="card__meta"><span>regia di Coralie Fargeat</span><span class="dot" aria-hidden="true"></span><span>2017</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="it it andy muschietti horror 2017 it capitolo uno chapter one stephen king pennywise clown derry perdenti bill skarsgard paolo m" data-slug="it" data-sub="Soprannaturale" data-year="2017" data-country="Stati Uniti" data-director="Andy Muschietti" data-date="2021-08-29" data-title="It">
+          <a class="card__media" href="movies/it.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Soprannaturale</span>
+            <img src="img/it_sfondo.webp" alt="It" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2021-08-29">29 agosto 2021</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/it.html">It</a></h3>
+          <p class="card__excerpt">Derry, Maine, estate 1989: i bambini spariscono e sette ragazzini emarginati sono perseguitati da un clown che assume la forma delle loro paure. Andy Muschietti adatta…</p>
+          <p class="card__meta"><span>regia di Andy Muschietti</span><span class="dot" aria-hidden="true"></span><span>2017</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="alien: covenant alien: covenant ridley scott fantascienza horror 2017 alien xenomorfo david androide prometheus michael fassbender paolo m" data-slug="alien-covenant" data-sub="Fantascienza horror" data-year="2017" data-country="Stati Uniti" data-director="Ridley Scott" data-date="2021-07-31" data-title="Alien: Covenant">
+          <a class="card__media" href="movies/alien-covenant.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Fantascienza horror</span>
+            <img src="img/alien_covenant_sfondo.webp" alt="Alien: Covenant" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2021-07-31">31 luglio 2021</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/alien-covenant.html">Alien: Covenant</a></h3>
+          <p class="card__excerpt">Diretta verso un pianeta da colonizzare, l&#39;astronave Covenant devia per seguire una misteriosa trasmissione umana. Ridley Scott firma un prequel squilibrato, debole come…</p>
+          <p class="card__meta"><span>regia di Ridley Scott</span><span class="dot" aria-hidden="true"></span><span>2017</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="it comes at night it comes at night trey edward shults horror drammatico 2017 epidemia contagio famiglia bosco a24 joel edgerton paolo m" data-slug="it-comes-at-night" data-sub="Sopravvivenza" data-year="2017" data-country="Stati Uniti" data-director="Trey Edward Shults" data-date="2021-06-27" data-title="It Comes at Night">
+          <a class="card__media" href="movies/it-comes-at-night.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Sopravvivenza</span>
+            <img src="img/it_comes_at_night_sfondo.webp" alt="It Comes at Night" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2021-06-27">27 giugno 2021</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/it-comes-at-night.html">It Comes at Night</a></h3>
+          <p class="card__excerpt">Fuori, una malattia senza nome ha svuotato il mondo; dentro, una famiglia barricata nel bosco accoglie un&#39;altra famiglia. Trey Edward Shults firma un horror rigoroso sul…</p>
+          <p class="card__meta"><span>regia di Trey Edward Shults</span><span class="dot" aria-hidden="true"></span><span>2017</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="get out get out jordan peele horror thriller 2017 scappa razzismo ipnosi daniel kaluuya paolo m" data-slug="get-out" data-sub="Satira sociale" data-year="2017" data-country="Stati Uniti" data-director="Jordan Peele" data-date="2021-05-29" data-title="Get Out">
+          <a class="card__media" href="movies/get-out.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Satira sociale</span>
+            <img src="img/get_out_sfondo.webp" alt="Get Out" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2021-05-29">29 maggio 2021</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/get-out.html">Get Out</a></h3>
+          <p class="card__excerpt">Un ragazzo afroamericano va a conoscere i genitori, bianchi e progressisti, della fidanzata. Jordan Peele esordisce con un horror che è anche una satira precisa sul razzismo…</p>
+          <p class="card__meta"><span>regia di Jordan Peele</span><span class="dot" aria-hidden="true"></span><span>2017</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="a cure for wellness a cure for wellness gore verbinski horror mistero 2016 la cura dal benessere sanatorio alpi anguille dane dehaan mia goth paolo m" data-slug="a-cure-for-wellness" data-sub="Gotico" data-year="2016" data-country="Stati Uniti" data-director="Gore Verbinski" data-date="2021-04-28" data-title="A Cure for Wellness">
+          <a class="card__media" href="movies/a-cure-for-wellness.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Gotico</span>
+            <img src="img/a_cure_for_wellness_sfondo.webp" alt="A Cure for Wellness" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2021-04-28">28 aprile 2021</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/a-cure-for-wellness.html">A Cure for Wellness</a></h3>
+          <p class="card__excerpt">Un dirigente rampante viene spedito in una clinica termale sulle Alpi svizzere a riprendersi il suo capo, che non vuole più tornare. Gore Verbinski torna al gotico con un…</p>
+          <p class="card__meta"><span>regia di Gore Verbinski</span><span class="dot" aria-hidden="true"></span><span>2016</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="the neon demon the neon demon nicolas winding refn horror thriller 2016 moda los angeles bellezza modelle elle fanning paolo m" data-slug="the-neon-demon" data-sub="Psicologico" data-year="2016" data-country="Stati Uniti" data-director="Nicolas Winding Refn" data-date="2021-03-29" data-title="The Neon Demon">
+          <a class="card__media" href="movies/the-neon-demon.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Psicologico</span>
+            <img src="img/the_neon_demon_sfondo.webp" alt="The Neon Demon" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2021-03-29">29 marzo 2021</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/the-neon-demon.html">The Neon Demon</a></h3>
+          <p class="card__excerpt">Sedici anni, appena arrivata a Los Angeles, Jesse vuole fare la modella e la sua bellezza accende invidie feroci. Nicolas Winding Refn firma un incubo ipnotico sul culto…</p>
+          <p class="card__meta"><span>regia di Nicolas Winding Refn</span><span class="dot" aria-hidden="true"></span><span>2016</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="raw grave julia ducournau horror drammatico 2016 grave cannibalismo sorelle veterinaria body horror garance marillier paolo m" data-slug="raw" data-sub="Cannibali" data-year="2016" data-country="Francia" data-director="Julia Ducournau" data-date="2021-02-23" data-title="Raw">
+          <a class="card__media" href="movies/raw.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Cannibali</span>
+            <img src="img/raw_sfondo.webp" alt="Raw" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2021-02-23">23 febbraio 2021</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/raw.html">Raw</a></h3>
+          <p class="card__excerpt">Vegetariana, Justine entra alla scuola di veterinaria e durante l&#39;iniziazione è costretta a mangiare carne cruda. Julia Ducournau esordisce con un body horror sanguigno ma…</p>
+          <p class="card__meta"><span>regia di Julia Ducournau</span><span class="dot" aria-hidden="true"></span><span>2016</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="train to busan busanhaeng yeon sang-ho horror azione 2016 zombie treno corea padre figlia gong yoo paolo m" data-slug="train-to-busan" data-sub="Infetti" data-year="2016" data-country="Corea del Sud" data-director="Yeon Sang-ho" data-date="2021-01-25" data-title="Train to Busan">
+          <a class="card__media" href="movies/train-to-busan.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Infetti</span>
+            <img src="img/train_to_busan_sfondo.webp" alt="Train to Busan" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2021-01-25">25 gennaio 2021</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/train-to-busan.html">Train to Busan</a></h3>
+          <p class="card__excerpt">Seul, primo mattino: un padre tutto lavoro e la figlia salgono sul treno per Busan, insieme a una ragazza infetta. Yeon Sang-ho firma uno zombie movie d&#39;azione precisissimo e…</p>
+          <p class="card__meta"><span>regia di Yeon Sang-ho</span><span class="dot" aria-hidden="true"></span><span>2016</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="10 cloverfield lane 10 cloverfield lane dan trachtenberg thriller fantascienza 2016 bunker cloverfield alieni john goodman bad robot abrams paolo m" data-slug="10-cloverfield-lane" data-sub="Sopravvivenza" data-year="2016" data-country="Stati Uniti" data-director="Dan Trachtenberg" data-date="2020-12-31" data-title="10 Cloverfield Lane">
+          <a class="card__media" href="movies/10-cloverfield-lane.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Sopravvivenza</span>
+            <img src="img/10_cloverfield_lane_sfondo.webp" alt="10 Cloverfield Lane" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2020-12-31">31 dicembre 2020</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/10-cloverfield-lane.html">10 Cloverfield Lane</a></h3>
+          <p class="card__excerpt">Michelle si risveglia incatenata in un bunker: il padrone di casa giura di averle salvato la vita e che fuori l&#39;aria è contaminata. Dan Trachtenberg esordisce con un thriller…</p>
+          <p class="card__meta"><span>regia di Dan Trachtenberg</span><span class="dot" aria-hidden="true"></span><span>2016</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="bone tomahawk bone tomahawk s. craig zahler western horror 2015 western frontiera trogloditi cannibali kurt russell paolo m" data-slug="bone-tomahawk" data-sub="Sopravvivenza" data-year="2015" data-country="Stati Uniti" data-director="S. Craig Zahler" data-date="2020-11-29" data-title="Bone Tomahawk">
+          <a class="card__media" href="movies/bone-tomahawk.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Sopravvivenza</span>
+            <img src="img/bone_tomahawk_sfondo.webp" alt="Bone Tomahawk" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2020-11-29">29 novembre 2020</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/bone-tomahawk.html">Bone Tomahawk</a></h3>
+          <p class="card__excerpt">Uno sceriffo di frontiera e tre compagni partono per salvare una donna rapita da una tribù di trogloditi cannibali. S. Craig Zahler esordisce con un western ruvido che chiede…</p>
+          <p class="card__meta"><span>regia di S. Craig Zahler</span><span class="dot" aria-hidden="true"></span><span>2015</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="the visit the visit m. night shyamalan horror thriller 2015 found footage nonni vecchiaia blumhouse paolo m" data-slug="the-visit" data-sub="Psicologico" data-year="2015" data-country="Stati Uniti" data-director="M. Night Shyamalan" data-date="2020-10-29" data-title="The Visit">
+          <a class="card__media" href="movies/the-visit.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Psicologico</span>
+            <img src="img/the_visit_sfondo.webp" alt="The Visit" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2020-10-29">29 ottobre 2020</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/the-visit.html">The Visit</a></h3>
+          <p class="card__excerpt">Cosa può andare storto in una settimana dai nonni mai conosciuti, in una fattoria della Pennsylvania? Shyamalan si rimette in carreggiata con un found footage piccolo e…</p>
+          <p class="card__meta"><span>regia di M. Night Shyamalan</span><span class="dot" aria-hidden="true"></span><span>2015</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="green room green room jeremy saulnier thriller horror 2015 punk assedio skinhead anton yelchin patrick stewart paolo m" data-slug="green-room" data-sub="Sopravvivenza" data-year="2015" data-country="Stati Uniti" data-director="Jeremy Saulnier" data-date="2020-09-28" data-title="Green Room">
+          <a class="card__media" href="movies/green-room.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Sopravvivenza</span>
+            <img src="img/green_room_sfondo.webp" alt="Green Room" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2020-09-28">28 settembre 2020</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/green-room.html">Green Room</a></h3>
+          <p class="card__excerpt">Una band punk squattrinata suona davanti a un pubblico di skinhead e assiste a un omicidio di troppo. Jeremy Saulnier ne ricava un assedio secco e cattivissimo, con un…</p>
+          <p class="card__meta"><span>regia di Jeremy Saulnier</span><span class="dot" aria-hidden="true"></span><span>2015</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="the vvitch the vvitch: a new-england folktale robert eggers folk horror drammatico 2015 the witch folk horror streghe puritani black phillip anya taylor-joy paolo m" data-slug="the-vvitch" data-sub="Folk horror" data-year="2015" data-country="Stati Uniti" data-director="Robert Eggers" data-date="2020-08-27" data-title="The VVitch">
+          <a class="card__media" href="movies/the-vvitch.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Folk horror</span>
+            <img src="img/the_vvitch_sfondo.webp" alt="The VVitch" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2020-08-27">27 agosto 2020</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/the-vvitch.html">The VVitch</a></h3>
+          <p class="card__excerpt">New England, anni Trenta del Seicento. Una famiglia puritana bandita dalla comunità si stabilisce ai margini di un bosco, dove qualcosa la aspetta. Robert Eggers esordisce…</p>
+          <p class="card__meta"><span>regia di Robert Eggers</span><span class="dot" aria-hidden="true"></span><span>2015</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="it follows it follows david robert mitchell horror 2014 detroit maledizione adolescenza maika monroe disasterpeace paolo m" data-slug="it-follows" data-sub="Soprannaturale" data-year="2014" data-country="Stati Uniti" data-director="David Robert Mitchell" data-date="2020-07-25" data-title="It Follows">
+          <a class="card__media" href="movies/it-follows.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Soprannaturale</span>
+            <img src="img/it_follows_sfondo.webp" alt="It Follows" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2020-07-25">25 luglio 2020</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/it-follows.html">It Follows</a></h3>
+          <p class="card__excerpt">Dopo una notte con il ragazzo sbagliato, Jay si ritrova addosso qualcosa che la segue camminando, con il volto di chiunque. David Robert Mitchell inventa un mostro nuovo e un…</p>
+          <p class="card__meta"><span>regia di David Robert Mitchell</span><span class="dot" aria-hidden="true"></span><span>2014</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+<article class="card" data-tags="the babadook the babadook jennifer kent horror drammatico 2014 lutto madre figlio libro australia essie davis paolo m" data-slug="the-babadook" data-sub="Psicologico" data-year="2014" data-country="Australia" data-director="Jennifer Kent" data-date="2020-06-27" data-title="The Babadook">
+          <a class="card__media" href="movies/the-babadook.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Psicologico</span>
+            <img src="img/the_babadook_sfondo.webp" alt="The Babadook" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2020-06-27">27 giugno 2020</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="movies/the-babadook.html">The Babadook</a></h3>
+          <p class="card__excerpt">Una madre vedova, un figlio difficile e un libro illustrato che non dovrebbe esistere. Jennifer Kent esordisce con un horror psicologico sul lutto, piccolo nei mezzi e feroce…</p>
+          <p class="card__meta"><span>regia di Jennifer Kent</span><span class="dot" aria-hidden="true"></span><span>2014</span><span class="dot" aria-hidden="true"></span><span>5 min di lettura</span></p>
+        </article>
+
+      </div>
+
+      <p class="no-results" id="noResults" hidden>Nessuna recensione corrisponde alla tua ricerca.</p>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+
+    <div class="site-footer__brand">
+      <a class="logo" href="index.html" aria-label="L'Antro — home">
+        <img class="logo__icon" src="img/logo/logo-64.png" width="32" height="32" alt="">
+        <span class="logo__text"><strong>L'</strong>Antro</span>
+      </a>
+      <p class="site-footer__about">
+        Recensioni di cinema scritte, senza fretta.
+        Un posto buio dove si parla di film per esteso.
+      </p>
+    </div>
+
+    <nav aria-labelledby="f-nav-1">
+      <h2 class="site-footer__title" id="f-nav-1">Esplora</h2>
+      <ul class="site-footer__list">
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="recensioni.html">Recensioni</a></li>
+        <li><a href="archivio.html">Archivio</a></li>
+        <li><a href="registi.html">Registi</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <nav aria-labelledby="f-nav-2">
+      <h2 class="site-footer__title" id="f-nav-2">Ultime recensioni</h2>
+      <ul class="site-footer__list site-footer__list--latest" id="footerLatest">
+        <li><a href="movies/resident-evil.html">Resident Evil <span>2026</span></a></li>
+        <li><a href="movies/backrooms.html">Backrooms <span>2026</span></a></li>
+        <li><a href="movies/hokum.html">Hokum <span>2026</span></a></li>
+        <li><a href="movies/send-help.html">Send Help <span>2026</span></a></li>
+      </ul>
+    </nav>
+
+    <div>
+      <h2 class="site-footer__title">Resta aggiornato</h2>
+      <p class="site-footer__about">Una nuova recensione al mese, nell'ultima settimana del mese.</p>
+      <a class="btn btn--ghost btn--sm" href="feed.xml">
+        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="2.2" fill="currentColor"/><path d="M3 10.5a10.5 10.5 0 0 1 10.5 10.5M3 3.5A17.5 17.5 0 0 1 20.5 21" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        Feed RSS
+      </a>
+    </div>
+
+  </div>
+  <div class="container site-footer__bottom">
+    <p>© <span id="year">2026</span> L'Antro. Testi di Paolo M., tutti i diritti riservati.</p>
+    <p class="site-footer__legal">Locandine e fotogrammi appartengono ai rispettivi aventi diritto e sono riprodotti a scopo di critica e discussione.</p>
+  </div>
+</footer>
+
+
+<button class="to-top" id="toTop" type="button" aria-label="Torna in cima" hidden>
+  <svg width="20" height="20" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+</button>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Recensioni — L'Antro",
+  "url": "https://www.lantro.example/recensioni.html",
+  "inLanguage": "it-IT",
+  "mainEntity": {
+    "@type": "ItemList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "url": "https://www.lantro.example/movies/resident-evil.html",
+        "name": "Resident Evil"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "url": "https://www.lantro.example/movies/backrooms.html",
+        "name": "Backrooms"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "url": "https://www.lantro.example/movies/hokum.html",
+        "name": "Hokum"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "url": "https://www.lantro.example/movies/send-help.html",
+        "name": "Send Help"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "url": "https://www.lantro.example/movies/28-years-later-the-bone-temple.html",
+        "name": "28 Years Later: The Bone Temple"
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "url": "https://www.lantro.example/movies/keeper.html",
+        "name": "Keeper"
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "url": "https://www.lantro.example/movies/obsession.html",
+        "name": "Obsession"
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "url": "https://www.lantro.example/movies/frankenstein.html",
+        "name": "Frankenstein"
+      },
+      {
+        "@type": "ListItem",
+        "position": 9,
+        "url": "https://www.lantro.example/movies/weapons.html",
+        "name": "Weapons"
+      },
+      {
+        "@type": "ListItem",
+        "position": 10,
+        "url": "https://www.lantro.example/movies/28-years-later.html",
+        "name": "28 Years Later"
+      },
+      {
+        "@type": "ListItem",
+        "position": 11,
+        "url": "https://www.lantro.example/movies/bring-her-back.html",
+        "name": "Bring Her Back"
+      },
+      {
+        "@type": "ListItem",
+        "position": 12,
+        "url": "https://www.lantro.example/movies/dangerous-animals.html",
+        "name": "Dangerous Animals"
+      },
+      {
+        "@type": "ListItem",
+        "position": 13,
+        "url": "https://www.lantro.example/movies/sinners.html",
+        "name": "Sinners"
+      },
+      {
+        "@type": "ListItem",
+        "position": 14,
+        "url": "https://www.lantro.example/movies/together.html",
+        "name": "Together"
+      },
+      {
+        "@type": "ListItem",
+        "position": 15,
+        "url": "https://www.lantro.example/movies/the-ugly-stepsister.html",
+        "name": "The Ugly Stepsister"
+      },
+      {
+        "@type": "ListItem",
+        "position": 16,
+        "url": "https://www.lantro.example/movies/wolf-man.html",
+        "name": "Wolf Man"
+      },
+      {
+        "@type": "ListItem",
+        "position": 17,
+        "url": "https://www.lantro.example/movies/nosferatu.html",
+        "name": "Nosferatu"
+      },
+      {
+        "@type": "ListItem",
+        "position": 18,
+        "url": "https://www.lantro.example/movies/alien-romulus.html",
+        "name": "Alien: Romulus"
+      },
+      {
+        "@type": "ListItem",
+        "position": 19,
+        "url": "https://www.lantro.example/movies/longlegs.html",
+        "name": "Longlegs"
+      },
+      {
+        "@type": "ListItem",
+        "position": 20,
+        "url": "https://www.lantro.example/movies/maxxxine.html",
+        "name": "MaXXXine"
+      },
+      {
+        "@type": "ListItem",
+        "position": 21,
+        "url": "https://www.lantro.example/movies/the-substance.html",
+        "name": "The Substance"
+      },
+      {
+        "@type": "ListItem",
+        "position": 22,
+        "url": "https://www.lantro.example/movies/oddity.html",
+        "name": "Oddity"
+      },
+      {
+        "@type": "ListItem",
+        "position": 23,
+        "url": "https://www.lantro.example/movies/presence.html",
+        "name": "Presence"
+      },
+      {
+        "@type": "ListItem",
+        "position": 24,
+        "url": "https://www.lantro.example/movies/strange-darling.html",
+        "name": "Strange Darling"
+      },
+      {
+        "@type": "ListItem",
+        "position": 25,
+        "url": "https://www.lantro.example/movies/when-evil-lurks.html",
+        "name": "When Evil Lurks"
+      },
+      {
+        "@type": "ListItem",
+        "position": 26,
+        "url": "https://www.lantro.example/movies/the-boogeyman.html",
+        "name": "The Boogeyman"
+      },
+      {
+        "@type": "ListItem",
+        "position": 27,
+        "url": "https://www.lantro.example/movies/late-night-with-the-devil.html",
+        "name": "Late Night with the Devil"
+      },
+      {
+        "@type": "ListItem",
+        "position": 28,
+        "url": "https://www.lantro.example/movies/infinity-pool.html",
+        "name": "Infinity Pool"
+      },
+      {
+        "@type": "ListItem",
+        "position": 29,
+        "url": "https://www.lantro.example/movies/talk-to-me.html",
+        "name": "Talk to Me"
+      },
+      {
+        "@type": "ListItem",
+        "position": 30,
+        "url": "https://www.lantro.example/movies/smile.html",
+        "name": "Smile"
+      },
+      {
+        "@type": "ListItem",
+        "position": 31,
+        "url": "https://www.lantro.example/movies/the-menu.html",
+        "name": "The Menu"
+      },
+      {
+        "@type": "ListItem",
+        "position": 32,
+        "url": "https://www.lantro.example/movies/pearl.html",
+        "name": "Pearl"
+      },
+      {
+        "@type": "ListItem",
+        "position": 33,
+        "url": "https://www.lantro.example/movies/bones-and-all.html",
+        "name": "Bones and All"
+      },
+      {
+        "@type": "ListItem",
+        "position": 34,
+        "url": "https://www.lantro.example/movies/barbarian.html",
+        "name": "Barbarian"
+      },
+      {
+        "@type": "ListItem",
+        "position": 35,
+        "url": "https://www.lantro.example/movies/crimes-of-the-future.html",
+        "name": "Crimes of the Future"
+      },
+      {
+        "@type": "ListItem",
+        "position": 36,
+        "url": "https://www.lantro.example/movies/men.html",
+        "name": "Men"
+      },
+      {
+        "@type": "ListItem",
+        "position": 37,
+        "url": "https://www.lantro.example/movies/x.html",
+        "name": "X"
+      },
+      {
+        "@type": "ListItem",
+        "position": 38,
+        "url": "https://www.lantro.example/movies/speak-no-evil.html",
+        "name": "Speak No Evil"
+      },
+      {
+        "@type": "ListItem",
+        "position": 39,
+        "url": "https://www.lantro.example/movies/watcher.html",
+        "name": "Watcher"
+      },
+      {
+        "@type": "ListItem",
+        "position": 40,
+        "url": "https://www.lantro.example/movies/fresh.html",
+        "name": "Fresh"
+      },
+      {
+        "@type": "ListItem",
+        "position": 41,
+        "url": "https://www.lantro.example/movies/the-house.html",
+        "name": "The House"
+      },
+      {
+        "@type": "ListItem",
+        "position": 42,
+        "url": "https://www.lantro.example/movies/scream.html",
+        "name": "Scream"
+      },
+      {
+        "@type": "ListItem",
+        "position": 43,
+        "url": "https://www.lantro.example/movies/last-night-in-soho.html",
+        "name": "Last Night in Soho"
+      },
+      {
+        "@type": "ListItem",
+        "position": 44,
+        "url": "https://www.lantro.example/movies/candyman.html",
+        "name": "Candyman"
+      },
+      {
+        "@type": "ListItem",
+        "position": 45,
+        "url": "https://www.lantro.example/movies/mad-god.html",
+        "name": "Mad God"
+      },
+      {
+        "@type": "ListItem",
+        "position": 46,
+        "url": "https://www.lantro.example/movies/titane.html",
+        "name": "Titane"
+      },
+      {
+        "@type": "ListItem",
+        "position": 47,
+        "url": "https://www.lantro.example/movies/the-sadness.html",
+        "name": "The Sadness"
+      },
+      {
+        "@type": "ListItem",
+        "position": 48,
+        "url": "https://www.lantro.example/movies/run.html",
+        "name": "Run"
+      },
+      {
+        "@type": "ListItem",
+        "position": 49,
+        "url": "https://www.lantro.example/movies/the-invisible-man.html",
+        "name": "The Invisible Man"
+      },
+      {
+        "@type": "ListItem",
+        "position": 50,
+        "url": "https://www.lantro.example/movies/gretel-e-hansel.html",
+        "name": "Gretel e Hansel"
+      },
+      {
+        "@type": "ListItem",
+        "position": 51,
+        "url": "https://www.lantro.example/movies/color-out-of-space.html",
+        "name": "Color Out of Space"
+      },
+      {
+        "@type": "ListItem",
+        "position": 52,
+        "url": "https://www.lantro.example/movies/bliss.html",
+        "name": "Bliss"
+      },
+      {
+        "@type": "ListItem",
+        "position": 53,
+        "url": "https://www.lantro.example/movies/scary-stories-to-tell-in-the-dark.html",
+        "name": "Scary Stories to Tell in the Dark"
+      },
+      {
+        "@type": "ListItem",
+        "position": 54,
+        "url": "https://www.lantro.example/movies/midsommar.html",
+        "name": "Midsommar"
+      },
+      {
+        "@type": "ListItem",
+        "position": 55,
+        "url": "https://www.lantro.example/movies/the-lighthouse.html",
+        "name": "The Lighthouse"
+      },
+      {
+        "@type": "ListItem",
+        "position": 56,
+        "url": "https://www.lantro.example/movies/us.html",
+        "name": "Us"
+      },
+      {
+        "@type": "ListItem",
+        "position": 57,
+        "url": "https://www.lantro.example/movies/suspiria.html",
+        "name": "Suspiria"
+      },
+      {
+        "@type": "ListItem",
+        "position": 58,
+        "url": "https://www.lantro.example/movies/climax.html",
+        "name": "Climax"
+      },
+      {
+        "@type": "ListItem",
+        "position": 59,
+        "url": "https://www.lantro.example/movies/a-quiet-place.html",
+        "name": "A Quiet Place"
+      },
+      {
+        "@type": "ListItem",
+        "position": 60,
+        "url": "https://www.lantro.example/movies/annihilation.html",
+        "name": "Annihilation"
+      },
+      {
+        "@type": "ListItem",
+        "position": 61,
+        "url": "https://www.lantro.example/movies/hereditary.html",
+        "name": "Hereditary"
+      },
+      {
+        "@type": "ListItem",
+        "position": 62,
+        "url": "https://www.lantro.example/movies/one-cut-of-the-dead.html",
+        "name": "One Cut of the Dead"
+      },
+      {
+        "@type": "ListItem",
+        "position": 63,
+        "url": "https://www.lantro.example/movies/revenge.html",
+        "name": "Revenge"
+      },
+      {
+        "@type": "ListItem",
+        "position": 64,
+        "url": "https://www.lantro.example/movies/it.html",
+        "name": "It"
+      },
+      {
+        "@type": "ListItem",
+        "position": 65,
+        "url": "https://www.lantro.example/movies/alien-covenant.html",
+        "name": "Alien: Covenant"
+      },
+      {
+        "@type": "ListItem",
+        "position": 66,
+        "url": "https://www.lantro.example/movies/it-comes-at-night.html",
+        "name": "It Comes at Night"
+      },
+      {
+        "@type": "ListItem",
+        "position": 67,
+        "url": "https://www.lantro.example/movies/get-out.html",
+        "name": "Get Out"
+      },
+      {
+        "@type": "ListItem",
+        "position": 68,
+        "url": "https://www.lantro.example/movies/a-cure-for-wellness.html",
+        "name": "A Cure for Wellness"
+      },
+      {
+        "@type": "ListItem",
+        "position": 69,
+        "url": "https://www.lantro.example/movies/the-neon-demon.html",
+        "name": "The Neon Demon"
+      },
+      {
+        "@type": "ListItem",
+        "position": 70,
+        "url": "https://www.lantro.example/movies/raw.html",
+        "name": "Raw"
+      },
+      {
+        "@type": "ListItem",
+        "position": 71,
+        "url": "https://www.lantro.example/movies/train-to-busan.html",
+        "name": "Train to Busan"
+      },
+      {
+        "@type": "ListItem",
+        "position": 72,
+        "url": "https://www.lantro.example/movies/10-cloverfield-lane.html",
+        "name": "10 Cloverfield Lane"
+      },
+      {
+        "@type": "ListItem",
+        "position": 73,
+        "url": "https://www.lantro.example/movies/bone-tomahawk.html",
+        "name": "Bone Tomahawk"
+      },
+      {
+        "@type": "ListItem",
+        "position": 74,
+        "url": "https://www.lantro.example/movies/the-visit.html",
+        "name": "The Visit"
+      },
+      {
+        "@type": "ListItem",
+        "position": 75,
+        "url": "https://www.lantro.example/movies/green-room.html",
+        "name": "Green Room"
+      },
+      {
+        "@type": "ListItem",
+        "position": 76,
+        "url": "https://www.lantro.example/movies/the-vvitch.html",
+        "name": "The VVitch"
+      },
+      {
+        "@type": "ListItem",
+        "position": 77,
+        "url": "https://www.lantro.example/movies/it-follows.html",
+        "name": "It Follows"
+      },
+      {
+        "@type": "ListItem",
+        "position": 78,
+        "url": "https://www.lantro.example/movies/the-babadook.html",
+        "name": "The Babadook"
+      }
+    ]
+  }
+}
+</script>
+
+
+<script src="assets/js/catalog.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

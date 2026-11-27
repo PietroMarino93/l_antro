@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+
+<title>X — L&#x27;Antro</title>
+<meta name="description" content="Recensione di X (2022) di Ti West: Texas, 1979. Una troupe a luci rosse affitta un capanno in una fattoria isolata, all&#39;insaputa dei due anziani proprietari. Ti West incrocia porno e slasher con…">
+<link rel="canonical" href="https://www.lantro.example/movies/x.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="L'Antro">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="X — L&#x27;Antro">
+<meta property="og:description" content="Recensione di X (2022) di Ti West: Texas, 1979. Una troupe a luci rosse affitta un capanno in una fattoria isolata, all&#39;insaputa dei due anziani proprietari. Ti West incrocia porno e slasher con…">
+<meta property="og:image" content="https://www.lantro.example/img/x_sfondo.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="32x32" href="../img/logo/logo-32.png">
+<link rel="apple-touch-icon" href="../img/logo/logo-180.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="L&#x27;Antro — Recensioni" href="../feed.xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap">
+
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Salta al contenuto</a>
+
+<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-camera" viewBox="0 0 32 24">
+    <rect x="0" y="2" width="21" height="20" rx="3" fill="currentColor"/>
+    <path d="M23 10l9-6v16l-9-6z" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-close" viewBox="0 0 24 24">
+    <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24">
+    <path d="M4 20l1-4.5L15.5 5A2.1 2.1 0 0 1 18.5 8L8 18.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24">
+    <path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24">
+    <path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24">
+    <path d="M9 4H4v5M15 4h5v5M15 20h5v-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+
+<!-- ============ HEADER ============ -->
+<header class="site-header is-solid" id="header">
+  <div class="container site-header__inner">
+
+    <a class="logo" href="../index.html" aria-label="L'Antro — home">
+      <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+      <span class="logo__text"><strong>L'</strong>Antro</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigazione principale">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="../index.html#home">Home</a></li>
+        <li><a class="nav__link is-active" href="../recensioni.html" aria-current="page">Recensioni</a></li>
+        <li><a class="nav__link" href="../archivio.html">Archivio</a></li>
+        <li><a class="nav__link" href="../registi.html">Registi</a></li>
+        <li><a class="nav__link" href="../gallery.html">Gallery</a></li>
+        <li><a class="nav__link" href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <button class="icon-btn" id="searchToggle" type="button"
+              aria-label="Apri la ricerca" aria-expanded="false" aria-controls="searchPanel">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"></use></svg>
+      </button>
+      <button class="burger" id="burger" type="button"
+              aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Pannello di ricerca -->
+  <div class="search-panel" id="searchPanel" hidden>
+    <div class="container search-panel__inner">
+      <form class="search-form" role="search" id="searchForm" method="get" action="../recensioni.html">
+        <svg class="search-form__icon" width="20" height="20" aria-hidden="true"><use href="#i-search"></use></svg>
+        <label class="visually-hidden" for="searchInput">Cerca una recensione</label>
+        <input class="search-form__input" id="searchInput" name="q" type="search"
+               placeholder="Cerca un film, un regista, un genere…" autocomplete="off">
+        <button class="icon-btn search-form__close" id="searchClose" type="button" aria-label="Chiudi la ricerca">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </form>
+      <p class="search-panel__hint" id="searchStatus" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</header>
+<div class="read-progress" id="readProgress" aria-hidden="true"><span></span></div>
+
+<main id="main">
+<article class="article">
+
+  <!-- ---------- Testata ---------- -->
+  <header class="article__head">
+    <div class="container article__head-inner">
+      <nav class="crumbs" aria-label="Percorso">
+        <a href="../index.html">Home</a> <span aria-hidden="true">/</span>
+        <a href="../recensioni.html">Recensioni</a> <span aria-hidden="true">/</span>
+        <span aria-current="page">X</span>
+      </nav>
+      <p class="badge badge--static">Slasher</p>
+      <h1 class="article__title">X</h1>
+      <p class="article__standfirst">
+        Texas, 1979. Una troupe a luci rosse affitta un capanno in una fattoria isolata, all&#39;insaputa dei due anziani proprietari. Ti West incrocia porno e slasher con rigore filologico e qualche citazione di troppo, e regala a Mia Goth un doppio ruolo memorabile.
+      </p>
+      <p class="article__meta">
+        <span class="meta-item">
+          <svg class="ico-red" width="18" height="18" aria-hidden="true"><use href="#i-pen"></use></svg>
+          di <strong>Paolo M.</strong>
+        </span>
+        <span class="dot" aria-hidden="true"></span>
+        <time datetime="2023-11-27">27 novembre 2023</time>
+        <span class="dot" aria-hidden="true"></span>
+        <span class="meta-item">6 min di lettura</span>
+      </p>
+      <div class="share" role="group" aria-label="Condividi la recensione">
+        <span class="share__label">Condividi</span>
+        <a class="share__btn" data-share="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="share__btn" data-share="x" href="#" target="_blank" rel="noopener">X</a>
+        <a class="share__btn" data-share="facebook" href="#" target="_blank" rel="noopener">Facebook</a>
+        <button class="share__btn" data-share="copy" type="button">Copia link</button>
+      </div>
+    </div>
+  </header>
+  <figure class="article__hero" style="background-image:url('../img/x_sfondo.webp')">
+    <img src="../img/x_sfondo.webp"
+         alt="X (Ti West, 2022)" width="1280" height="720" fetchpriority="high" decoding="async">
+  </figure>
+
+  <!-- ---------- Corpo ---------- -->
+  <div class="container article__layout">
+
+    <div class="article__body">
+<p>X si apre con un'inquadratura nell'inquadratura. Le porte di un fienile si spalancano su un'aia del Texas rurale, e il formato stretto dell'immagine, incorniciato dai battenti, si allarga a poco a poco fino a riempire lo schermo: un'auto dello sceriffo, agenti che si aggirano tra i cadaveri, un corpo coperto da un lenzuolo, una macchina da presa abbandonata. Poi si torna indietro di un giorno. È un attacco che dichiara subito le intenzioni di Ti West, regista cresciuto a pane e anni Settanta (The House of the Devil, The Innkeepers) e qui alle prese con il suo progetto più ambizioso: un horror del 2022, prodotto da A24, ambientato nel 1979 e girato come se fosse stato fatto nel 1979, che mescola due generi poveri e spesso imparentati, il porno a basso costo e lo slasher di campagna. In Italia è uscito con un sottotitolo, A Sexy Horror Story, che ha il pregio della sincerità e il difetto di non dire niente di quello che c'è davvero in gioco.</p>
+<figure class="article__figure">
+<img src="../img/x_01.webp" alt="Bobby-Lynne esce dal Bayou Burlesque con la valigia rossa in mano, sotto un murale di…" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>Bobby-Lynne (Brittany Snow) esce dal Bayou Burlesque con la valigia rossa: il viaggio della troupe comincia da un locale topless.</figcaption>
+</figure>
+<p>Siamo a Houston. Wayne (Martin Henderson), produttore improvvisato e gestore di locali notturni, ha un'idea per fare soldi in fretta: girare un film a luci rosse, intitolato The Farmer's Daughters, e cavalcare la nascente diffusione dell'home video. Con lui ci sono la fidanzata Maxine (Mia Goth), che ha una fame di successo quasi feroce e un mantra che ripete allo specchio, &quot;non accetterò una vita che non merito&quot;; Bobby-Lynne (Brittany Snow), spogliarellista esuberante e disinibita; Jackson Hole (Kid Cudi), reduce del Vietnam e attore del film. Dietro la macchina da presa c'è RJ (Owen Campbell), studente di cinema convinto di poter fare del porno un'opera d'autore, accompagnato dalla fidanzata Lorraine (Jenna Ortega), timida e un po' bigotta, addetta al microfono. Caricano tutto su un furgone e partono verso la campagna, dove Wayne ha affittato una dependance in una fattoria isolata, senza dire ai proprietari che cosa intendono girarci.</p>
+<figure class="article__figure article__figure--wide">
+<img src="../img/x_02.webp" alt="La troupe al completo attraversa l&#x27;erba alta con valigie, cinepresa e chitarra, davanti…" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>La troupe di The Farmer&#x27;s Daughters attraversa l&#x27;erba alta davanti al fienile rosso, con valigie, cinepresa e chitarra.</figcaption>
+</figure>
+<p>I proprietari sono due anziani, Howard (Stephen Ure) e la moglie Pearl. Howard li accoglie con un fucile spianato e una diffidenza che non si scioglie; Pearl, invece, li osserva. È interpretata da Mia Goth sotto un pesante trucco prostetico, e il doppio ruolo non è un vezzo: Pearl guarda Maxine e vede se stessa giovane, il corpo che aveva, il desiderio che nessuno ha più voglia di soddisfare. Il film costruisce questo rispecchiamento con pazienza, alternando le riprese del film porno, girate da RJ in una camera da letto con un'ironia quasi tenera, alle scene della vecchia coppia in casa: Howard ha il cuore malandato e non può più fare l'amore, Pearl si aggira inquieta per le stanze. Il montaggio, che in più di un punto lavora per raccordi tra le due situazioni, costruisce un discorso sul corpo che invecchia e sul desiderio che non invecchia affatto, e lo fa con una precisione che non ti aspetteresti da un film che si annuncia, appunto, come &quot;sexy horror&quot;.</p>
+<figure class="article__figure">
+<img src="../img/x_03.webp" alt="Pearl, i capelli bianchi in disordine e lo sguardo basso, controluce tra gli alberi" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>Pearl, l&#x27;anziana padrona della fattoria, è interpretata da Mia Goth sotto un pesante trucco prostetico.</figcaption>
+</figure>
+<p>La tensione sale per piccoli gradi. Maxine si allontana per fare il bagno nello stagno della fattoria, mentre un alligatore scivola silenzioso nell'acqua verso di lei e Pearl, dal pontile, la osserva senza dire nulla; è una delle sequenze più riuscite del film, girata dall'alto, con la geometria del corpo che galleggia e dell'animale che si avvicina, e si risolve senza spargimenti di sangue, ma con la sensazione netta che il pericolo sia stato soltanto rinviato. Intanto la troupe litiga: Lorraine, scandalizzata all'inizio, decide di partecipare anche lei alle riprese, e RJ, che si professava artista senza pregiudizi, scopre di non sopportarlo. Più tardi Pearl si introduce nella stanza di Maxine e si stende accanto a lei, accarezzandola nel sonno. In sottofondo, nella casa degli anziani, la televisione trasmette le prediche di un telepredicatore che tuona contro il peccato della carne.</p>
+<figure class="article__figure">
+<img src="../img/x_04.webp" alt="Il volto di Maxine (Mia Goth) affiora dall&#x27;acqua scura dello stagno, il trucco azzurro…" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>Il volto di Maxine (Mia Goth) affiora dall&#x27;acqua scura dello stagno, il trucco azzurro come unica nota di colore.</figcaption>
+</figure>
+<details class="spoiler">
+<summary class="spoiler__summary">
+<span class="spoiler__icon" aria-hidden="true">!</span>
+<span class="spoiler__text">
+<strong>La seconda parte contiene spoiler</strong>
+<small>Da qui in avanti si rivela il finale. Tocca per continuare a leggere.</small>
+</span>
+</summary>
+<div class="spoiler__body">
+<p>Nella notte RJ, deluso e geloso, decide di andarsene con il furgone. Pearl lo raggiunge, gli si offre, e quando lui la respinge lo uccide a coltellate. È la prima morte, e da lì il film cambia pelle: West abbandona i toni dell'attesa e accelera dentro i codici dello slasher, con una ferocia che fa pensare inevitabilmente a Non aprite quella porta di Tobe Hooper, ambientato nello stesso Texas pochi anni prima. Uno dopo l'altro i membri della troupe vengono eliminati dalla coppia di anziani, tra il fienile, lo stagno e la cantina della casa: Wayne con un forcone, Bobby-Lynne spinta in acqua e lasciata all'alligatore, Jackson freddato dal fucile di Howard. Lorraine, che si era avventurata a cercare gli altri, finisce intrappolata nello scantinato, dove scopre i resti di chi era passato da quelle parti prima di loro.</p>
+<figure class="article__figure article__figure--wide">
+<img src="../img/x_05.webp" alt="Lorraine (Jenna Ortega) schiacciata contro le assi di legno, la mano coperta di sangue e…" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>Lorraine (Jenna Ortega), la timida addetta al microfono, urla con la mano coperta di sangue contro le assi di legno.</figcaption>
+</figure>
+<p>Resta Maxine. Howard e Pearl, eccitati dalla violenza, fanno l'amore per la prima volta dopo anni, e la ragazza ne approfitta per tentare la fuga. Quando Howard la raggiunge e le punta contro il fucile, il cuore dell'uomo cede; Pearl spara, manca il colpo, cade a terra rompendosi l'anca. Maxine sale sul pick-up, si ferma, guarda la vecchia che le grida il proprio disprezzo e le schiaccia la testa con la ruota. Poi riparte, ripetendo il suo mantra. Il giorno dopo la polizia arriva sulla scena che avevamo visto all'inizio, e la televisione rivela il dettaglio che chiude il cerchio: il telepredicatore che tuonava contro il peccato è il padre di Maxine, che dalla sua casa paterna era scappata anni prima. Lo sceriffo, trovata la cinepresa, commenta che a quanto pare quei ragazzi stavano girando un film dell'orrore.</p>
+<p>Il punto è che X sa perfettamente che cosa vuole essere, e sa anche come dirlo. Ti West parte da una premessa da B-movie (la troupe a luci rosse, la fattoria isolata, i vecchi assassini) e la tratta con un rispetto filologico per il cinema da cui proviene, ma senza imbalsamarlo: la grana della pellicola, le carrellate lente, il montaggio che alterna e mette in rima le scene, persino l'uso dello split screen, sono strumenti di racconto e non semplici citazioni da cinefilo. Va da sé che il rischio era quello del giocattolo per appassionati, e in parte il film ci cade: certi omaggi (Psycho, Hooper, il cinema di exploitation anni Settanta) sono esibiti con una compiacenza che strizza l'occhio più del necessario, e lo slasher dell'ultima mezz'ora, per quanto efficace, è meno originale del lungo prologo che lo prepara. Detto questo, l'intuizione centrale è notevole e va presa sul serio: mettere nello stesso spazio il porno e l'horror, i due generi del corpo per eccellenza, e far scontrare due modi di vivere il desiderio, quello di chi ha la giovinezza e la usa come merce e quello di chi l'ha persa e non si rassegna. Pearl è un mostro, certo, ma il film non la tratta mai come una macchietta, e anzi le concede una dignità ferita che la rende più perturbante di qualunque assassino mascherato; e Mia Goth, che regge entrambi i ruoli, costruisce tra Maxine e Pearl un gioco di specchi che è il vero cuore del film, tanto che West ha sentito il bisogno di dedicare alla vecchia un prequel, Pearl, girato subito dopo e uscito nello stesso anno. A mio parere il limite del film sta nel suo moralismo rovesciato: tanto il telepredicatore condanna la carne, tanto X la assolve, e la sovrapposizione tra Maxine e il padre, rivelata in extremis, arriva più come una battuta d'autore che come una scoperta. Ma il disegno generale tiene, e tiene bene. Torniamo a bomba, alle porte del fienile che si aprono nella prima scena: West ci mostra subito il dopo, i cadaveri, la cinepresa abbandonata, e poi ci chiede di guardare il prima. Il suo è un cinema che sa di essere un dispositivo, e non se ne vergogna. Avercene.</p>
+</div>
+</details>
+
+      <p class="article__signature">— P. M.</p>
+    </div>
+
+    <!-- ---------- Colonna laterale ---------- -->
+    <aside class="article__aside">
+      <figure class="aside-poster">
+        <img src="../img/x_poster.webp" alt="Locandina di X" width="780" height="1170" decoding="async">
+        <figcaption>Locandina ufficiale</figcaption>
+      </figure>
+      <div class="article__aside-sticky">
+      <div class="filmcard">
+        <h2 class="filmcard__title">La scheda</h2>
+        <dl class="filmcard__list">
+          <dt>Titolo</dt><dd>X</dd>
+          <dt>Regia</dt><dd>Ti West</dd>
+          <dt>Sceneggiatura</dt><dd>Ti West</dd>
+          <dt>Anno</dt><dd>2022</dd>
+          <dt>Durata</dt><dd><time datetime="PT105M">105 min</time></dd>
+          <dt>Genere</dt><dd>Horror, Slasher</dd>
+          <dt>Paese</dt><dd>Stati Uniti</dd>
+          <dt>Cast</dt><dd>Mia Goth, Jenna Ortega, Brittany Snow, Kid Cudi, Martin Henderson, Owen Campbell, Stephen Ure, Simon Prast</dd>
+          <dt>Musiche</dt><dd>Tyler Bates, Chelsea Wolfe</dd>
+          <dt>Fotografia</dt><dd>Eliot Rockett</dd>
+          <dt>Uscita</dt><dd><time datetime="2022-03-18">18 marzo 2022</time> (USA)</dd>
+        </dl>
+      </div>
+
+      <div class="authorcard">
+        <img class="authorcard__avatar" src="../img/autori/paolo-m.webp" alt="" width="58" height="58" loading="lazy" decoding="async">
+        <div>
+          <p class="authorcard__name">Paolo M.</p>
+          <p class="authorcard__bio">
+            Fondatore e unico autore de L'Antro. Appassionato di cinema horror, scrive per capire come funziona la paura e cosa racconta di noi.
+            <a href="../autori.html">Chi siamo</a>
+          </p>
+        </div>
+      </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ---------- Precedente / successiva ---------- -->
+  <nav class="container postnav" aria-label="Recensioni vicine">
+    <a class="postnav__link postnav__link--prev" href="speak-no-evil.html">
+      <img src="../img/speak_no_evil_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>← Recensione precedente</small><strong>Speak No Evil</strong></span>
+    </a>
+    <a class="postnav__link postnav__link--next" href="men.html">
+      <img src="../img/men_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>Recensione successiva →</small><strong>Men</strong></span>
+    </a>
+  </nav>
+
+  <!-- ---------- Correlate ---------- -->
+  <section class="section" aria-labelledby="related-title">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="related-title">Continua a leggere</h2>
+          <p class="section__sub">Tre recensioni dall'archivio, a partire da quelle dello stesso regista.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="../recensioni.html">
+          Tutte le recensioni
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <div class="grid" id="relatedGrid">
+<article class="card">
+          <a class="card__media" href="pearl.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Slasher</span>
+            <img src="../img/pearl_sfondo.webp" alt="Pearl" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2024-04-27">27 aprile 2024</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="pearl.html">Pearl</a></h3>
+          <p class="card__meta"><span>regia di Ti West</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+<article class="card">
+          <a class="card__media" href="maxxxine.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Slasher</span>
+            <img src="../img/maxxxine_sfondo.webp" alt="MaXXXine" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2025-04-27">27 aprile 2025</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="maxxxine.html">MaXXXine</a></h3>
+          <p class="card__meta"><span>regia di Ti West</span><span class="dot" aria-hidden="true"></span><span>2024</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card">
+          <a class="card__media" href="scream.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Slasher</span>
+            <img src="../img/scream_sfondo.webp" alt="Scream" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2023-06-29">29 giugno 2023</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="scream.html">Scream</a></h3>
+          <p class="card__meta"><span>regia di Matt Bettinelli-Olpin, Tyler Gillett</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</article>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+
+    <div class="site-footer__brand">
+      <a class="logo" href="../index.html" aria-label="L'Antro — home">
+        <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+        <span class="logo__text"><strong>L'</strong>Antro</span>
+      </a>
+      <p class="site-footer__about">
+        Recensioni di cinema scritte, senza fretta.
+        Un posto buio dove si parla di film per esteso.
+      </p>
+    </div>
+
+    <nav aria-labelledby="f-nav-1">
+      <h2 class="site-footer__title" id="f-nav-1">Esplora</h2>
+      <ul class="site-footer__list">
+        <li><a href="../index.html#home">Home</a></li>
+        <li><a href="../recensioni.html">Recensioni</a></li>
+        <li><a href="../archivio.html">Archivio</a></li>
+        <li><a href="../registi.html">Registi</a></li>
+        <li><a href="../gallery.html">Gallery</a></li>
+        <li><a href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <nav aria-labelledby="f-nav-2">
+      <h2 class="site-footer__title" id="f-nav-2">Ultime recensioni</h2>
+      <ul class="site-footer__list site-footer__list--latest" id="footerLatest">
+        <li><a href="../movies/resident-evil.html">Resident Evil <span>2026</span></a></li>
+        <li><a href="../movies/backrooms.html">Backrooms <span>2026</span></a></li>
+        <li><a href="../movies/hokum.html">Hokum <span>2026</span></a></li>
+        <li><a href="../movies/send-help.html">Send Help <span>2026</span></a></li>
+      </ul>
+    </nav>
+
+    <div>
+      <h2 class="site-footer__title">Resta aggiornato</h2>
+      <p class="site-footer__about">Una nuova recensione al mese, nell'ultima settimana del mese.</p>
+      <a class="btn btn--ghost btn--sm" href="../feed.xml">
+        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="2.2" fill="currentColor"/><path d="M3 10.5a10.5 10.5 0 0 1 10.5 10.5M3 3.5A17.5 17.5 0 0 1 20.5 21" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        Feed RSS
+      </a>
+    </div>
+
+  </div>
+  <div class="container site-footer__bottom">
+    <p>© <span id="year">2026</span> L'Antro. Testi di Paolo M., tutti i diritti riservati.</p>
+    <p class="site-footer__legal">Locandine e fotogrammi appartengono ai rispettivi aventi diritto e sono riprodotti a scopo di critica e discussione.</p>
+  </div>
+</footer>
+
+
+<button class="to-top" id="toTop" type="button" aria-label="Torna in cima" hidden>
+  <svg width="20" height="20" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "X",
+  "description": "Recensione di X (2022) di Ti West: Texas, 1979. Una troupe a luci rosse affitta un capanno in una fattoria isolata, all'insaputa dei due anziani proprietari. Ti West incrocia porno e slasher con…",
+  "inLanguage": "it-IT",
+  "datePublished": "2023-11-27",
+  "dateModified": "2023-11-27",
+  "image": "https://www.lantro.example/img/x_sfondo.webp",
+  "author": {
+    "@type": "Person",
+    "name": "Paolo M."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "L'Antro"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.lantro.example/movies/x.html"
+  },
+  "isPartOf": {
+    "@type": "Blog",
+    "@id": "https://www.lantro.example/#blog"
+  },
+  "about": {
+    "@type": "Movie",
+    "name": "X",
+    "dateCreated": "2022",
+    "duration": "PT105M",
+    "genre": [
+      "Horror",
+      "Slasher"
+    ],
+    "director": {
+      "@type": "Person",
+      "name": "Ti West"
+    },
+    "actor": [
+      {
+        "@type": "Person",
+        "name": "Mia Goth"
+      },
+      {
+        "@type": "Person",
+        "name": "Jenna Ortega"
+      },
+      {
+        "@type": "Person",
+        "name": "Brittany Snow"
+      },
+      {
+        "@type": "Person",
+        "name": "Kid Cudi"
+      }
+    ]
+  }
+}
+</script>
+
+
+<script src="../assets/js/catalog.js" defer></script>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+<p class="crew__tag"><strong>Ultime recensioni:</strong> {% for r in collections.recensioni | head(3) %}<a href="{{ b }}movies/{{ r.fileSlug }}.html">{{ r.data.title | esc }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>

@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+
+<title>Smile — L&#x27;Antro</title>
+<meta name="description" content="Recensione di Smile (2022) di Parker Finn: Dopo aver visto una paziente uccidersi sorridendo, una psichiatra comincia a scorgere ovunque quello stesso ghigno. Parker Finn esordisce con un horror…">
+<link rel="canonical" href="https://www.lantro.example/movies/smile.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="L'Antro">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Smile — L&#x27;Antro">
+<meta property="og:description" content="Recensione di Smile (2022) di Parker Finn: Dopo aver visto una paziente uccidersi sorridendo, una psichiatra comincia a scorgere ovunque quello stesso ghigno. Parker Finn esordisce con un horror…">
+<meta property="og:image" content="https://www.lantro.example/img/smile_sfondo.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="32x32" href="../img/logo/logo-32.png">
+<link rel="apple-touch-icon" href="../img/logo/logo-180.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="L&#x27;Antro — Recensioni" href="../feed.xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap">
+
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Salta al contenuto</a>
+
+<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-camera" viewBox="0 0 32 24">
+    <rect x="0" y="2" width="21" height="20" rx="3" fill="currentColor"/>
+    <path d="M23 10l9-6v16l-9-6z" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-close" viewBox="0 0 24 24">
+    <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24">
+    <path d="M4 20l1-4.5L15.5 5A2.1 2.1 0 0 1 18.5 8L8 18.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24">
+    <path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24">
+    <path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24">
+    <path d="M9 4H4v5M15 4h5v5M15 20h5v-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+
+<!-- ============ HEADER ============ -->
+<header class="site-header is-solid" id="header">
+  <div class="container site-header__inner">
+
+    <a class="logo" href="../index.html" aria-label="L'Antro — home">
+      <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+      <span class="logo__text"><strong>L'</strong>Antro</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigazione principale">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="../index.html#home">Home</a></li>
+        <li><a class="nav__link is-active" href="../recensioni.html" aria-current="page">Recensioni</a></li>
+        <li><a class="nav__link" href="../archivio.html">Archivio</a></li>
+        <li><a class="nav__link" href="../registi.html">Registi</a></li>
+        <li><a class="nav__link" href="../gallery.html">Gallery</a></li>
+        <li><a class="nav__link" href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <button class="icon-btn" id="searchToggle" type="button"
+              aria-label="Apri la ricerca" aria-expanded="false" aria-controls="searchPanel">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"></use></svg>
+      </button>
+      <button class="burger" id="burger" type="button"
+              aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Pannello di ricerca -->
+  <div class="search-panel" id="searchPanel" hidden>
+    <div class="container search-panel__inner">
+      <form class="search-form" role="search" id="searchForm" method="get" action="../recensioni.html">
+        <svg class="search-form__icon" width="20" height="20" aria-hidden="true"><use href="#i-search"></use></svg>
+        <label class="visually-hidden" for="searchInput">Cerca una recensione</label>
+        <input class="search-form__input" id="searchInput" name="q" type="search"
+               placeholder="Cerca un film, un regista, un genere…" autocomplete="off">
+        <button class="icon-btn search-form__close" id="searchClose" type="button" aria-label="Chiudi la ricerca">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </form>
+      <p class="search-panel__hint" id="searchStatus" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</header>
+<div class="read-progress" id="readProgress" aria-hidden="true"><span></span></div>
+
+<main id="main">
+<article class="article">
+
+  <!-- ---------- Testata ---------- -->
+  <header class="article__head">
+    <div class="container article__head-inner">
+      <nav class="crumbs" aria-label="Percorso">
+        <a href="../index.html">Home</a> <span aria-hidden="true">/</span>
+        <a href="../recensioni.html">Recensioni</a> <span aria-hidden="true">/</span>
+        <span aria-current="page">Smile</span>
+      </nav>
+      <p class="badge badge--static">Soprannaturale</p>
+      <h1 class="article__title">Smile</h1>
+      <p class="article__standfirst">
+        Dopo aver visto una paziente uccidersi sorridendo, una psichiatra comincia a scorgere ovunque quello stesso ghigno. Parker Finn esordisce con un horror controllato e inquietante, che però spiega troppo la sua metafora e abusa di jump scare.
+      </p>
+      <p class="article__meta">
+        <span class="meta-item">
+          <svg class="ico-red" width="18" height="18" aria-hidden="true"><use href="#i-pen"></use></svg>
+          di <strong>Paolo M.</strong>
+        </span>
+        <span class="dot" aria-hidden="true"></span>
+        <time datetime="2024-06-28">28 giugno 2024</time>
+        <span class="dot" aria-hidden="true"></span>
+        <span class="meta-item">6 min di lettura</span>
+      </p>
+      <div class="share" role="group" aria-label="Condividi la recensione">
+        <span class="share__label">Condividi</span>
+        <a class="share__btn" data-share="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="share__btn" data-share="x" href="#" target="_blank" rel="noopener">X</a>
+        <a class="share__btn" data-share="facebook" href="#" target="_blank" rel="noopener">Facebook</a>
+        <button class="share__btn" data-share="copy" type="button">Copia link</button>
+      </div>
+    </div>
+  </header>
+  <figure class="article__hero" style="background-image:url('../img/smile_sfondo.webp')">
+    <img src="../img/smile_sfondo.webp"
+         alt="Smile (Parker Finn, 2022)" width="1000" height="563" fetchpriority="high" decoding="async">
+  </figure>
+
+  <!-- ---------- Corpo ---------- -->
+  <div class="container article__layout">
+
+    <div class="article__body">
+<p>Una paziente seduta in uno studio di pronto soccorso psichiatrico racconta alla dottoressa che ha davanti di essere perseguitata da qualcosa che prende la forma delle persone e che le sorride. Poi smette di urlare, si alza in piedi, sorride anche lei, e si taglia la gola con un coccio di vaso. È la scena che mette in moto Smile, esordio nel lungometraggio di Parker Finn, uscito nel 2022 e sviluppato a partire da un suo cortometraggio di pochi anni prima, Laura Hasn't Slept, che conteneva già il nucleo dell'idea. Pensato in origine, pare, per lo streaming e poi dirottato in sala, il film è diventato uno dei successi a sorpresa dell'horror di quella stagione. La premessa è da leggenda metropolitana, alla The Ring o alla It Follows: una maledizione che passa di persona in persona. Il veicolo, però, è il gesto più rassicurante del repertorio umano, un sorriso.</p>
+<p>La dottoressa è Rose Cotter (Sosie Bacon), psichiatra in un ospedale pubblico, giornate interminabili e sonno arretrato. La paziente è Laura Weaver (Caitlin Stasey), una dottoranda che pochi giorni prima ha visto il proprio professore togliersi la vita davanti a lei. Rose ha un fidanzato premuroso e un po' distratto, Trevor (Jessie T. Usher), una sorella con cui i rapporti sono freddi, Holly (Gillian Zinser), e un passato che il film ci fa intravedere a piccole dosi: da bambina ha trovato la madre morta per overdose, e quella morte non ha mai smesso di lavorare dentro di lei. Il superiore, il dottor Desai (Kal Penn), le consiglia qualche giorno di riposo. Rose lo prende, ma il riposo non arriva.</p>
+<figure class="article__figure">
+<img src="../img/smile_01.webp" alt="Una camicia bianca, un salotto in ordine, un viso che dovrebbe rassicurare" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>Un sorriso allargato di pochi millimetri basta a Finn per trasformare un volto rassicurante in una minaccia.</figcaption>
+</figure>
+<p>Cominciano le apparizioni. Una donna che fissa Rose da lontano con la bocca tesa in un ghigno; una voce al telefono nel cuore della notte; volti noti che per un istante assumono quell'espressione innaturale. Rose si rivolge alla sua terapeuta, Madeline (Robin Weigert), cercando una spiegazione razionale, e la trova nel modo più temibile: il trauma infantile mai elaborato, lo stress, forse la stessa fragilità della madre. Una diagnosi che la rassicura e insieme la condanna. Finn costruisce questa prima parte con un rigore quasi geometrico: inquadrature capovolte, carrellate lente lungo corridoi vuoti, figure ferme sullo sfondo che si notano solo al secondo sguardo, e una colonna sonora (firmata da Cristobal Tapia de Veer) fatta di suoni distorti che sembrano voci. Il fuori campo lavora quanto il campo, e lo spettatore impara presto a scrutare i bordi dell'inquadratura.</p>
+<p>La progressione è quella, ben collaudata, del protagonista che nessuno crede. Alla festa di compleanno del nipotino, Rose consegna un regalo che, una volta scartato, rivela al suo interno il cadavere della sua gatta: davanti a tutti, davanti al bambino. Holly la caccia di casa, Trevor comincia a guardarla con la preoccupazione con cui si guarda un'inferma, e la donna che di mestiere misura la salute mentale altrui scopre di non poter più dimostrare la propria. È qui che il film raggiunge il suo registro più efficace: il terrore sovrannaturale e la paura molto concreta di essere considerati pazzi, e quindi messi da parte, finiscono per sovrapporsi fino a non distinguersi più.</p>
+<figure class="article__figure article__figure--wide">
+<img src="../img/smile_02.webp" alt="Rose (Sosie Bacon) schiacciata contro una parete azzurrina, accanto a un telefono rosso…" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>Rose Cotter (Sosie Bacon) è schiacciata contro la parete da un&#x27;inquadratura frontale che la isola come un reperto.</figcaption>
+</figure>
+<p>Rose decide di indagare. Si rivolge a Joel (Kyle Gallner), poliziotto ed ex fidanzato, l'unico che accetti di ascoltarla senza sospirare, e insieme ricostruiscono una catena: Laura aveva assistito al suicidio del suo professore, il professore aveva assistito a quello di qualcun altro, e così via all'indietro, una serie di morti violente separate da pochi giorni l'una dall'altra, ciascuna davanti a un testimone. La maledizione, dunque, ha una regola, ed è la regola del trauma: chi vede una morte orribile ne viene contaminato, e a sua volta la trasmette. Il dispositivo, mutatis mutandis, è quello del contagio, e Finn lo enuncia con chiarezza didascalica, come un meccanismo da manuale.</p>
+<figure class="article__figure">
+<img src="../img/smile_03.webp" alt="Rose alla luce del giorno, una mano sulla bocca e lo sguardo dritto in macchina" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>Anche in pieno giorno Rose fissa l&#x27;obiettivo atterrita: in Smile la paura non ha più bisogno del buio.</figcaption>
+</figure>
+<p>L'indagine porta a un sopravvissuto: Robert Talley (Rob Morgan), detenuto in un carcere di massima sicurezza, che anni prima era entrato nella catena e ne era uscito vivo. Il colloquio in parlatorio è una delle scene più tese del film, ed è anche quella in cui la sceneggiatura scopre le carte: Talley è sopravvissuto perché ha ucciso un uomo davanti a un testimone, passando a quest'ultimo la maledizione. L'unico modo di salvarsi, insomma, è fare a qualcun altro ciò che è stato fatto a te. Rose si trova davanti a una scelta che è morale prima ancora che pratica, e per un momento sembra perfino sul punto di farla.</p>
+<p>Non la fa. Sceglie un'altra strada, suggerita dalla sua stessa formazione: se l'entità si nutre del trauma, forse si può affrontarla tornando al trauma originario. Rose si mette in macchina e raggiunge la casa abbandonata della sua infanzia, quella in cui, ancora bambina, aveva trovato la madre in fin di vita e non aveva chiamato aiuto. Joel, preoccupato, la segue a distanza.</p>
+<figure class="article__figure">
+<img src="../img/smile_04.webp" alt="Nella casa della madre, alla luce calda di una fiamma, Rose piange" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>Rose torna nella casa dell&#x27;infanzia per affrontare il trauma della madre, nella luce calda e incerta di una fiamma.</figcaption>
+</figure>
+<details class="spoiler">
+<summary class="spoiler__summary">
+<span class="spoiler__icon" aria-hidden="true">!</span>
+<span class="spoiler__text">
+<strong>La seconda parte contiene spoiler</strong>
+<small>Da qui in avanti si rivela il finale. Tocca per continuare a leggere.</small>
+</span>
+</summary>
+<div class="spoiler__body">
+<p>Nella casa, l'entità assume il volto della madre e le rinfaccia la notte in cui la lasciò morire. Rose, per la prima volta, non scappa: chiede perdono, ammette ciò che ha fatto, e quando la figura le si avvicina ne svela la vera forma, una creatura alta e scarnificata, fatta di bocche sovrapposte, alla quale dà fuoco. La donna esce, guida fino all'appartamento di Joel, lo abbraccia sulla porta. Ma è un inganno: il volto di Joel si deforma e Rose si ritrova di nuovo dentro la casa, davanti al mostro che non è mai morto. La creatura le entra in bocca. Quando il vero Joel arriva sulla soglia, vede Rose sorridere, cospargersi di cherosene e darsi fuoco davanti ai suoi occhi. Il film si chiude sul suo volto atterrito: la catena ha trovato il prossimo anello.</p>
+<figure class="article__figure article__figure--wide">
+<img src="../img/smile_05.webp" alt="Il volto dell&#x27;entità, una maschera di carne viva e denti moltiplicati" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>Il trucco dell&#x27;entità, carne viva e denti moltiplicati, mostra ciò che i sorrisi immobili lasciavano soltanto intuire.</figcaption>
+</figure>
+<p>A conti fatti, Smile funziona meglio quando sorride che quando morde, e il paradosso va preso alla lettera. La sua intuizione più bella è quella dell'attacco: deformare il segno più universale della cordialità fino a farne un sintomo, trasformare la faccia di chiunque, di un'amica, di una terapeuta, di un estraneo a una festa, in un potenziale portatore del male. Per buona parte della durata Finn tiene il piede in due scarpe con intelligenza, lasciando che la maledizione si legga anche come metafora del trauma che si tramanda e della malattia mentale che isola chi ne soffre, e Sosie Bacon regge il film con una prova nervosa, sfibrata, sempre credibile. Il disegno generale è chiaro, e la messa in scena, per un esordio, sorprendentemente controllata. Attenzione, però. Proprio quella chiarezza diventa, alla lunga, un limite: la metafora viene enunciata, spiegata e rispiegata (il trauma si cura solo affrontandolo, il trauma non si cura affatto) con un'insistenza da film a tesi, e l'impianto si affida a una sequenza di jump scare che, per quanto ben orchestrati, finiscono per assomigliarsi tutti, con il loro rumore improvviso e il volto che sbuca dal fondo. Il finale, poi, è coerente e crudele, e ha il merito di non consolare nessuno, ma la creatura in carne e ossa dice meno di quanto dicessero i sorrisi immobili della prima parte: l'invisibile spaventava di più. Resta un horror di genere che fa bene il suo mestiere, più accorto di molti concorrenti e meno originale di quanto il suo successo lascerebbe supporre, capace comunque di consegnare all'immaginario un'immagine destinata a durare. Quella di una donna che smette di urlare e, semplicemente, sorride.</p>
+</div>
+</details>
+
+      <p class="article__signature">— P. M.</p>
+    </div>
+
+    <!-- ---------- Colonna laterale ---------- -->
+    <aside class="article__aside">
+      <figure class="aside-poster">
+        <img src="../img/smile_poster.webp" alt="Locandina di Smile" width="780" height="1170" decoding="async">
+        <figcaption>Locandina ufficiale</figcaption>
+      </figure>
+      <div class="article__aside-sticky">
+      <div class="filmcard">
+        <h2 class="filmcard__title">La scheda</h2>
+        <dl class="filmcard__list">
+          <dt>Titolo</dt><dd>Smile</dd>
+          <dt>Regia</dt><dd>Parker Finn</dd>
+          <dt>Sceneggiatura</dt><dd>Parker Finn</dd>
+          <dt>Anno</dt><dd>2022</dd>
+          <dt>Durata</dt><dd><time datetime="PT115M">115 min</time></dd>
+          <dt>Genere</dt><dd>Horror</dd>
+          <dt>Paese</dt><dd>Stati Uniti</dd>
+          <dt>Cast</dt><dd>Sosie Bacon, Jessie T. Usher, Kyle Gallner, Caitlin Stasey, Robin Weigert, Kal Penn, Rob Morgan, Gillian Zinser</dd>
+          <dt>Musiche</dt><dd>Cristobal Tapia de Veer</dd>
+          <dt>Fotografia</dt><dd>Charlie Sarroff</dd>
+          <dt>Uscita</dt><dd><time datetime="2022-09-30">30 settembre 2022</time> (USA)</dd>
+        </dl>
+      </div>
+
+      <div class="authorcard">
+        <img class="authorcard__avatar" src="../img/autori/paolo-m.webp" alt="" width="58" height="58" loading="lazy" decoding="async">
+        <div>
+          <p class="authorcard__name">Paolo M.</p>
+          <p class="authorcard__bio">
+            Fondatore e unico autore de L'Antro. Appassionato di cinema horror, scrive per capire come funziona la paura e cosa racconta di noi.
+            <a href="../autori.html">Chi siamo</a>
+          </p>
+        </div>
+      </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ---------- Precedente / successiva ---------- -->
+  <nav class="container postnav" aria-label="Recensioni vicine">
+    <a class="postnav__link postnav__link--prev" href="the-menu.html">
+      <img src="../img/the_menu_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>← Recensione precedente</small><strong>The Menu</strong></span>
+    </a>
+    <a class="postnav__link postnav__link--next" href="talk-to-me.html">
+      <img src="../img/talk_to_me_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>Recensione successiva →</small><strong>Talk to Me</strong></span>
+    </a>
+  </nav>
+
+  <!-- ---------- Correlate ---------- -->
+  <section class="section" aria-labelledby="related-title">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="related-title">Continua a leggere</h2>
+          <p class="section__sub">Tre recensioni dall'archivio, a partire da quelle dello stesso regista.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="../recensioni.html">
+          Tutte le recensioni
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <div class="grid" id="relatedGrid">
+<article class="card">
+          <a class="card__media" href="presence.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Soprannaturale</span>
+            <img src="../img/presence_sfondo.webp" alt="Presence" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2025-01-29">29 gennaio 2025</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="presence.html">Presence</a></h3>
+          <p class="card__meta"><span>regia di Steven Soderbergh</span><span class="dot" aria-hidden="true"></span><span>2024</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card">
+          <a class="card__media" href="oddity.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Soprannaturale</span>
+            <img src="../img/oddity_sfondo.webp" alt="Oddity" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2025-02-24">24 febbraio 2025</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="oddity.html">Oddity</a></h3>
+          <p class="card__meta"><span>regia di Damian McCarthy</span><span class="dot" aria-hidden="true"></span><span>2024</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card">
+          <a class="card__media" href="candyman.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Soprannaturale</span>
+            <img src="../img/candyman_sfondo.webp" alt="Candyman" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2023-04-24">24 aprile 2023</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="candyman.html">Candyman</a></h3>
+          <p class="card__meta"><span>regia di Nia DaCosta</span><span class="dot" aria-hidden="true"></span><span>2021</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</article>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+
+    <div class="site-footer__brand">
+      <a class="logo" href="../index.html" aria-label="L'Antro — home">
+        <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+        <span class="logo__text"><strong>L'</strong>Antro</span>
+      </a>
+      <p class="site-footer__about">
+        Recensioni di cinema scritte, senza fretta.
+        Un posto buio dove si parla di film per esteso.
+      </p>
+    </div>
+
+    <nav aria-labelledby="f-nav-1">
+      <h2 class="site-footer__title" id="f-nav-1">Esplora</h2>
+      <ul class="site-footer__list">
+        <li><a href="../index.html#home">Home</a></li>
+        <li><a href="../recensioni.html">Recensioni</a></li>
+        <li><a href="../archivio.html">Archivio</a></li>
+        <li><a href="../registi.html">Registi</a></li>
+        <li><a href="../gallery.html">Gallery</a></li>
+        <li><a href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <nav aria-labelledby="f-nav-2">
+      <h2 class="site-footer__title" id="f-nav-2">Ultime recensioni</h2>
+      <ul class="site-footer__list site-footer__list--latest" id="footerLatest">
+        <li><a href="../movies/resident-evil.html">Resident Evil <span>2026</span></a></li>
+        <li><a href="../movies/backrooms.html">Backrooms <span>2026</span></a></li>
+        <li><a href="../movies/hokum.html">Hokum <span>2026</span></a></li>
+        <li><a href="../movies/send-help.html">Send Help <span>2026</span></a></li>
+      </ul>
+    </nav>
+
+    <div>
+      <h2 class="site-footer__title">Resta aggiornato</h2>
+      <p class="site-footer__about">Una nuova recensione al mese, nell'ultima settimana del mese.</p>
+      <a class="btn btn--ghost btn--sm" href="../feed.xml">
+        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="2.2" fill="currentColor"/><path d="M3 10.5a10.5 10.5 0 0 1 10.5 10.5M3 3.5A17.5 17.5 0 0 1 20.5 21" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        Feed RSS
+      </a>
+    </div>
+
+  </div>
+  <div class="container site-footer__bottom">
+    <p>© <span id="year">2026</span> L'Antro. Testi di Paolo M., tutti i diritti riservati.</p>
+    <p class="site-footer__legal">Locandine e fotogrammi appartengono ai rispettivi aventi diritto e sono riprodotti a scopo di critica e discussione.</p>
+  </div>
+</footer>
+
+
+<button class="to-top" id="toTop" type="button" aria-label="Torna in cima" hidden>
+  <svg width="20" height="20" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Smile",
+  "description": "Recensione di Smile (2022) di Parker Finn: Dopo aver visto una paziente uccidersi sorridendo, una psichiatra comincia a scorgere ovunque quello stesso ghigno. Parker Finn esordisce con un horror…",
+  "inLanguage": "it-IT",
+  "datePublished": "2024-06-28",
+  "dateModified": "2024-06-28",
+  "image": "https://www.lantro.example/img/smile_sfondo.webp",
+  "author": {
+    "@type": "Person",
+    "name": "Paolo M."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "L'Antro"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.lantro.example/movies/smile.html"
+  },
+  "isPartOf": {
+    "@type": "Blog",
+    "@id": "https://www.lantro.example/#blog"
+  },
+  "about": {
+    "@type": "Movie",
+    "name": "Smile",
+    "dateCreated": "2022",
+    "duration": "PT115M",
+    "genre": [
+      "Horror"
+    ],
+    "director": {
+      "@type": "Person",
+      "name": "Parker Finn"
+    },
+    "actor": [
+      {
+        "@type": "Person",
+        "name": "Sosie Bacon"
+      },
+      {
+        "@type": "Person",
+        "name": "Jessie T. Usher"
+      },
+      {
+        "@type": "Person",
+        "name": "Kyle Gallner"
+      },
+      {
+        "@type": "Person",
+        "name": "Caitlin Stasey"
+      }
+    ]
+  }
+}
+</script>
+
+
+<script src="../assets/js/catalog.js" defer></script>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

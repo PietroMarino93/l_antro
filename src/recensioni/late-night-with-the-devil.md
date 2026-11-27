@@ -1,0 +1,52 @@
+---
+title: "Late Night with the Devil"
+date: 2024-09-29
+img: "late_night_with_the_devil"
+sottogenere: "Possessione e occulto"
+regia: "Cameron e Colin Cairnes"
+sceneggiatura: ["Colin Cairnes", "Cameron Cairnes"]
+anno: 2023
+durata: 93
+genere: ["Horror"]
+paese: ["Australia"]
+cast: ["David Dastmalchian", "Laura Gordon", "Ian Bliss", "Fayssal Bazzi", "Ingrid Torelli", "Rhys Auteri", "Georgina Haig", "Josh Quong Tart"]
+castScheda: 8
+musiche: "Glenn Richards"
+fotografia: "Matthew Temple"
+uscita: {"data": "2024-04-11", "nota": "(Australia)"}
+uscitaArchivio: {"data": "2024-04-11", "nota": "uscita Australia"}
+occhiello: "Halloween 1977: un conduttore in crisi di ascolti porta in diretta una ragazzina che si dice posseduta da un demone. I fratelli Cairnes fanno del found footage un talk show d'epoca, con un Dastmalchian perfetto e un finale più confuso del resto."
+estratto: "Halloween 1977: un conduttore in crisi di ascolti porta in diretta una ragazzina che si dice posseduta da un demone. I fratelli Cairnes fanno del found footage un talk show…"
+descrizione: "Recensione di Late Night with the Devil (2023) di Cameron e Colin Cairnes: Halloween 1977: un conduttore in crisi di ascolti porta in diretta una ragazzina che si dice posseduta da un demone. I fratelli Cairnes fanno del found footage…"
+parole: "late night with the devil late night with the devil cameron e colin cairnes horror 2023 talk show 1977 halloween possessione found footage david dastmalchian paolo m"
+---
+
+La notte di Halloween del 1977, un talk show della televisione americana va in onda come ogni sera. Il conduttore entra in scena tra gli applausi, il pubblico in studio ride alle battute, la band suona il jingle. Novanta minuti dopo, a giudicare da ciò che ci viene mostrato, lo studio è un luogo di morte. Late Night with the Devil, scritto e diretto dai fratelli australiani Cameron e Colin Cairnes (già autori di commedie horror come 100 Bloody Acres e Scare Campaign), presentato nei festival nel 2023 e arrivato in sala l'anno successivo, si presenta come il ritrovamento di un nastro maledetto: la registrazione integrale di quella puntata, completa dei filmati "dietro le quinte" girati durante le pause pubblicitarie, preceduta da un breve documentario che ricostruisce la parabola del suo conduttore. Il dispositivo è quello del found footage, ma rovesciato: niente telecamera a mano nel bosco, bensì tre telecamere da studio, la scenografia arancione e marrone, il pubblico pagante. L'orrore, questa volta, va in diretta nazionale.
+
+{% fotogramma "late_night_with_the_devil_01.webp", "Jack Delroy (David Dastmalchian) nel suo completo color sabbia, alle spalle il buio di…", "Jack Delroy (David Dastmalchian), volto di Night Owls, sfoggia il sorriso del presentatore con due occhi di fuoco alle spalle." %}
+
+Il conduttore è Jack Delroy (David Dastmalchian), volto di Night Owls, un late show che per anni ha inseguito il primato degli ascolti contro il dominio del rivale più famoso, senza mai riuscire a superarlo. Il prologo documentaristico, scandito da una voce narrante e da materiali d'archivio, ci racconta la sua ascesa, il suo legame con un esclusivo club di uomini potenti chiamato The Grove, che si riunisce nei boschi per misteriosi rituali, e soprattutto la morte della moglie Madeleine (Georgina Haig), anche lei attrice, portata via da un cancro l'anno prima. Dopo il lutto Jack è tornato in onda, ma gli ascolti sono crollati. La puntata di Halloween, programmata nella settimana decisiva per le rilevazioni, è la sua ultima occasione.
+
+{% fotogramma "late_night_with_the_devil_02.webp", "Jack appoggiato a una telecamera dello studio, gli spalti vuoti alle spalle", "Fuori onda, appoggiato a una telecamera, Jack è un conduttore in crisi di ascolti che si gioca tutto." %}
+
+La scaletta è studiata per fare rumore. Il primo ospite è Christou (Fayssal Bazzi), un sensitivo dai modi teatrali che sostiene di comunicare con i morti e che, interrogando il pubblico, sembra davvero entrare in contatto con qualcosa; finché, nel mezzo del numero, comincia a stare male, a parlare con una voce che non è la sua e a pronunciare un nome che fa impallidire Jack, prima di vomitare un liquido nero e di essere portato via d'urgenza. Il secondo ospite è il contrappeso razionale della serata: Carmichael Haig (Ian Bliss), ex illusionista diventato smascheratore di truffe paranormali, che spiega al pubblico come funzionano i trucchi dei medium con il sorrisetto di chi ne ha visti troppi. Dietro le quinte, intanto, il produttore Leo (Josh Quong Tart) spinge Jack a non fermarsi, e la fedele spalla Gus (Rhys Auteri) ride alle battute un po' meno convinto del solito.
+
+Poi arrivano gli ospiti d'onore. La parapsicologa June Ross-Mitchell (Laura Gordon) ha scritto un libro sulla sua giovane paziente, Lilly D'Abo (Ingrid Torelli), tredici anni, unica sopravvissuta al suicidio di massa di una setta satanista. June sostiene che dentro Lilly abiti un demone, che la ragazzina chiama con il nomignolo infantile di "Mr. Wriggles", e accetta, non senza esitazioni, di provare a richiamarlo in diretta. Jack è entusiasta: è proprio lo spettacolo che serve agli ascolti. I Cairnes rendono la tensione di questi passaggi con una precisione d'epoca impressionante: i movimenti delle telecamere, la grana del video, le transizioni grafiche, i tempi televisivi, tutto ha il sapore di un archivio autentico, e l'orrore cresce dentro quella cornice familiare come una muffa.
+
+{% fotogramma "late_night_with_the_devil_03.webp", "Lilly (Ingrid Torelli) legata a una sedia, Jack alle sue spalle e June (Laura Gordon)…", "Lilly (Ingrid Torelli) è legata alla sedia, con June (Laura Gordon) accanto: l'esorcismo diventa numero da varietà." %}
+
+L'evocazione riesce. Lilly cambia voce, cambia sguardo, parla con la sicurezza di chi conosce i segreti di tutti. Il demone sa cose che nessuno in studio dovrebbe sapere, e le sue frecciate cominciano a puntare sempre più spesso verso Jack, verso il club nei boschi, verso Madeleine. Le luci dello studio sfrigolano, gli oggetti si muovono, il pubblico rumoreggia. Carmichael, intanto, non arretra: tutto si spiega con la suggestione e con l'ipnosi di massa, sostiene. Durante la pausa pubblicitaria, nei filmati in bianco e nero del dietro le quinte, vediamo la produzione discutere animatamente su come proseguire, e la decisione, naturalmente, è di proseguire.
+
+{% fotogramma "late_night_with_the_devil_04.webp", "Il salotto di Night Owls al completo, con Carmichael Haig (Ian Bliss) che osserva la…", "Nel salotto arancione dello show, Carmichael Haig (Ian Bliss) osserva la serata con il sorrisetto dello scettico di professione." %}
+
+Per dimostrare la sua tesi, Carmichael chiede di rivedere il nastro della possessione appena andata in onda, convinto di poter mostrare a tutti il trucco. Le immagini registrate, però, mostrano qualcosa che in studio nessuno aveva visto. Lo scettico si rifiuta di arrendersi, e propone allora di ipnotizzare Jack in diretta, per far capire al pubblico come la mente possa ingannare i sensi. È qui che lo spettacolo comincia davvero a sfuggire di mano. La regia non riesce più a mandare la pubblicità, le telecamere riprendono cose che non dovrebbero esserci, e dentro Lilly qualcosa ha deciso che è arrivato il momento di farsi vedere per intero.
+
+{% spoiler "Da qui in avanti si rivela il finale." %}
+
+Il demone si scatena. In pochi minuti di pura carneficina il palco si riempie di corpi: Carmichael viene ucciso in modo spaventoso, il caos travolge la troupe e gli ospiti, il pubblico fugge. Jack, sotto l'effetto dell'ipnosi o di qualcosa di ancora più antico, precipita in una sequenza allucinata in cui rivive le tappe della propria carriera come un incubo televisivo: le puntate del passato, i volti dei vecchi ospiti, le riunioni nel bosco. E infine la rivelazione che il film aveva preparato fin dal prologo: il successo di Jack è stato comprato con un patto, e il prezzo è stata la vita di Madeleine. Quando torna in sé, Jack si ritrova in mezzo a uno studio devastato, con un coltello in mano e il corpo di qualcuno che amava ai suoi piedi, mentre le telecamere continuano a girare.
+
+{% fotogramma "late_night_with_the_devil_05.webp", "Jack urla in macchina davanti a una spirale ipnotica, una coppia di anziani alle sue…", "La spirale ipnotica e il grandangolo deformano lo studio, mentre l'esperimento in diretta su Jack sfugge di mano." %}
+
+A mio parere, Late Night with the Devil è uno di quei casi in cui l'idea di partenza è così felice da reggere quasi da sola tutto il film, e il quasi va preso sul serio. L'intuizione dei Cairnes, quella dell'attacco, è di prendere la forma più rassicurante della televisione, il talk show serale con il suo salotto, le battute, la band e il pubblico che applaude a comando, e di usarla come contenitore dell'orrore. Il risultato funziona su due piani: come esercizio di stile, con una ricostruzione degli anni Settanta di rara cura filologica (i costumi, la grana del video, i tempi morti, le sigle), e come apologo sulla fame di ascolti, sul conduttore disposto a vendere l'anima, alla lettera, pur di vincere la gara delle rilevazioni. David Dastmalchian, caratterista di lungo corso finalmente al centro della scena, è perfetto: ha il sorriso di plastica del presentatore e lo sguardo vuoto di chi sa di aver pagato un prezzo troppo alto, e il film vive di quella contraddizione. Tutto bene, quindi? Fino a un certo punto. La cornice documentaristica è meno rigorosa di quanto prometta (i filmati del dietro le quinte, a ben guardare, mostrano più di quanto una troupe del 1977 avrebbe potuto riprendere), e il finale, che vorrebbe essere il gran colpo di teatro, si affida a una sequenza allucinata un po' confusa e a effetti speciali meno convincenti del resto. Il film fu inoltre accompagnato da una polemica sull'uso di alcune immagini generate con l'intelligenza artificiale in un paio di stacchi grafici, una macchia minore che però stona in un'opera così attenta all'artigianato dell'immagine. Detto questo, resta un horror intelligente, divertente e ben costruito, che ha il merito di ricordarci quanto la televisione sia sempre stata, a suo modo, un rito di evocazione: si accende uno schermo, si chiama qualcuno, e si spera che risponda. Torniamo a bomba, a quella puntata di Halloween del 1977. Il pubblico applaudiva perché era pagato per farlo, Jack sorrideva perché era pagato per farlo. Il conto, però, era già stato saldato altrove. Altri tempi.
+
+{% endspoiler %}

@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+
+<title>Nosferatu — L&#x27;Antro</title>
+<meta name="description" content="Recensione di Nosferatu (2024) di Robert Eggers: Wisburg, 1838: una giovane sposa tormentata da crisi inspiegabili vede partire il marito verso il castello di un misterioso conte. Robert Eggers rifà Murnau…">
+<link rel="canonical" href="https://www.lantro.example/movies/nosferatu.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="L'Antro">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Nosferatu — L&#x27;Antro">
+<meta property="og:description" content="Recensione di Nosferatu (2024) di Robert Eggers: Wisburg, 1838: una giovane sposa tormentata da crisi inspiegabili vede partire il marito verso il castello di un misterioso conte. Robert Eggers rifà Murnau…">
+<meta property="og:image" content="https://www.lantro.example/img/nosferatu_sfondo.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="32x32" href="../img/logo/logo-32.png">
+<link rel="apple-touch-icon" href="../img/logo/logo-180.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="L&#x27;Antro — Recensioni" href="../feed.xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap">
+
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Salta al contenuto</a>
+
+<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-camera" viewBox="0 0 32 24">
+    <rect x="0" y="2" width="21" height="20" rx="3" fill="currentColor"/>
+    <path d="M23 10l9-6v16l-9-6z" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-close" viewBox="0 0 24 24">
+    <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24">
+    <path d="M4 20l1-4.5L15.5 5A2.1 2.1 0 0 1 18.5 8L8 18.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24">
+    <path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24">
+    <path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24">
+    <path d="M9 4H4v5M15 4h5v5M15 20h5v-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+
+<!-- ============ HEADER ============ -->
+<header class="site-header is-solid" id="header">
+  <div class="container site-header__inner">
+
+    <a class="logo" href="../index.html" aria-label="L'Antro — home">
+      <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+      <span class="logo__text"><strong>L'</strong>Antro</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigazione principale">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="../index.html#home">Home</a></li>
+        <li><a class="nav__link is-active" href="../recensioni.html" aria-current="page">Recensioni</a></li>
+        <li><a class="nav__link" href="../archivio.html">Archivio</a></li>
+        <li><a class="nav__link" href="../registi.html">Registi</a></li>
+        <li><a class="nav__link" href="../gallery.html">Gallery</a></li>
+        <li><a class="nav__link" href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <button class="icon-btn" id="searchToggle" type="button"
+              aria-label="Apri la ricerca" aria-expanded="false" aria-controls="searchPanel">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"></use></svg>
+      </button>
+      <button class="burger" id="burger" type="button"
+              aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Pannello di ricerca -->
+  <div class="search-panel" id="searchPanel" hidden>
+    <div class="container search-panel__inner">
+      <form class="search-form" role="search" id="searchForm" method="get" action="../recensioni.html">
+        <svg class="search-form__icon" width="20" height="20" aria-hidden="true"><use href="#i-search"></use></svg>
+        <label class="visually-hidden" for="searchInput">Cerca una recensione</label>
+        <input class="search-form__input" id="searchInput" name="q" type="search"
+               placeholder="Cerca un film, un regista, un genere…" autocomplete="off">
+        <button class="icon-btn search-form__close" id="searchClose" type="button" aria-label="Chiudi la ricerca">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </form>
+      <p class="search-panel__hint" id="searchStatus" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</header>
+<div class="read-progress" id="readProgress" aria-hidden="true"><span></span></div>
+
+<main id="main">
+<article class="article">
+
+  <!-- ---------- Testata ---------- -->
+  <header class="article__head">
+    <div class="container article__head-inner">
+      <nav class="crumbs" aria-label="Percorso">
+        <a href="../index.html">Home</a> <span aria-hidden="true">/</span>
+        <a href="../recensioni.html">Recensioni</a> <span aria-hidden="true">/</span>
+        <span aria-current="page">Nosferatu</span>
+      </nav>
+      <p class="badge badge--static">Vampiri</p>
+      <h1 class="article__title">Nosferatu</h1>
+      <p class="article__standfirst">
+        Wisburg, 1838: una giovane sposa tormentata da crisi inspiegabili vede partire il marito verso il castello di un misterioso conte. Robert Eggers rifà Murnau con un rigore visivo maniacale e una Lily-Rose Depp coraggiosa, anche se a tratti il racconto soffoca.
+      </p>
+      <p class="article__meta">
+        <span class="meta-item">
+          <svg class="ico-red" width="18" height="18" aria-hidden="true"><use href="#i-pen"></use></svg>
+          di <strong>Paolo M.</strong>
+        </span>
+        <span class="dot" aria-hidden="true"></span>
+        <time datetime="2025-07-30">30 luglio 2025</time>
+        <span class="dot" aria-hidden="true"></span>
+        <span class="meta-item">7 min di lettura</span>
+      </p>
+      <div class="share" role="group" aria-label="Condividi la recensione">
+        <span class="share__label">Condividi</span>
+        <a class="share__btn" data-share="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="share__btn" data-share="x" href="#" target="_blank" rel="noopener">X</a>
+        <a class="share__btn" data-share="facebook" href="#" target="_blank" rel="noopener">Facebook</a>
+        <button class="share__btn" data-share="copy" type="button">Copia link</button>
+      </div>
+    </div>
+  </header>
+  <figure class="article__hero" style="background-image:url('../img/nosferatu_sfondo.webp')">
+    <img src="../img/nosferatu_sfondo.webp"
+         alt="Nosferatu (Robert Eggers, 2024)" width="1280" height="720" fetchpriority="high" decoding="async">
+  </figure>
+
+  <!-- ---------- Corpo ---------- -->
+  <div class="container article__layout">
+
+    <div class="article__body">
+<p>Ci sono registi che rifanno un classico perché glielo chiede uno studio e registi che lo rifanno perché ci pensano da tutta la vita. Robert Eggers appartiene senza dubbio alla seconda categoria: ha raccontato più volte che il Nosferatu di Murnau, visto da ragazzino, è stato il film che gli ha fatto venire voglia di fare cinema, e quando era al liceo ne ha addirittura allestito una versione teatrale con una compagna di classe. Per anni ha girato intorno al progetto senza osare toccarlo, e nel 2016, dopo il suo esordio con The VVitch, diceva che rifare Nosferatu come secondo film gli sarebbe sembrato quasi una bestemmia. Ci sono voluti altri due film, The Lighthouse e The Northman, prima di sentirsi pronto. Il risultato è un'opera che porta addosso tutto il peso di quell'attesa, nel bene e nel male: maestosa, maniacale, a tratti soffocante, e soprattutto spostata su un asse diverso da quello del 1922. Perché il centro del Nosferatu di Eggers non è il vampiro. È la donna che lo chiama.</p>
+<figure class="article__figure">
+<img src="../img/nosferatu_01.webp" alt="Ellen (Lily-Rose Depp) davanti a una finestra spalancata, tra tende che si gonfiano nella…" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>Ellen (Lily-Rose Depp) alla finestra, nella notte blu quasi monocroma, con un&#x27;ombra di dita che le attraversa il volto.</figcaption>
+</figure>
+<p>La fonte è doppia, come si sa: il film di Murnau, che a sua volta saccheggiava senza permesso il Dracula di Bram Stoker, cambiando i nomi per evitare i diritti d'autore. Eggers conserva l'impianto di Murnau, l'ambientazione tedesca, la città immaginaria di Wisburg, l'anno 1838, la peste portata dai topi, e recupera da Stoker alcuni personaggi e una certa densità romanzesca. Thomas Hutter (Nicholas Hoult) è un giovane impiegato appena sposato che il suo principale, l'ambiguo Herr Knock (Simon McBurney), spedisce in Transilvania per concludere la vendita di una casa con un misterioso conte. La moglie Ellen (Lily-Rose Depp) lo supplica di non partire: da settimane è tormentata da sogni e da crisi che i medici non sanno spiegare. Thomas parte comunque, lasciandola ospite dell'amico Friedrich Harding (Aaron Taylor-Johnson), un ricco costruttore navale, razionalista fino all'ottusità, e di sua moglie Anna (Emma Corrin).</p>
+<p>Il prologo, però, ha già detto ciò che conta. Anni prima, Ellen ragazzina, sola e inquieta, ha invocato nel buio qualcuno che le facesse compagnia. E qualcuno ha risposto. Va da sé che questo sposta tutto: il conte Orlok (Bill Skarsgård) non arriva a Wisburg per caso, né per comprare casa; arriva perché è stato chiamato, e perché la vuole. Il vampiro di Eggers è la materializzazione di un desiderio che la società borghese del primo Ottocento non sa nominare, e che chiama isteria, malinconia, malattia nervosa.</p>
+<figure class="article__figure article__figure--wide">
+<img src="../img/nosferatu_02.webp" alt="Ellen, chiusa in una cuffia nera ornata di fiori bianchi, fronteggia il professor von Franz…" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>In un vicolo innevato Ellen fronteggia il professor von Franz (Willem Dafoe), l&#x27;unico disposto a prenderla sul serio.</figcaption>
+</figure>
+<p>Il viaggio di Thomas verso il castello è il pezzo di cinema gotico più puro che si sia visto da molto tempo. Eggers e il suo direttore della fotografia di fiducia, Jarin Blaschke, girano in pellicola e immergono le notti in un blu quasi monocromo, al limite del bianco e nero, mentre gli interni sono illuminati da candele che sembrano bruciare per davvero. La carrozza che porta Thomas al castello avanza sotto la luna lungo un sentiero di montagna, e il castello in lontananza è una sagoma appuntita che sembra ritagliata dal cielo; gli abitanti del villaggio, i rituali notturni, i cavalli imbizzarriti appartengono a un folklore che il regista studia da sempre con lo scrupolo dell'antropologo. È la cifra di Eggers fin da The VVitch: il passato non è una scenografia, è un mondo con le sue regole, le sue paure, la sua lingua.</p>
+<figure class="article__figure">
+<img src="../img/nosferatu_03.webp" alt="Una carrozza sale lungo un sentiero di montagna nella notte innevata, mentre in fondo alla…" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>La carrozza sale verso il castello sotto la luna: il viaggio di Thomas è gotico allo stato puro.</figcaption>
+</figure>
+<p>Orlok, quando finalmente compare, è una sorpresa. Non ha nulla del topo calvo e dalle orecchie appuntite di Max Schreck, né dell'aristocratico seducente di tanti Dracula: è un nobile dell'Europa orientale in decomposizione, enorme, con i baffi, la voce cavernosa e un respiro che si sente prima ancora di vederlo. Skarsgård, sepolto sotto il trucco, lo interpreta come un cadavere che ricorda di essere stato un signore, e il film lo tiene a lungo nell'ombra. È una scelta coerente con l'idea di fondo, il vampiro come carne e morte e non come icona, ma ha un prezzo: l'Orlok di Eggers è più fisico, più ripugnante, e meno memorabile. La silhouette di Schreck che sale le scale resta inarrivabile.</p>
+<p>Il cuore del film è altrove, ed è il corpo di Lily-Rose Depp. Le sue crisi, con il volto stravolto, gli occhi rovesciati, la schiena inarcata, sono scene durissime, girate senza pudore e senza effetti digitali evidenti, e a mio parere sono la cosa più audace del film: Eggers prende la possessione, che il cinema horror ha ridotto a repertorio, e la riporta alla sua origine ottocentesca, quella dei medici che legano le donne al letto e le chiamano isteriche. Il dottor Sievers (Ralph Ineson) brancola nel buio; Friedrich invoca la scienza e il buon senso. Solo il professor Albin Eberhart von Franz, filosofo svizzero dalla reputazione discussa, studioso di alchimia e di occultismo, interpretato da Willem Dafoe con un'evidente gioia di recitare, prende Ellen sul serio.</p>
+<figure class="article__figure">
+<img src="../img/nosferatu_04.webp" alt="Il professor von Franz (Willem Dafoe), capelli lunghi e baffi bianchi, parla in un salotto…" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>Al centro del quadro von Franz, studioso di alchimia dalla reputazione discussa; sullo sfondo, sfocati, i benpensanti.</figcaption>
+</figure>
+<p>Detto questo, il film non è senza crepe. La prima, la più evidente, è Thomas. Nicholas Hoult fa quello che può, ma il personaggio è debole per costruzione: è il marito che non capisce, che parte quando non dovrebbe e torna quando è troppo tardi, e la sceneggiatura gli lascia poco altro. La seconda riguarda il ritmo: la parte centrale, con l'arrivo della nave a Wisburg, la peste che si diffonde e i topi che invadono le strade, è magnifica come quadro ma lenta come racconto, e la recitazione volutamente enfatica di alcuni interpreti, in particolare Aaron Taylor-Johnson, sfiora talvolta il melodramma involontario. Eggers è un regista che non molla nulla, e a volte si sente che avrebbe potuto mollare qualcosa.</p>
+<details class="spoiler">
+<summary class="spoiler__summary">
+<span class="spoiler__icon" aria-hidden="true">!</span>
+<span class="spoiler__text">
+<strong>La seconda parte contiene spoiler</strong>
+<small>Da qui in avanti si rivela il finale. Tocca per continuare a leggere.</small>
+</span>
+</summary>
+<div class="spoiler__body">
+<p>La peste distrugge Wisburg e anche la casa degli Harding: Orlok uccide Anna e le sue figlie, e poco dopo anche Friedrich muore, consumato dalla peste. Thomas, rientrato in città, va con Sievers e von Franz a cercare la bara del conte, e i tre finiscono per uccidere per sbaglio Knock, che vi si era rifugiato. Von Franz, intanto, ha trovato nei suoi libri l'unico rimedio possibile: il vampiro può essere distrutto soltanto se una donna pura di cuore si offre volontariamente a lui e lo trattiene fino al sorgere del sole. Ellen allontana Thomas, apre la finestra e chiama Orlok. Il conte entra, si nutre di lei per tutta la notte, e il sole del mattino lo sorprende sul suo corpo. Il mostro si dissolve, ma il prezzo è la vita di lei: Ellen muore tra le braccia di Thomas, e la città è libera.</p>
+<figure class="article__figure article__figure--wide">
+<img src="../img/nosferatu_05.webp" alt="Ellen in preda a una delle sue crisi, gli occhi rovesciati e la bocca spalancata, in una…" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>Occhi rovesciati e bocca spalancata: le crisi di Ellen riportano la possessione alla diagnosi ottocentesca dell&#x27;isteria.</figcaption>
+</figure>
+<p>È un finale fedele a Murnau nella sostanza e diverso nel tono. Nel 1922 il sacrificio di Ellen era un atto di purezza; qui è anche, e forse soprattutto, un atto di desiderio, la resa a qualcosa che lei stessa ha chiamato e che la società intorno a lei ha cercato di curare. Eggers non scioglie l'ambiguità, e fa bene: lo spettatore può leggere quella notte come un martirio o come una liberazione, e il film non gli dice quale delle due sia giusta. Qualcuno l'ha trovato un finale compiaciuto, e capisco l'obiezione: l'immagine della donna e del mostro intrecciati alla luce dell'alba è così composta, così pittorica, da sembrare più un quadro che una morte.</p>
+<p>A conti fatti, il Nosferatu di Eggers è il film di un regista che ha avuto il tempo e i mezzi per realizzare il sogno di quando era ragazzo, e che non si è risparmiato nulla. Ha il rigore storico dei suoi film migliori, una messa in scena che non sbaglia un'inquadratura, e un'interprete, Lily-Rose Depp, che si consegna al personaggio con un coraggio raro. Gli manca, a tratti, la leggerezza di lasciare respirare il racconto, e l'Orlok di Skarsgård, per quanto spaventoso, non riesce a imprimersi nella memoria come il suo antenato. Ma la scelta di spostare il centro dal vampiro alla donna è la cosa che giustifica, da sola, l'esistenza di questo remake. Torniamo alla finestra del prologo: una ragazza chiamava nel buio, e qualcuno le rispondeva. Eggers ha passato trent'anni ad ascoltare quella risposta, e ha avuto il buon senso di capire che la storia era di chi aveva chiamato.</p>
+</div>
+</details>
+
+      <p class="article__signature">— P. M.</p>
+    </div>
+
+    <!-- ---------- Colonna laterale ---------- -->
+    <aside class="article__aside">
+      <figure class="aside-poster">
+        <img src="../img/nosferatu_poster.webp" alt="Locandina di Nosferatu" width="780" height="1170" decoding="async">
+        <figcaption>Locandina ufficiale</figcaption>
+      </figure>
+      <div class="article__aside-sticky">
+      <div class="filmcard">
+        <h2 class="filmcard__title">La scheda</h2>
+        <dl class="filmcard__list">
+          <dt>Titolo</dt><dd>Nosferatu</dd>
+          <dt>Regia</dt><dd>Robert Eggers</dd>
+          <dt>Sceneggiatura</dt><dd>Robert Eggers</dd>
+          <dt>Anno</dt><dd>2024</dd>
+          <dt>Durata</dt><dd><time datetime="PT132M">132 min</time></dd>
+          <dt>Genere</dt><dd>Horror, Fantastico</dd>
+          <dt>Paese</dt><dd>Stati Uniti</dd>
+          <dt>Cast</dt><dd>Lily-Rose Depp, Bill Skarsgård, Nicholas Hoult, Aaron Taylor-Johnson, Willem Dafoe, Emma Corrin, Ralph Ineson, Simon McBurney</dd>
+          <dt>Musiche</dt><dd>Robin Carolan</dd>
+          <dt>Fotografia</dt><dd>Jarin Blaschke</dd>
+          <dt>Uscita</dt><dd><time datetime="2024-12-25">25 dicembre 2024</time> (USA)</dd>
+        </dl>
+      </div>
+
+      <div class="authorcard">
+        <img class="authorcard__avatar" src="../img/autori/paolo-m.webp" alt="" width="58" height="58" loading="lazy" decoding="async">
+        <div>
+          <p class="authorcard__name">Paolo M.</p>
+          <p class="authorcard__bio">
+            Fondatore e unico autore de L'Antro. Appassionato di cinema horror, scrive per capire come funziona la paura e cosa racconta di noi.
+            <a href="../autori.html">Chi siamo</a>
+          </p>
+        </div>
+      </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ---------- Precedente / successiva ---------- -->
+  <nav class="container postnav" aria-label="Recensioni vicine">
+    <a class="postnav__link postnav__link--prev" href="alien-romulus.html">
+      <img src="../img/alien_romulus_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>← Recensione precedente</small><strong>Alien: Romulus</strong></span>
+    </a>
+    <a class="postnav__link postnav__link--next" href="wolf-man.html">
+      <img src="../img/wolf_man_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>Recensione successiva →</small><strong>Wolf Man</strong></span>
+    </a>
+  </nav>
+
+  <!-- ---------- Correlate ---------- -->
+  <section class="section" aria-labelledby="related-title">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="related-title">Continua a leggere</h2>
+          <p class="section__sub">Tre recensioni dall'archivio, a partire da quelle dello stesso regista.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="../recensioni.html">
+          Tutte le recensioni
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <div class="grid" id="relatedGrid">
+<article class="card">
+          <a class="card__media" href="the-lighthouse.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Psicologico</span>
+            <img src="../img/the_lighthouse_sfondo.webp" alt="The Lighthouse" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2022-05-29">29 maggio 2022</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="the-lighthouse.html">The Lighthouse</a></h3>
+          <p class="card__meta"><span>regia di Robert Eggers</span><span class="dot" aria-hidden="true"></span><span>2019</span><span class="dot" aria-hidden="true"></span><span>5 min di lettura</span></p>
+        </article>
+
+<article class="card">
+          <a class="card__media" href="the-vvitch.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Folk horror</span>
+            <img src="../img/the_vvitch_sfondo.webp" alt="The VVitch" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2020-08-27">27 agosto 2020</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="the-vvitch.html">The VVitch</a></h3>
+          <p class="card__meta"><span>regia di Robert Eggers</span><span class="dot" aria-hidden="true"></span><span>2015</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+<article class="card">
+          <a class="card__media" href="sinners.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Vampiri</span>
+            <img src="../img/sinners_sfondo.webp" alt="Sinners" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2025-11-24">24 novembre 2025</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="sinners.html">Sinners</a></h3>
+          <p class="card__meta"><span>regia di Ryan Coogler</span><span class="dot" aria-hidden="true"></span><span>2025</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</article>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+
+    <div class="site-footer__brand">
+      <a class="logo" href="../index.html" aria-label="L'Antro — home">
+        <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+        <span class="logo__text"><strong>L'</strong>Antro</span>
+      </a>
+      <p class="site-footer__about">
+        Recensioni di cinema scritte, senza fretta.
+        Un posto buio dove si parla di film per esteso.
+      </p>
+    </div>
+
+    <nav aria-labelledby="f-nav-1">
+      <h2 class="site-footer__title" id="f-nav-1">Esplora</h2>
+      <ul class="site-footer__list">
+        <li><a href="../index.html#home">Home</a></li>
+        <li><a href="../recensioni.html">Recensioni</a></li>
+        <li><a href="../archivio.html">Archivio</a></li>
+        <li><a href="../registi.html">Registi</a></li>
+        <li><a href="../gallery.html">Gallery</a></li>
+        <li><a href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <nav aria-labelledby="f-nav-2">
+      <h2 class="site-footer__title" id="f-nav-2">Ultime recensioni</h2>
+      <ul class="site-footer__list site-footer__list--latest" id="footerLatest">
+        <li><a href="../movies/resident-evil.html">Resident Evil <span>2026</span></a></li>
+        <li><a href="../movies/backrooms.html">Backrooms <span>2026</span></a></li>
+        <li><a href="../movies/hokum.html">Hokum <span>2026</span></a></li>
+        <li><a href="../movies/send-help.html">Send Help <span>2026</span></a></li>
+      </ul>
+    </nav>
+
+    <div>
+      <h2 class="site-footer__title">Resta aggiornato</h2>
+      <p class="site-footer__about">Una nuova recensione al mese, nell'ultima settimana del mese.</p>
+      <a class="btn btn--ghost btn--sm" href="../feed.xml">
+        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="2.2" fill="currentColor"/><path d="M3 10.5a10.5 10.5 0 0 1 10.5 10.5M3 3.5A17.5 17.5 0 0 1 20.5 21" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        Feed RSS
+      </a>
+    </div>
+
+  </div>
+  <div class="container site-footer__bottom">
+    <p>© <span id="year">2026</span> L'Antro. Testi di Paolo M., tutti i diritti riservati.</p>
+    <p class="site-footer__legal">Locandine e fotogrammi appartengono ai rispettivi aventi diritto e sono riprodotti a scopo di critica e discussione.</p>
+  </div>
+</footer>
+
+
+<button class="to-top" id="toTop" type="button" aria-label="Torna in cima" hidden>
+  <svg width="20" height="20" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Nosferatu",
+  "description": "Recensione di Nosferatu (2024) di Robert Eggers: Wisburg, 1838: una giovane sposa tormentata da crisi inspiegabili vede partire il marito verso il castello di un misterioso conte. Robert Eggers rifà Murnau…",
+  "inLanguage": "it-IT",
+  "datePublished": "2025-07-30",
+  "dateModified": "2025-07-30",
+  "image": "https://www.lantro.example/img/nosferatu_sfondo.webp",
+  "author": {
+    "@type": "Person",
+    "name": "Paolo M."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "L'Antro"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.lantro.example/movies/nosferatu.html"
+  },
+  "isPartOf": {
+    "@type": "Blog",
+    "@id": "https://www.lantro.example/#blog"
+  },
+  "about": {
+    "@type": "Movie",
+    "name": "Nosferatu",
+    "dateCreated": "2024",
+    "duration": "PT132M",
+    "genre": [
+      "Horror",
+      "Fantastico"
+    ],
+    "director": {
+      "@type": "Person",
+      "name": "Robert Eggers"
+    },
+    "actor": [
+      {
+        "@type": "Person",
+        "name": "Lily-Rose Depp"
+      },
+      {
+        "@type": "Person",
+        "name": "Bill Skarsgård"
+      },
+      {
+        "@type": "Person",
+        "name": "Nicholas Hoult"
+      },
+      {
+        "@type": "Person",
+        "name": "Aaron Taylor-Johnson"
+      }
+    ]
+  }
+}
+</script>
+
+
+<script src="../assets/js/catalog.js" defer></script>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

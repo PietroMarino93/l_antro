@@ -1,0 +1,87 @@
+---
+# Un solo modello che produce più file di servizio, uno per voce di "file"
+pagination:
+  data: file
+  size: 1
+  alias: f
+permalink: "{{ f }}"
+eleventyExcludeFromCollections: true
+file:
+  - assets/js/catalog.js
+  - sitemap.xml
+  - feed.xml
+  - robots.txt
+  - manifest.webmanifest
+---
+{%- if f == "assets/js/catalog.js" -%}
+{%- set cat = [] -%}
+{%- for r in collections.recensioni -%}
+{%- set d = r.data -%}
+{%- set voce = {
+  "slug": r.fileSlug, "img": d.img, "date": r.date | iso, "label": r.date | dataIt,
+  "title": d.title, "director": d.regia, "year": d.anno,
+  "writers": d.sceneggiatura, "cast": d.castRicerca or d.cast,
+  "excerpt": d.estratto or d.occhiello, "sub": d.sottogenere,
+  "country": d.paese[0] | paese, "countries": d.paese | mappaPaesi,
+  "runtime": d.durata, "readMin": r.inputPath | minuti
+} -%}
+{%- if d.titoloOriginale %}{% set _ = voce | assegna("original", d.titoloOriginale) %}{% endif -%}
+{%- if d.alias %}{% set _ = voce | assegna("alias", d.alias) %}{% endif -%}
+{%- set _ = cat.push(voce) -%}
+{%- endfor -%}
+/* Catalogo delle recensioni: ricerca, filtri, "Continua a leggere", "Dall'archivio", footer.
+   GENERATO DA ELEVENTY (src/generati.njk): non modificarlo a mano. */
+window.LANTRO_REVIEWS = {{ cat | json | safe }};
+{%- elif f == "sitemap.xml" -%}
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>{{ site.url }}</loc><lastmod>{{ collections.recensioni[0].date | iso }}</lastmod><priority>1.0</priority></url>
+{%- for p in ["recensioni.html", "archivio.html", "registi.html", "gallery.html", "autori.html"] %}
+  <url><loc>{{ site.url }}{{ p }}</loc><lastmod>{{ collections.recensioni[0].date | iso }}</lastmod><priority>0.8</priority></url>
+{%- endfor %}
+{%- for r in collections.recensioni %}
+  <url><loc>{{ site.url }}movies/{{ r.fileSlug }}.html</loc><lastmod>{{ r.date | iso }}</lastmod><priority>0.6</priority></url>
+{%- endfor %}
+</urlset>
+{%- elif f == "feed.xml" -%}
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>L'Antro — Recensioni di cinema senza fretta</title>
+    <link>{{ site.url }}</link>
+    <atom:link href="{{ site.url }}feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Recensioni lunghe di cinema dell'orrore, una al mese.</description>
+    <language>it-it</language>
+    <lastBuildDate>{{ collections.recensioni[0].date | rfc822 }}</lastBuildDate>
+{%- for r in collections.recensioni | head(20) %}
+    <item>
+      <title>{{ r.data.title | esc }} ({{ r.data.anno }})</title>
+      <link>{{ site.url }}movies/{{ r.fileSlug }}.html</link>
+      <guid isPermaLink="true">{{ site.url }}movies/{{ r.fileSlug }}.html</guid>
+      <pubDate>{{ r.date | rfc822 }}</pubDate>
+      <category>{{ r.data.sottogenere | esc }}</category>
+      <description>{{ (r.data.estratto or r.data.occhiello) | esc }}</description>
+    </item>
+{%- endfor %}
+  </channel>
+</rss>
+{%- elif f == "robots.txt" -%}
+User-agent: *
+Allow: /
+
+Sitemap: {{ site.url }}sitemap.xml
+{%- elif f == "manifest.webmanifest" -%}
+{{ {
+  "name": "L'Antro — Recensioni di cinema",
+  "short_name": "L'Antro",
+  "lang": "it",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#000000",
+  "icons": [
+    { "src": "img/logo/logo-64.png", "sizes": "64x64", "type": "image/png" },
+    { "src": "img/logo/logo-180.png", "sizes": "180x180", "type": "image/png" }
+  ]
+} | json | safe }}
+{%- endif %}

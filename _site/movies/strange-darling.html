@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+
+<title>Strange Darling — L&#x27;Antro</title>
+<meta name="description" content="Recensione di Strange Darling (2023) di JT Mollner: Una ragazza in fuga nei boschi dell&#39;Oregon, un uomo armato alle calcagna, e sei capitoli raccontati in disordine. JT Mollner firma un thriller che gioca con…">
+<link rel="canonical" href="https://www.lantro.example/movies/strange-darling.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="L'Antro">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Strange Darling — L&#x27;Antro">
+<meta property="og:description" content="Recensione di Strange Darling (2023) di JT Mollner: Una ragazza in fuga nei boschi dell&#39;Oregon, un uomo armato alle calcagna, e sei capitoli raccontati in disordine. JT Mollner firma un thriller che gioca con…">
+<meta property="og:image" content="https://www.lantro.example/img/strange_darling_sfondo.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="32x32" href="../img/logo/logo-32.png">
+<link rel="apple-touch-icon" href="../img/logo/logo-180.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="L&#x27;Antro — Recensioni" href="../feed.xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap">
+
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Salta al contenuto</a>
+
+<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-camera" viewBox="0 0 32 24">
+    <rect x="0" y="2" width="21" height="20" rx="3" fill="currentColor"/>
+    <path d="M23 10l9-6v16l-9-6z" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-close" viewBox="0 0 24 24">
+    <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24">
+    <path d="M4 20l1-4.5L15.5 5A2.1 2.1 0 0 1 18.5 8L8 18.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24">
+    <path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24">
+    <path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24">
+    <path d="M9 4H4v5M15 4h5v5M15 20h5v-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+
+<!-- ============ HEADER ============ -->
+<header class="site-header is-solid" id="header">
+  <div class="container site-header__inner">
+
+    <a class="logo" href="../index.html" aria-label="L'Antro — home">
+      <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+      <span class="logo__text"><strong>L'</strong>Antro</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigazione principale">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="../index.html#home">Home</a></li>
+        <li><a class="nav__link is-active" href="../recensioni.html" aria-current="page">Recensioni</a></li>
+        <li><a class="nav__link" href="../archivio.html">Archivio</a></li>
+        <li><a class="nav__link" href="../registi.html">Registi</a></li>
+        <li><a class="nav__link" href="../gallery.html">Gallery</a></li>
+        <li><a class="nav__link" href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <button class="icon-btn" id="searchToggle" type="button"
+              aria-label="Apri la ricerca" aria-expanded="false" aria-controls="searchPanel">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"></use></svg>
+      </button>
+      <button class="burger" id="burger" type="button"
+              aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Pannello di ricerca -->
+  <div class="search-panel" id="searchPanel" hidden>
+    <div class="container search-panel__inner">
+      <form class="search-form" role="search" id="searchForm" method="get" action="../recensioni.html">
+        <svg class="search-form__icon" width="20" height="20" aria-hidden="true"><use href="#i-search"></use></svg>
+        <label class="visually-hidden" for="searchInput">Cerca una recensione</label>
+        <input class="search-form__input" id="searchInput" name="q" type="search"
+               placeholder="Cerca un film, un regista, un genere…" autocomplete="off">
+        <button class="icon-btn search-form__close" id="searchClose" type="button" aria-label="Chiudi la ricerca">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </form>
+      <p class="search-panel__hint" id="searchStatus" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</header>
+<div class="read-progress" id="readProgress" aria-hidden="true"><span></span></div>
+
+<main id="main">
+<article class="article">
+
+  <!-- ---------- Testata ---------- -->
+  <header class="article__head">
+    <div class="container article__head-inner">
+      <nav class="crumbs" aria-label="Percorso">
+        <a href="../index.html">Home</a> <span aria-hidden="true">/</span>
+        <a href="../recensioni.html">Recensioni</a> <span aria-hidden="true">/</span>
+        <span aria-current="page">Strange Darling</span>
+      </nav>
+      <p class="badge badge--static">Slasher</p>
+      <h1 class="article__title">Strange Darling</h1>
+      <p class="article__standfirst">
+        Una ragazza in fuga nei boschi dell&#39;Oregon, un uomo armato alle calcagna, e sei capitoli raccontati in disordine. JT Mollner firma un thriller che gioca con gli automatismi dello spettatore: brillante nell&#39;architettura, meno nella sostanza.
+      </p>
+      <p class="article__meta">
+        <span class="meta-item">
+          <svg class="ico-red" width="18" height="18" aria-hidden="true"><use href="#i-pen"></use></svg>
+          di <strong>Paolo M.</strong>
+        </span>
+        <span class="dot" aria-hidden="true"></span>
+        <time datetime="2024-12-29">29 dicembre 2024</time>
+        <span class="dot" aria-hidden="true"></span>
+        <span class="meta-item">7 min di lettura</span>
+      </p>
+      <div class="share" role="group" aria-label="Condividi la recensione">
+        <span class="share__label">Condividi</span>
+        <a class="share__btn" data-share="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="share__btn" data-share="x" href="#" target="_blank" rel="noopener">X</a>
+        <a class="share__btn" data-share="facebook" href="#" target="_blank" rel="noopener">Facebook</a>
+        <button class="share__btn" data-share="copy" type="button">Copia link</button>
+      </div>
+    </div>
+  </header>
+  <figure class="article__hero" style="background-image:url('../img/strange_darling_sfondo.webp')">
+    <img src="../img/strange_darling_sfondo.webp"
+         alt="Strange Darling (JT Mollner, 2023)" width="1280" height="720" fetchpriority="high" decoding="async">
+  </figure>
+
+  <!-- ---------- Corpo ---------- -->
+  <div class="container article__layout">
+
+    <div class="article__body">
+<p>Una ragazza bionda corre lungo una strada di campagna, l'orecchio sanguinante, la divisa rossa da infermiera che le sbatte addosso, il viso deformato dal pianto. Alle sue spalle arriva un pick-up, e dal pick-up qualcuno spara. È la prima immagine di Strange Darling, ed è un'immagine che il cinema ci ha insegnato a leggere in un solo modo: lei è la vittima, lui è il mostro. JT Mollner, al secondo lungometraggio dopo il western Outlaws and Angels, ci conta, e costruisce tutto il film su quella lettura automatica. Il film è stato presentato al Fantastic Fest nel settembre 2023 ed è uscito nelle sale americane solo nell'agosto del 2024, ed è stato girato in pellicola 35 millimetri da un direttore della fotografia inatteso, l'attore Giovanni Ribisi, al suo esordio dietro la macchina da presa. Prima ancora della ragazza che corre, però, c'è un cartello: il racconto, ci avvisa, è diviso in sei capitoli e un epilogo. E comincia dal terzo.</p>
+<p>Il capitolo 3 si intitola &quot;Can You Help Me? Please?&quot;, e ci mostra la fuga. La ragazza, che i titoli di coda chiamano soltanto la Signora (Willa Fitzgerald), è inseguita da un uomo con i baffi e gli occhiali gialli che i titoli chiamano il Demone (Kyle Gallner). Lui le spara, lei finisce fuori strada e si rifugia nel bosco, tra le felci e il muschio di una foresta dell'Oregon che Ribisi fotografa con colori saturi, quasi da cinema degli anni Settanta. Alla fine arriva a una casa isolata, abitata da una coppia di anziani, e chiede aiuto.</p>
+<figure class="article__figure">
+<img src="../img/strange_darling_01.webp" alt="La Signora (Willa Fitzgerald) in fuga, i capelli scomposti e l&#x27;orecchio ferito" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>La Signora (Willa Fitzgerald), orecchio ferito e divisa rossa, corre in un&#x27;immagine che il genere ci ha insegnato a leggere.</figcaption>
+</figure>
+<p>Il capitolo successivo che il film ci mostra è il quinto, &quot;Here, Kitty, Kitty...&quot;. Siamo dentro la stessa casa, ma qualcosa è già successo: l'anziano padrone di casa giace morto in cucina, la moglie è sparita. Il Demone si aggira tra le stanze con il fucile, apre armadi, spara dentro i bauli uno dopo l'altro, finché un urlo non tradisce la ragazza nascosta in un congelatore a pozzo. Mollner interrompe la scena sul più bello, e salta all'indietro. Ci torneremo.</p>
+<p>Il capitolo 1 ci porta all'inizio di tutto: una stanza di motel, la stessa coppia, ma in tutt'altra veste. Lei ha una parrucca rosso fuoco, lui la guarda con un misto di desiderio e imbarazzo; si sono appena conosciuti e hanno deciso di passare la notte insieme. È lei a chiedere un gioco di ruolo violento, in cui lui deve fingere di essere un assassino. Lui accetta, la lega, la stringe alla gola, la schiaffeggia quando lei si rifiuta di proseguire; lei pronuncia la parola di sicurezza, lui si scusa, mortificato. E lei ride: si stava divertendo.</p>
+<figure class="article__figure article__figure--wide">
+<img src="../img/strange_darling_02.webp" alt="La Signora con la parrucca rossa, nella stanza del motel tra pannelli di legno e luci…" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>Parrucca rosso fuoco e luci calde del motel: il capitolo 1 riporta la Signora all&#x27;inizio di tutto.</figcaption>
+</figure>
+<p>Il capitolo 4, &quot;The Mountain People&quot;, fa un altro passo indietro e cambia completamente registro. La casa dove la Signora ha cercato rifugio appartiene a Frederick (Ed Begley Jr.) e Genevieve (Barbara Hershey), due anziani che vivono appartati nel bosco e che si preparano, con la pazienza dei survivalisti, alla fine del mondo. Li vediamo fare colazione, tenersi per mano al tavolo della cucina, tra le tazze di porcellana e una lampada Tiffany: un'immagine di quiete coniugale così compiuta da sembrare uscita da un altro film. Mollner la lascia respirare con una lentezza che, a questo punto del racconto, è già una forma di minaccia.</p>
+<figure class="article__figure">
+<img src="../img/strange_darling_03.webp" alt="Frederick (Ed Begley Jr.) e Genevieve (Barbara Hershey) a colazione, le mani intrecciate…" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>Frederick (Ed Begley Jr.) e Genevieve (Barbara Hershey) si tengono per mano a colazione, sotto una lampada Tiffany.</figcaption>
+</figure>
+<p>Fuori, intanto, la caccia continua. Il Demone ha seguito la ragazza fin lì, e dal suo pick-up scruta il bosco con il fucile puntato, gli occhiali gialli calati sul naso e la camicia a quadri da boscaiolo: è l'iconografia del maniaco di provincia, quella che decenni di slasher ci hanno insegnato a riconoscere al primo sguardo. La Signora, dal canto suo, si è rintanata nel fitto della foresta, accucciata sotto un riparo di rami, il viso rigato di trucco sciolto.</p>
+<figure class="article__figure">
+<img src="../img/strange_darling_04.webp" alt="Il Demone (Kyle Gallner) appoggiato al tettuccio del pick-up, il fucile puntato verso il…" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>Occhiali gialli e camicia a quadri: il Demone (Kyle Gallner) incarna l&#x27;iconografia del maniaco di provincia.</figcaption>
+</figure>
+<p>Quando la ragazza bussa alla porta dei due anziani, Frederick e Genevieve la accolgono, le medicano l'orecchio, le offrono da mangiare. Poi Frederick fa la cosa più sensata che si possa fare: alza il telefono per chiamare la polizia. E la Signora lo pugnala al petto, lo finisce a colpi di cornetta, e costringe Genevieve a procurarle quello che le serve dalle scorte di casa. Quando il pick-up del Demone si avvicina, Genevieve scappa nel bosco e la ragazza si nasconde nel congelatore. Il film ha appena girato le carte sul tavolo, e noi spettatori ci accorgiamo di aver fatto il tifo per la persona sbagliata.</p>
+<figure class="article__figure article__figure--wide">
+<img src="../img/strange_darling_05.webp" alt="La Signora accucciata sotto un riparo di rami, tra felci e muschio" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>I colori saturi della pellicola fotografata da Giovanni Ribisi avvolgono la Signora, rintanata tra felci e muschio.</figcaption>
+</figure>
+<p>Il capitolo 2 torna al motel e completa il quadro. Dopo ore di gioco, la Signora droga l'uomo con la ketamina e, mentre lui è inerme, gli incide sul petto due iniziali. Frugando tra le sue cose trova un distintivo: l'uomo che ha scelto per la sua notte è un poliziotto. Lei, invece, è la serial killer che i giornali chiamano &quot;the Electric Lady&quot;. Il Demone, però, non è abbastanza drogato: riesce a sparare e le porta via un pezzo d'orecchio. La ragazza fugge, uccide l'impiegata alla reception del motel, si fa consegnare le chiavi di un'auto da una collega terrorizzata e scappa. Lui si mette all'inseguimento. Ed eccoci di nuovo sulla strada del capitolo 3, con un'immagine che adesso significa tutt'altro.</p>
+<details class="spoiler">
+<summary class="spoiler__summary">
+<span class="spoiler__icon" aria-hidden="true">!</span>
+<span class="spoiler__text">
+<strong>La seconda parte contiene spoiler</strong>
+<small>Da qui in avanti si rivela il finale. Tocca per continuare a leggere.</small>
+</span>
+</summary>
+<div class="spoiler__body">
+<p>Il capitolo 6, &quot;Who's Gary Gilmore?&quot;, riprende la scena del congelatore. Il Demone ferisce la ragazza, la stordisce, la ammanetta e chiama i rinforzi via radio. Lei, al risveglio, gli parla di Gary Gilmore, l'assassino giustiziato dal plotone d'esecuzione nello Utah negli anni Settanta, e gli confessa di voler morire come lui; tra le lacrime, ammette anche di essersi innamorata. Poi, quando lui si rialza, gli spruzza in faccia lo spray anti-orso e gli azzanna la gola, lasciandolo morire dissanguato. Arrivano due agenti, Pete (Steven Michael Quezada) e Gale (Madisen Beaty): la trovano ammanettata e lei si presenta come vittima del poliziotto morto. Gale le crede, Pete no. Lungo la strada incontrano Genevieve, che chiede aiuto, e la ragazza le spara alla testa; poi disarma gli agenti, fa scendere Gale e ordina a Pete di guidare. Nell'epilogo, su una strada deserta, Pete le chiede perché uccida; lei risponde che a volte, al posto delle persone, vede dei demoni. Lo uccide, ferma un'auto e recita ancora una volta la parte della vittima. Ma quando mette mano alla pistola la donna alla guida (Sheri Foster Blake) spara per prima, chiama il 911 per denunciare un caso di legittima difesa e riparte, mentre la Signora muore sul sedile del passeggero e i colori dell'immagine, lentamente, si spengono.</p>
+<p>A conti fatti Strange Darling è un film che vive di un unico, grande espediente narrativo, e la domanda da porsi è se l'espediente basti a reggere la pellicola. Secondo chi scrive, sì, a patto di capire che cosa Mollner stia davvero facendo con il montaggio. Il disordine dei capitoli non è un gioco alla Tarantino fine a sé stesso (anche se il debito con Pulp Fiction e Le iene è evidente, e il film non fa nulla per nasconderlo): è un dispositivo che mette alla prova i nostri automatismi di spettatori. Una donna che corre, un uomo con il fucile, e il resto lo completiamo noi, con decenni di slasher, di final girl e di maniaci con la camicia a quadri alle spalle. Mollner ci lascia sbagliare con calma e poi ci presenta il conto, e il ribaltamento funziona perché è preparato con un lavoro di lima tutt'altro che banale: il gioco di ruolo del motel, con le sue parole di sicurezza e i suoi ruoli dichiarati, è il film in miniatura, una messa in scena della violenza in cui non si capisce mai fino in fondo chi stia recitando. A questo si aggiungono la fotografia di Ribisi, che dà al tutto la grana sporca e calda del cinema di genere degli anni Settanta, e soprattutto Willa Fitzgerald, capace di passare dalla vittima piangente alla predatrice gelida senza che lo stacco sembri mai un trucco. Attenzione, però. Una volta svelato il meccanismo, il film ha meno da dire di quanto la sua architettura prometta: la confessione su Gary Gilmore, i demoni che la Signora vede al posto delle persone, il presunto amore per il suo cacciatore sono spunti appena accennati, e l'epilogo, con quella giustiziera della strada che chiude la partita, ha il sapore di una battuta finale più che di una vera conclusione. Resta un thriller che si diverte e diverte, che maneggia il sangue con disinvoltura e che, nel suo cuore, è un esercizio sullo sguardo. Torniamo a bomba, cioè alla prima immagine: la ragazza che corre con l'orecchio sanguinante è la stessa, dall'inizio alla fine. Siamo noi, nel frattempo, a essere cambiati. Non è poco.</p>
+</div>
+</details>
+
+      <p class="article__signature">— P. M.</p>
+    </div>
+
+    <!-- ---------- Colonna laterale ---------- -->
+    <aside class="article__aside">
+      <figure class="aside-poster">
+        <img src="../img/strange_darling_poster.webp" alt="Locandina di Strange Darling" width="780" height="1170" decoding="async">
+        <figcaption>Locandina ufficiale</figcaption>
+      </figure>
+      <div class="article__aside-sticky">
+      <div class="filmcard">
+        <h2 class="filmcard__title">La scheda</h2>
+        <dl class="filmcard__list">
+          <dt>Titolo</dt><dd>Strange Darling</dd>
+          <dt>Regia</dt><dd>JT Mollner</dd>
+          <dt>Sceneggiatura</dt><dd>JT Mollner</dd>
+          <dt>Anno</dt><dd>2023</dd>
+          <dt>Durata</dt><dd><time datetime="PT96M">96 min</time></dd>
+          <dt>Genere</dt><dd>Thriller, Horror</dd>
+          <dt>Paese</dt><dd>Stati Uniti</dd>
+          <dt>Cast</dt><dd>Willa Fitzgerald, Kyle Gallner, Barbara Hershey, Ed Begley Jr., Madisen Beaty, Steven Michael Quezada, Bianca Santos, Jason Patric</dd>
+          <dt>Musiche</dt><dd>Craig DeLeon</dd>
+          <dt>Fotografia</dt><dd>Giovanni Ribisi</dd>
+          <dt>Uscita</dt><dd><time datetime="2024-08-23">23 agosto 2024</time> (USA)</dd>
+        </dl>
+      </div>
+
+      <div class="authorcard">
+        <img class="authorcard__avatar" src="../img/autori/paolo-m.webp" alt="" width="58" height="58" loading="lazy" decoding="async">
+        <div>
+          <p class="authorcard__name">Paolo M.</p>
+          <p class="authorcard__bio">
+            Fondatore e unico autore de L'Antro. Appassionato di cinema horror, scrive per capire come funziona la paura e cosa racconta di noi.
+            <a href="../autori.html">Chi siamo</a>
+          </p>
+        </div>
+      </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ---------- Precedente / successiva ---------- -->
+  <nav class="container postnav" aria-label="Recensioni vicine">
+    <a class="postnav__link postnav__link--prev" href="when-evil-lurks.html">
+      <img src="../img/when_evil_lurks_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>← Recensione precedente</small><strong>When Evil Lurks</strong></span>
+    </a>
+    <a class="postnav__link postnav__link--next" href="presence.html">
+      <img src="../img/presence_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>Recensione successiva →</small><strong>Presence</strong></span>
+    </a>
+  </nav>
+
+  <!-- ---------- Correlate ---------- -->
+  <section class="section" aria-labelledby="related-title">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="related-title">Continua a leggere</h2>
+          <p class="section__sub">Tre recensioni dall'archivio, a partire da quelle dello stesso regista.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="../recensioni.html">
+          Tutte le recensioni
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <div class="grid" id="relatedGrid">
+<article class="card">
+          <a class="card__media" href="maxxxine.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Slasher</span>
+            <img src="../img/maxxxine_sfondo.webp" alt="MaXXXine" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2025-04-27">27 aprile 2025</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="maxxxine.html">MaXXXine</a></h3>
+          <p class="card__meta"><span>regia di Ti West</span><span class="dot" aria-hidden="true"></span><span>2024</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card">
+          <a class="card__media" href="pearl.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Slasher</span>
+            <img src="../img/pearl_sfondo.webp" alt="Pearl" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2024-04-27">27 aprile 2024</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="pearl.html">Pearl</a></h3>
+          <p class="card__meta"><span>regia di Ti West</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+<article class="card">
+          <a class="card__media" href="x.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Slasher</span>
+            <img src="../img/x_sfondo.webp" alt="X" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2023-11-27">27 novembre 2023</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="x.html">X</a></h3>
+          <p class="card__meta"><span>regia di Ti West</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</article>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+
+    <div class="site-footer__brand">
+      <a class="logo" href="../index.html" aria-label="L'Antro — home">
+        <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+        <span class="logo__text"><strong>L'</strong>Antro</span>
+      </a>
+      <p class="site-footer__about">
+        Recensioni di cinema scritte, senza fretta.
+        Un posto buio dove si parla di film per esteso.
+      </p>
+    </div>
+
+    <nav aria-labelledby="f-nav-1">
+      <h2 class="site-footer__title" id="f-nav-1">Esplora</h2>
+      <ul class="site-footer__list">
+        <li><a href="../index.html#home">Home</a></li>
+        <li><a href="../recensioni.html">Recensioni</a></li>
+        <li><a href="../archivio.html">Archivio</a></li>
+        <li><a href="../registi.html">Registi</a></li>
+        <li><a href="../gallery.html">Gallery</a></li>
+        <li><a href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <nav aria-labelledby="f-nav-2">
+      <h2 class="site-footer__title" id="f-nav-2">Ultime recensioni</h2>
+      <ul class="site-footer__list site-footer__list--latest" id="footerLatest">
+        <li><a href="../movies/resident-evil.html">Resident Evil <span>2026</span></a></li>
+        <li><a href="../movies/backrooms.html">Backrooms <span>2026</span></a></li>
+        <li><a href="../movies/hokum.html">Hokum <span>2026</span></a></li>
+        <li><a href="../movies/send-help.html">Send Help <span>2026</span></a></li>
+      </ul>
+    </nav>
+
+    <div>
+      <h2 class="site-footer__title">Resta aggiornato</h2>
+      <p class="site-footer__about">Una nuova recensione al mese, nell'ultima settimana del mese.</p>
+      <a class="btn btn--ghost btn--sm" href="../feed.xml">
+        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="2.2" fill="currentColor"/><path d="M3 10.5a10.5 10.5 0 0 1 10.5 10.5M3 3.5A17.5 17.5 0 0 1 20.5 21" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        Feed RSS
+      </a>
+    </div>
+
+  </div>
+  <div class="container site-footer__bottom">
+    <p>© <span id="year">2026</span> L'Antro. Testi di Paolo M., tutti i diritti riservati.</p>
+    <p class="site-footer__legal">Locandine e fotogrammi appartengono ai rispettivi aventi diritto e sono riprodotti a scopo di critica e discussione.</p>
+  </div>
+</footer>
+
+
+<button class="to-top" id="toTop" type="button" aria-label="Torna in cima" hidden>
+  <svg width="20" height="20" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Strange Darling",
+  "description": "Recensione di Strange Darling (2023) di JT Mollner: Una ragazza in fuga nei boschi dell'Oregon, un uomo armato alle calcagna, e sei capitoli raccontati in disordine. JT Mollner firma un thriller che gioca con…",
+  "inLanguage": "it-IT",
+  "datePublished": "2024-12-29",
+  "dateModified": "2024-12-29",
+  "image": "https://www.lantro.example/img/strange_darling_sfondo.webp",
+  "author": {
+    "@type": "Person",
+    "name": "Paolo M."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "L'Antro"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.lantro.example/movies/strange-darling.html"
+  },
+  "isPartOf": {
+    "@type": "Blog",
+    "@id": "https://www.lantro.example/#blog"
+  },
+  "about": {
+    "@type": "Movie",
+    "name": "Strange Darling",
+    "dateCreated": "2023",
+    "duration": "PT96M",
+    "genre": [
+      "Thriller",
+      "Horror"
+    ],
+    "director": {
+      "@type": "Person",
+      "name": "JT Mollner"
+    },
+    "actor": [
+      {
+        "@type": "Person",
+        "name": "Willa Fitzgerald"
+      },
+      {
+        "@type": "Person",
+        "name": "Kyle Gallner"
+      },
+      {
+        "@type": "Person",
+        "name": "Barbara Hershey"
+      },
+      {
+        "@type": "Person",
+        "name": "Ed Begley Jr."
+      }
+    ]
+  }
+}
+</script>
+
+
+<script src="../assets/js/catalog.js" defer></script>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

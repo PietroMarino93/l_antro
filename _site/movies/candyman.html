@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+
+<title>Candyman — L&#x27;Antro</title>
+<meta name="description" content="Recensione di Candyman (2021) di Nia DaCosta: Chicago, Cabrini-Green ormai gentrificato: un pittore in crisi si appassiona alla leggenda dell&#39;uomo con l&#39;uncino. Nia DaCosta, con Jordan Peele alla…">
+<link rel="canonical" href="https://www.lantro.example/movies/candyman.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="L'Antro">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Candyman — L&#x27;Antro">
+<meta property="og:description" content="Recensione di Candyman (2021) di Nia DaCosta: Chicago, Cabrini-Green ormai gentrificato: un pittore in crisi si appassiona alla leggenda dell&#39;uomo con l&#39;uncino. Nia DaCosta, con Jordan Peele alla…">
+<meta property="og:image" content="https://www.lantro.example/img/candyman_sfondo.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="32x32" href="../img/logo/logo-32.png">
+<link rel="apple-touch-icon" href="../img/logo/logo-180.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="L&#x27;Antro — Recensioni" href="../feed.xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap">
+
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Salta al contenuto</a>
+
+<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-camera" viewBox="0 0 32 24">
+    <rect x="0" y="2" width="21" height="20" rx="3" fill="currentColor"/>
+    <path d="M23 10l9-6v16l-9-6z" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-close" viewBox="0 0 24 24">
+    <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24">
+    <path d="M4 20l1-4.5L15.5 5A2.1 2.1 0 0 1 18.5 8L8 18.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24">
+    <path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24">
+    <path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24">
+    <path d="M9 4H4v5M15 4h5v5M15 20h5v-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+
+<!-- ============ HEADER ============ -->
+<header class="site-header is-solid" id="header">
+  <div class="container site-header__inner">
+
+    <a class="logo" href="../index.html" aria-label="L'Antro — home">
+      <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+      <span class="logo__text"><strong>L'</strong>Antro</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigazione principale">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="../index.html#home">Home</a></li>
+        <li><a class="nav__link is-active" href="../recensioni.html" aria-current="page">Recensioni</a></li>
+        <li><a class="nav__link" href="../archivio.html">Archivio</a></li>
+        <li><a class="nav__link" href="../registi.html">Registi</a></li>
+        <li><a class="nav__link" href="../gallery.html">Gallery</a></li>
+        <li><a class="nav__link" href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <button class="icon-btn" id="searchToggle" type="button"
+              aria-label="Apri la ricerca" aria-expanded="false" aria-controls="searchPanel">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-search"></use></svg>
+      </button>
+      <button class="burger" id="burger" type="button"
+              aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Pannello di ricerca -->
+  <div class="search-panel" id="searchPanel" hidden>
+    <div class="container search-panel__inner">
+      <form class="search-form" role="search" id="searchForm" method="get" action="../recensioni.html">
+        <svg class="search-form__icon" width="20" height="20" aria-hidden="true"><use href="#i-search"></use></svg>
+        <label class="visually-hidden" for="searchInput">Cerca una recensione</label>
+        <input class="search-form__input" id="searchInput" name="q" type="search"
+               placeholder="Cerca un film, un regista, un genere…" autocomplete="off">
+        <button class="icon-btn search-form__close" id="searchClose" type="button" aria-label="Chiudi la ricerca">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </form>
+      <p class="search-panel__hint" id="searchStatus" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</header>
+<div class="read-progress" id="readProgress" aria-hidden="true"><span></span></div>
+
+<main id="main">
+<article class="article">
+
+  <!-- ---------- Testata ---------- -->
+  <header class="article__head">
+    <div class="container article__head-inner">
+      <nav class="crumbs" aria-label="Percorso">
+        <a href="../index.html">Home</a> <span aria-hidden="true">/</span>
+        <a href="../recensioni.html">Recensioni</a> <span aria-hidden="true">/</span>
+        <span aria-current="page">Candyman</span>
+      </nav>
+      <p class="badge badge--static">Soprannaturale</p>
+      <h1 class="article__title">Candyman</h1>
+      <p class="article__standfirst">
+        Chicago, Cabrini-Green ormai gentrificato: un pittore in crisi si appassiona alla leggenda dell&#39;uomo con l&#39;uncino. Nia DaCosta, con Jordan Peele alla sceneggiatura, restituisce il mito a chi ne era ai margini: raffinato, ma frettoloso nel finale.
+      </p>
+      <p class="article__meta">
+        <span class="meta-item">
+          <svg class="ico-red" width="18" height="18" aria-hidden="true"><use href="#i-pen"></use></svg>
+          di <strong>Paolo M.</strong>
+        </span>
+        <span class="dot" aria-hidden="true"></span>
+        <time datetime="2023-04-24">24 aprile 2023</time>
+        <span class="dot" aria-hidden="true"></span>
+        <span class="meta-item">6 min di lettura</span>
+      </p>
+      <div class="share" role="group" aria-label="Condividi la recensione">
+        <span class="share__label">Condividi</span>
+        <a class="share__btn" data-share="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="share__btn" data-share="x" href="#" target="_blank" rel="noopener">X</a>
+        <a class="share__btn" data-share="facebook" href="#" target="_blank" rel="noopener">Facebook</a>
+        <button class="share__btn" data-share="copy" type="button">Copia link</button>
+      </div>
+    </div>
+  </header>
+  <figure class="article__hero" style="background-image:url('../img/candyman_sfondo.webp')">
+    <img src="../img/candyman_sfondo.webp"
+         alt="Candyman (Nia DaCosta, 2021)" width="1000" height="563" fetchpriority="high" decoding="async">
+  </figure>
+
+  <!-- ---------- Corpo ---------- -->
+  <div class="container article__layout">
+
+    <div class="article__body">
+<p>Il primo Candyman, quello diretto da Bernard Rose nel 1992 a partire da un racconto di Clive Barker, si apriva con una ripresa aerea su Chicago e con la voce profonda di Tony Todd che si rivolgeva direttamente allo spettatore, come un predicatore che seduce. Trent'anni dopo i titoli di testa del nuovo Candyman ripercorrono la stessa città dal basso, guardando in su i grattacieli che si specchiano gli uni negli altri, rovesciati, come in un mondo capovolto. È un'idea semplice e precisa per dire che questo film si mette di proposito dall'altra parte dello specchio. Lo dirige nel 2021 Nia DaCosta, al secondo lungometraggio dopo Little Woods, su una sceneggiatura scritta con Jordan Peele e Win Rosenfeld e prodotta dalla Monkeypaw di Peele; l'uscita, prevista per il 2020, è stata rinviata di oltre un anno a causa della pandemia. Non è un remake e non è nemmeno un sequel nel senso stretto del termine: è un ritorno, che riprende la leggenda dell'uomo con l'uncino e la racconta di nuovo, ma con altre voci.</p>
+<figure class="article__figure">
+<img src="../img/candyman_01.webp" alt="Brianna (Teyonah Parris) tra statue bianche e una scritta al neon che dice" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>Brianna (Teyonah Parris), direttrice di galleria, attraversa una mostra di statue bianche sotto un neon beffardo sul posto sbagliato.</figcaption>
+</figure>
+<p>Anthony McCoy (Yahya Abdul-Mateen II) è un pittore in crisi di ispirazione che vive con la compagna Brianna Cartwright (Teyonah Parris), direttrice di una galleria in carriera, in un appartamento di lusso costruito dove un tempo sorgevano i casermoni di Cabrini-Green, il complesso di case popolari demolito negli anni Duemila. Il quartiere è stato ripulito, gentrificato, svuotato della sua popolazione nera e povera. Una sera, a cena, il fratello di Brianna, Troy (Nathan Stewart-Jarrett), racconta la storia di Helen Lyle, la studentessa bianca che alla fine degli anni Ottanta aveva fatto una strage a Cabrini-Green e si era gettata nel fuoco con un bambino rapito. DaCosta mette in scena questi racconti con un dispositivo bellissimo: teatrini di ombre cinesi, sagome di cartone che si muovono su uno sfondo illuminato, come se la leggenda si potesse raccontare solo attraverso la sua stessa ombra. Anthony, in cerca di un soggetto per i suoi quadri, prende il racconto sul serio.</p>
+<figure class="article__figure article__figure--wide">
+<img src="../img/candyman_02.webp" alt="Una bambina di spalle in uno studio di pittore pieno di tele e barattoli, il padre seduto…" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>Brianna bambina osserva il padre pittore seduto sul davanzale: un ricordo d&#x27;infanzia che continua a perseguitarla.</figcaption>
+</figure>
+<p>Brianna, del resto, ha i suoi fantasmi. Il padre era un pittore e, quando lei era bambina, ha avuto una crisi psicotica che si è conclusa con la sua morte, gettandosi dalla finestra davanti a lei. Il ricordo torna nei suoi incubi, e il film lo lascia lì, come un'ombra che si allunga sul fidanzato che, a sua volta, comincia a perdersi dentro i suoi quadri. Anthony, intanto, gira per il vecchio quartiere con la macchina fotografica e in una lavanderia a gettoni incontra William Burke (Colman Domingo), un uomo che a Cabrini-Green è cresciuto. Burke gli racconta un'altra versione della storia: il suo Candyman non è il Daniel Robitaille del primo film, ma Sherman Fields, un uomo con un uncino al posto della mano, accusato ingiustamente negli anni Settanta di aver nascosto lamette nelle caramelle dei bambini e picchiato a morte dalla polizia. William, da ragazzino, lo aveva visto morire. Nel frattempo un'ape punge Anthony sul dorso della mano.</p>
+<figure class="article__figure">
+<img src="../img/candyman_03.webp" alt="Anthony (Yahya Abdul-Mateen II) con la mano fasciata e lo sguardo spaventato in un…" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>Anthony McCoy (Yahya Abdul-Mateen II), pittore in crisi, si ripara con la mano fasciata dopo la puntura di un&#x27;ape.</figcaption>
+</figure>
+<p>La puntura non guarisce, anzi: si infetta, si gonfia, si allarga in una crosta che risale il braccio, e il film diventa anche un body horror a combustione lenta, con Anthony che si gratta la pelle come se cercasse di strapparsela via. La sua pittura cambia di pari passo: dalle tele astratte e un po' compiaciute che non convincevano nessuno passa a volti mostruosi, figure scure con l'uncino, autoritratti che sembrano scavati con le unghie. Per una mostra collettiva nella galleria di Brianna realizza un'installazione intitolata Say My Name, un armadietto a specchio da bagno che invita il visitatore a pronunciare cinque volte il nome di Candyman. Una sera, dopo la chiusura, il gallerista Clive (Brian King) e una ragazza che è con lui lo fanno per gioco, e vengono massacrati; poco dopo la stessa sorte tocca a una critica d'arte (Rebecca Spence) che aveva stroncato il lavoro di Anthony.</p>
+<figure class="article__figure">
+<img src="../img/candyman_04.webp" alt="Anthony tra le sue tele, volti deformati e bocche spalancate" width="1280" height="720" loading="lazy" decoding="async">
+<figcaption>Le tele di Anthony si riempiono di volti deformati e autoritratti scavati: la pittura registra la sua trasformazione.</figcaption>
+</figure>
+<p>La leggenda, rilanciata dalle cronache e dai social, comincia a circolare. In una scuola superiore un gruppo di ragazze si chiude nel bagno, una di loro estrae uno specchietto e lo provoca, ripetendo il nome davanti al proprio riflesso: la carneficina che segue è vista soprattutto attraverso gli specchi, con il corpo dell'assassino che appare solo nei riflessi e mai nell'inquadratura diretta. DaCosta sceglie qui di nuovo la sottrazione e, per un genere che di solito ama l'esibizione, è una scelta notevole.</p>
+<figure class="article__figure article__figure--wide">
+<img src="../img/candyman_05.webp" alt="Uno specchietto da trucco aperto sul pavimento del bagno, macchiato di sangue, che…" width="1000" height="563" loading="lazy" decoding="async">
+<figcaption>Uno specchietto da trucco insanguinato riflette il bagno di sbieco: lo specchio è il varco attraverso cui passa il mito.</figcaption>
+</figure>
+<details class="spoiler">
+<summary class="spoiler__summary">
+<span class="spoiler__icon" aria-hidden="true">!</span>
+<span class="spoiler__text">
+<strong>La seconda parte contiene spoiler</strong>
+<small>Da qui in avanti si rivela il finale. Tocca per continuare a leggere.</small>
+</span>
+</summary>
+<div class="spoiler__body">
+<p>Anthony, ormai devastato dall'infezione, va a trovare la madre Anne-Marie McCoy (Vanessa Estelle Williams, che nel film di Rose interpretava la giovane madre del bambino rapito), e da lei apprende la verità che gli era stata nascosta: è nato a Cabrini-Green, ed è proprio lui il neonato che Helen Lyle aveva portato nel falò. Sconvolto, torna nella lavanderia di Burke, e lì capisce che il suo nuovo amico lo aspettava. Burke ha un progetto: Candyman non è un uomo ma un alveare, un insieme di uomini neri uccisi dalla violenza bianca la cui storia si tramanda e si accumula, e Anthony, nato nel quartiere e &quot;marchiato&quot; dal destino, deve diventarne il nuovo volto. Gli taglia la mano e gli innesta un uncino. Brianna, arrivata per salvarlo, uccide Burke. Ma quando la polizia irrompe sul posto, un Anthony ferito e sfigurato, con le mani alzate, viene crivellato di colpi davanti alla compagna. Gli agenti trattengono Brianna in un'auto e le chiedono di confermare la loro versione dei fatti, che Anthony li abbia aggrediti. Lei, guardando lo specchietto retrovisore, pronuncia il nome cinque volte. Candyman compare e stermina i poliziotti; poi, per un istante, il suo volto diventa quello di Daniel Robitaille, con i tratti di Tony Todd, che le chiede di raccontarlo a tutti.</p>
+<p>A mio parere il Candyman di DaCosta è un film che fa una cosa molto difficile, e la fa bene per due terzi: prende un'icona del cinema dell'orrore degli anni Novanta, nata da un racconto di un autore bianco inglese e girata da un regista bianco inglese, e la restituisce a chi era rimasto ai margini di quella storia, cioè gli abitanti neri di Cabrini-Green, che nel film del 1992 erano soprattutto lo sfondo, la minaccia, l'esotico. Il film di Rose, va detto con grande rispetto, raccontava la leggenda attraverso lo sguardo di una ricercatrice bianca, Helen, che entrava nel quartiere come in un territorio da esplorare; DaCosta la racconta dall'interno, e trasforma l'uomo con l'uncino in un'idea, un dispositivo di memoria collettiva, la somma di tutte le morti ingiuste che la città ha cercato di rimuovere insieme ai suoi palazzoni. È un'idea forte, sostenuta da un impianto registico raffinatissimo: le inquadrature rovesciate, gli specchi, le ombre cinesi, l'architettura come forma della rimozione. Attenzione, però. Il film ha 91 minuti, e si sente: quando nel terzo atto deve spiegare la propria tesi, lo fa con un sovraccarico di dialoghi che sembrano scritti per essere sottolineati, e la parabola di Anthony, così ben preparata, si chiude con una rapidità che lascia l'impressione di un ingranaggio narrativo compresso. Anche Brianna, che sulla carta è il personaggio più ricco (il trauma del padre, il suo lavoro nel mondo dell'arte che si nutre del dolore altrui), viene un po' sacrificata, e il suo ricordo d'infanzia resta più un'eco che una vera linea del racconto. Detto questo, è raro vedere un film di genere che usa il genere non come vetrina ma come argomento, e il finale nell'auto della polizia, con lo specchietto retrovisore che diventa l'ultimo specchio della serie, ha la forza di un manifesto. Torniamo ai titoli di testa, ai grattacieli visti dal basso e capovolti: era già lì il partito preso di DaCosta, quello di guardare Chicago dalla parte di chi, nel primo film, non aveva mai avuto il diritto di tenere in mano la macchina da presa. Non è poco.</p>
+</div>
+</details>
+
+      <p class="article__signature">— P. M.</p>
+    </div>
+
+    <!-- ---------- Colonna laterale ---------- -->
+    <aside class="article__aside">
+      <figure class="aside-poster">
+        <img src="../img/candyman_poster.webp" alt="Locandina di Candyman" width="780" height="1170" decoding="async">
+        <figcaption>Locandina ufficiale</figcaption>
+      </figure>
+      <div class="article__aside-sticky">
+      <div class="filmcard">
+        <h2 class="filmcard__title">La scheda</h2>
+        <dl class="filmcard__list">
+          <dt>Titolo</dt><dd>Candyman</dd>
+          <dt>Regia</dt><dd>Nia DaCosta</dd>
+          <dt>Sceneggiatura</dt><dd>Jordan Peele, Win Rosenfeld, Nia DaCosta</dd>
+          <dt>Anno</dt><dd>2021</dd>
+          <dt>Durata</dt><dd><time datetime="PT91M">91 min</time></dd>
+          <dt>Genere</dt><dd>Horror</dd>
+          <dt>Paese</dt><dd>Stati Uniti</dd>
+          <dt>Cast</dt><dd>Yahya Abdul-Mateen II, Teyonah Parris, Nathan Stewart-Jarrett, Colman Domingo, Kyle Kaminsky, Vanessa Williams</dd>
+          <dt>Musiche</dt><dd>Robert Aiki Aubrey Lowe</dd>
+          <dt>Fotografia</dt><dd>John Guleserian</dd>
+          <dt>Uscita</dt><dd><time datetime="2021-08-27">27 agosto 2021</time> (USA)</dd>
+        </dl>
+      </div>
+
+      <div class="authorcard">
+        <img class="authorcard__avatar" src="../img/autori/paolo-m.webp" alt="" width="58" height="58" loading="lazy" decoding="async">
+        <div>
+          <p class="authorcard__name">Paolo M.</p>
+          <p class="authorcard__bio">
+            Fondatore e unico autore de L'Antro. Appassionato di cinema horror, scrive per capire come funziona la paura e cosa racconta di noi.
+            <a href="../autori.html">Chi siamo</a>
+          </p>
+        </div>
+      </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ---------- Precedente / successiva ---------- -->
+  <nav class="container postnav" aria-label="Recensioni vicine">
+    <a class="postnav__link postnav__link--prev" href="mad-god.html">
+      <img src="../img/mad_god_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>← Recensione precedente</small><strong>Mad God</strong></span>
+    </a>
+    <a class="postnav__link postnav__link--next" href="last-night-in-soho.html">
+      <img src="../img/last_night_in_soho_sfondo.webp" alt="" width="160" height="90" loading="lazy" decoding="async">
+      <span><small>Recensione successiva →</small><strong>Last Night in Soho</strong></span>
+    </a>
+  </nav>
+
+  <!-- ---------- Correlate ---------- -->
+  <section class="section" aria-labelledby="related-title">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <h2 class="section__title" id="related-title">Continua a leggere</h2>
+          <p class="section__sub">Tre recensioni dall'archivio, a partire da quelle dello stesso regista.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="../recensioni.html">
+          Tutte le recensioni
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+        </a>
+      </div>
+
+      <div class="grid" id="relatedGrid">
+<article class="card">
+          <a class="card__media" href="28-years-later-the-bone-temple.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Infetti</span>
+            <img src="../img/28_years_later_the_bone_temple_sfondo.webp" alt="28 Years Later: The Bone Temple" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2026-07-28">28 luglio 2026</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="28-years-later-the-bone-temple.html">28 Years Later: The Bone Temple</a></h3>
+          <p class="card__meta"><span>regia di Nia DaCosta</span><span class="dot" aria-hidden="true"></span><span>2026</span><span class="dot" aria-hidden="true"></span><span>7 min di lettura</span></p>
+        </article>
+
+<article class="card">
+          <a class="card__media" href="scary-stories-to-tell-in-the-dark.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Soprannaturale</span>
+            <img src="../img/scary_stories_to_tell_in_the_dark_sfondo.webp" alt="Scary Stories to Tell in the Dark" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2022-07-26">26 luglio 2022</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="scary-stories-to-tell-in-the-dark.html">Scary Stories to Tell in the Dark</a></h3>
+          <p class="card__meta"><span>regia di André Øvredal</span><span class="dot" aria-hidden="true"></span><span>2019</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+<article class="card">
+          <a class="card__media" href="smile.html" tabindex="-1" aria-hidden="true">
+            <span class="badge">Soprannaturale</span>
+            <img src="../img/smile_sfondo.webp" alt="Smile" width="800" height="450" loading="lazy" decoding="async">
+          </a>
+          <p class="card__kicker"><time datetime="2024-06-28">28 giugno 2024</time> · Paolo M.</p>
+          <h3 class="card__title"><a href="smile.html">Smile</a></h3>
+          <p class="card__meta"><span>regia di Parker Finn</span><span class="dot" aria-hidden="true"></span><span>2022</span><span class="dot" aria-hidden="true"></span><span>6 min di lettura</span></p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</article>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+
+    <div class="site-footer__brand">
+      <a class="logo" href="../index.html" aria-label="L'Antro — home">
+        <img class="logo__icon" src="../img/logo/logo-64.png" width="32" height="32" alt="">
+        <span class="logo__text"><strong>L'</strong>Antro</span>
+      </a>
+      <p class="site-footer__about">
+        Recensioni di cinema scritte, senza fretta.
+        Un posto buio dove si parla di film per esteso.
+      </p>
+    </div>
+
+    <nav aria-labelledby="f-nav-1">
+      <h2 class="site-footer__title" id="f-nav-1">Esplora</h2>
+      <ul class="site-footer__list">
+        <li><a href="../index.html#home">Home</a></li>
+        <li><a href="../recensioni.html">Recensioni</a></li>
+        <li><a href="../archivio.html">Archivio</a></li>
+        <li><a href="../registi.html">Registi</a></li>
+        <li><a href="../gallery.html">Gallery</a></li>
+        <li><a href="../autori.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+
+    <nav aria-labelledby="f-nav-2">
+      <h2 class="site-footer__title" id="f-nav-2">Ultime recensioni</h2>
+      <ul class="site-footer__list site-footer__list--latest" id="footerLatest">
+        <li><a href="../movies/resident-evil.html">Resident Evil <span>2026</span></a></li>
+        <li><a href="../movies/backrooms.html">Backrooms <span>2026</span></a></li>
+        <li><a href="../movies/hokum.html">Hokum <span>2026</span></a></li>
+        <li><a href="../movies/send-help.html">Send Help <span>2026</span></a></li>
+      </ul>
+    </nav>
+
+    <div>
+      <h2 class="site-footer__title">Resta aggiornato</h2>
+      <p class="site-footer__about">Una nuova recensione al mese, nell'ultima settimana del mese.</p>
+      <a class="btn btn--ghost btn--sm" href="../feed.xml">
+        <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="2.2" fill="currentColor"/><path d="M3 10.5a10.5 10.5 0 0 1 10.5 10.5M3 3.5A17.5 17.5 0 0 1 20.5 21" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        Feed RSS
+      </a>
+    </div>
+
+  </div>
+  <div class="container site-footer__bottom">
+    <p>© <span id="year">2026</span> L'Antro. Testi di Paolo M., tutti i diritti riservati.</p>
+    <p class="site-footer__legal">Locandine e fotogrammi appartengono ai rispettivi aventi diritto e sono riprodotti a scopo di critica e discussione.</p>
+  </div>
+</footer>
+
+
+<button class="to-top" id="toTop" type="button" aria-label="Torna in cima" hidden>
+  <svg width="20" height="20" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Candyman",
+  "description": "Recensione di Candyman (2021) di Nia DaCosta: Chicago, Cabrini-Green ormai gentrificato: un pittore in crisi si appassiona alla leggenda dell'uomo con l'uncino. Nia DaCosta, con Jordan Peele alla…",
+  "inLanguage": "it-IT",
+  "datePublished": "2023-04-24",
+  "dateModified": "2023-04-24",
+  "image": "https://www.lantro.example/img/candyman_sfondo.webp",
+  "author": {
+    "@type": "Person",
+    "name": "Paolo M."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "L'Antro"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.lantro.example/movies/candyman.html"
+  },
+  "isPartOf": {
+    "@type": "Blog",
+    "@id": "https://www.lantro.example/#blog"
+  },
+  "about": {
+    "@type": "Movie",
+    "name": "Candyman",
+    "dateCreated": "2021",
+    "duration": "PT91M",
+    "genre": [
+      "Horror"
+    ],
+    "director": {
+      "@type": "Person",
+      "name": "Nia DaCosta"
+    },
+    "actor": [
+      {
+        "@type": "Person",
+        "name": "Yahya Abdul-Mateen II"
+      },
+      {
+        "@type": "Person",
+        "name": "Teyonah Parris"
+      },
+      {
+        "@type": "Person",
+        "name": "Nathan Stewart-Jarrett"
+      },
+      {
+        "@type": "Person",
+        "name": "Colman Domingo"
+      }
+    ]
+  }
+}
+</script>
+
+
+<script src="../assets/js/catalog.js" defer></script>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

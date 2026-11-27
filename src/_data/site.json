@@ -1,0 +1,8 @@
+{
+  "nome": "L'Antro",
+  "url": "https://www.lantro.example/",
+  "percorso": "/",
+  "autore": "Paolo M.",
+  "ogImmagine": "presence_sfondo.webp",
+  "_nota": "url = indirizzo pubblico completo con la barra finale. percorso = la parte dopo il dominio: '/' per un dominio proprio, '/nome-repository/' per GitHub Pages senza dominio. Servono a canonical, sitemap, RSS, anteprime social e alla pagina 404."
+}

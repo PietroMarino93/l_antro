@@ -1,0 +1,21 @@
+{
+  "name": "L'Antro — Recensioni di cinema",
+  "short_name": "L'Antro",
+  "lang": "it",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "img/logo/logo-64.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    },
+    {
+      "src": "img/logo/logo-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
