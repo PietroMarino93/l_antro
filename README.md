@@ -59,7 +59,8 @@ Atmosfera: grana da pellicola su tutto il sito (`body::after`), vignettatura e l
 - **Gallery**: filtro per film e caricamento a blocchi di 36 fotogrammi.
 - **Pagina recensione**: tempo di lettura, pulsanti di condivisione, seconda parte con spoiler dentro `<details class="spoiler">`, un fotogramma su tre `article__figure--wide`, navigazione precedente/successiva.
 - **Footer** su quattro colonne: chi siamo, esplora, ultime recensioni (aggiornate da `catalog.js`), feed RSS; riga sui diritti delle immagini.
-- **File di produzione**: `404.html` (percorsi per GitHub Pages nel repository `/l_antro`), `robots.txt`, `sitemap.xml`, `feed.xml` (ultime 20), `manifest.webmanifest`.
+- **File di produzione**: `.nojekyll` (pubblicazione statica senza build Jekyll), `404.html` (percorsi per GitHub Pages nel repository `/l_antro`), `robots.txt`, `sitemap.xml`, `feed.xml` (ultime 20), `manifest.webmanifest`.
+- **GitHub Pages**: selezionare **Deploy from a branch**, branch `main`, cartella `/(root)`; GitHub Actions deve essere abilitato nel repository perché Pages esegue il deploy tramite una workflow gestita da GitHub (non serve aggiungerne una propria).
 
 Il backup del sito prima di queste modifiche è in `../l_antro-main_BACKUP_2026-11-25/`.
 
