@@ -59,7 +59,7 @@ Atmosfera: grana da pellicola su tutto il sito (`body::after`), vignettatura e l
 - **Gallery**: filtro per film e caricamento a blocchi di 36 fotogrammi.
 - **Pagina recensione**: tempo di lettura, pulsanti di condivisione, seconda parte con spoiler dentro `<details class="spoiler">`, un fotogramma su tre `article__figure--wide`, navigazione precedente/successiva.
 - **Footer** su quattro colonne: chi siamo, esplora, ultime recensioni (aggiornate da `catalog.js`), feed RSS; riga sui diritti delle immagini.
-- **File di produzione**: `404.html` (percorsi assoluti dalla radice), `robots.txt`, `sitemap.xml`, `feed.xml` (ultime 20), `manifest.webmanifest`.
+- **File di produzione**: `404.html` (percorsi per GitHub Pages nel repository `/l_antro`), `robots.txt`, `sitemap.xml`, `feed.xml` (ultime 20), `manifest.webmanifest`.
 
 Il backup del sito prima di queste modifiche è in `../l_antro-main_BACKUP_2026-11-25/`.
 
@@ -113,7 +113,7 @@ Ogni sezione vive in **due posti**: l'anteprima in `index.html` (3 elementi) e l
 
 ## Prima di andare in produzione
 
-- Sostituire `https://www.lantro.example/` in `canonical`, Open Graph e JSON-LD con il dominio reale.
+- Se si usa un dominio personalizzato, aggiornare gli URL in `canonical`, Open Graph, JSON-LD, `robots.txt`, `sitemap.xml` e `feed.xml`.
 - Ricontrollare i dati delle schede film e le note biografiche dei registi.
 - Locandine e fotogrammi sono file locali in `img/`: verificare licenze e attribuzione prima di pubblicare.
 - Servire via HTTPS con compressione e cache lunga su `assets/`.
